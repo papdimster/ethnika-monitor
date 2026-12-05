@@ -1,7 +1,1254 @@
 {
- "updated": "2026-12-04T18:06:00.363246+00:00",
- "count": 1171,
+ "updated": "2026-12-05T01:03:12.297072+00:00",
+ "count": 1165,
  "items": [
+  {
+   "id": "cdc4cefc20956148",
+   "title": "Aşırı sağcı Kasidiaris’in etkinliklerine polis engeli gündemde",
+   "link": "https://www.milletgazetesi.gr/yunanistan/asiri-sagci-kasidiarisin-etkinliklerine-polis-engeli-gundemde",
+   "summary_raw": "",
+   "source": "Millet Gazetesi (Yunanistan)",
+   "side": "thrace_minority_media",
+   "lang": "tr",
+   "published": "2026-12-05T01:02:12.993885+00:00",
+   "collected": "2026-12-05T01:02:12.993887+00:00",
+   "keywords_hit": [],
+   "category": "Θράκη",
+   "severity": 3,
+   "turkish_narrative": true,
+   "summary_el": "",
+   "angle": null
+  },
+  {
+   "id": "29862c9b7d47a44c",
+   "title": "Yunanistan Dışişleri ve Adalet Bakanlığına siber saldırı",
+   "link": "https://www.milletgazetesi.gr/yunanistan/yunanistan-disisleri-ve-adalet-bakanligina-siber-saldiri",
+   "summary_raw": "",
+   "source": "Millet Gazetesi (Yunanistan)",
+   "side": "thrace_minority_media",
+   "lang": "tr",
+   "published": "2026-12-05T01:02:12.993816+00:00",
+   "collected": "2026-12-05T01:02:12.993818+00:00",
+   "keywords_hit": [],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Ελλάδα",
+     "lat": 39.0,
+     "lon": 22.0
+    }
+   ]
+  },
+  {
+   "id": "d7f3a58199d5b242",
+   "title": "US F-16 Down in Strait of Hormuz",
+   "link": "https://www.osint613.com/post/us-f-16-down-strait-of-hormuz-29873",
+   "summary_raw": "A US F-16 went down in the Strait of Hormuz. CNN reports the pilot has been rescused. More details awaited.",
+   "source": "OSINT613",
+   "side": "osint_middle_east",
+   "lang": "en",
+   "published": "2026-12-05T00:44:41+00:00",
+   "collected": "2026-12-05T01:01:36.044655+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "A US F-16 went down in the Strait of Hormuz. CNN reports the pilot has been rescused. More details awaited.",
+   "angle": null,
+   "corroborated_by": [
+    "Telegram @OSINTLive",
+    "Telegram @me_observer_TG"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "81ae817d70f918b9",
+   "title": "⚡️ 🛩️A U.S. military official told The New York Times: Weather conditions were not the cause of the F-16 fighter jet crash near the Strait of Hormuz.",
+   "link": "https://t.me/me_observer_TG/1142330",
+   "summary_raw": "⚡️ 🛩️A U.S. military official told The New York Times: Weather conditions were not the cause of the F-16 fighter jet crash near the Strait of Hormuz.",
+   "source": "Telegram @me_observer_TG",
+   "side": "telegram_middle_east",
+   "lang": "en",
+   "published": "2026-12-05T00:41:36+00:00",
+   "collected": "2026-12-05T01:02:09.014623+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "⚡️ 🛩️A U.S. military official told The New York Times: Weather conditions were not the cause of the F-16 fighter jet crash near the Strait of Hormuz.",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @OSINTLive"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "7a01b2e4f9174c10",
+   "title": "Watch Live: Donald Trump Speaks at Reagan National Defense Forum",
+   "link": "https://www.breitbart.com/politics/2026/12/04/watch-live-donald-trump-speaks-at-reagan-national-defense-forum/",
+   "summary_raw": "<p>President Donald Trump delivers the keynote address for the Reagan National Defense Forum at the Ronald Reagan Presidential Library in California on Friday, December 4.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/12/04/watch-live-donald-trump-speaks-at-reagan-national-defense-forum/\" rel=\"nofollow\">Watch Live: Donald Trump Speaks at Reagan National Defense Forum</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T00:39:49+00:00",
+   "collected": "2026-12-05T01:01:35.698391+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "President Donald Trump delivers the keynote address for the Reagan National Defense Forum at the Ronald Reagan Presidential Library in California on Friday, December 4. The post Watch Live: Donald Tru",
+   "angle": null,
+   "corroborated_by": [
+    "Cato Institute",
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "0aeb9150de60c36d",
+   "title": "Trump confirms U.S. F-16 crashed near Strait of Hormuz, pilot rescued",
+   "link": "https://t.me/me_observer_TG/1142328",
+   "summary_raw": "Trump confirms U.S. F-16 crashed near Strait of Hormuz, pilot rescued",
+   "source": "Telegram @me_observer_TG",
+   "side": "telegram_middle_east",
+   "lang": "en",
+   "published": "2026-12-05T00:28:23+00:00",
+   "collected": "2026-12-05T01:02:09.014464+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Trump confirms U.S. F-16 crashed near Strait of Hormuz, pilot rescued",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @OSINTLive"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "1688c5246065bf83",
+   "title": "Brooklyn Chef Beaten Unconscious by Minors on Subway Platform Dies",
+   "link": "https://www.breitbart.com/crime/2026/12/04/brooklyn-chef-beaten-unconscious-by-minors-on-subway-platform-dies/",
+   "summary_raw": "<p>The Chinese immigrant chef beaten by minors at a Brooklyn subway station on Thanksgiving Eve died Friday, prosecutors said.</p>\n<p>The post <a href=\"https://www.breitbart.com/crime/2026/12/04/brooklyn-chef-beaten-unconscious-by-minors-on-subway-platform-dies/\" rel=\"nofollow\">Brooklyn Chef Beaten Unconscious by Minors on Subway Platform Dies</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T00:22:46+00:00",
+   "collected": "2026-12-05T01:01:35.698052+00:00",
+   "keywords_hit": [
+    "migrant"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "The Chinese immigrant chef beaten by minors at a Brooklyn subway station on Thanksgiving Eve died Friday, prosecutors said. The post Brooklyn Chef Beaten Unconscious by Minors on Subway Platform Dies ",
+   "angle": null,
+   "corroborated_by": [
+    "Cato Institute",
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "9a5c859d5662600b",
+   "title": "Disclose.tv NOW - Fox News hosts push for Trump to resume a military campaign against Iran after U.S. F-16 shot down near Iran. https://twitter.com/disclosetv/status/21290007838197…",
+   "link": "https://t.me/OSINTLive/599466",
+   "summary_raw": "Disclose.tv NOW - Fox News hosts push for Trump to resume a military campaign against Iran after U.S. F-16 shot down near Iran. https://twitter.com/disclosetv/status/2129000783819768093/video/1 tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-05T00:15:29+00:00",
+   "collected": "2026-12-05T01:02:09.568624+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Διπλωματία",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Disclose.tv NOW - Fox News hosts push for Trump to resume a military campaign against Iran after U.S. F-16 shot down near Iran. https://twitter.com/disclosetv/status/2129000783819768093/video/1 tweet",
+   "angle": null
+  },
+  {
+   "id": "24855567e8ab76c8",
+   "title": "Washington Judge Exposes Her Hostility to Biological Reality in Blocking the People’s Will on Women’s Sports",
+   "link": "https://www.dailysignal.com/2026/12/04/washington-judge-exposes-her-hostility-biological-reality-blocking-peoples-will-womens-sports/",
+   "summary_raw": "A Washington judge revealed utter disdain for biological reality when granting a preliminary injunction blocking a ballot measure protecting fairness in women&#8217;s sports that 56% of Washingtonians supported. King County Superior Court Judge Maureen A. McKee blocked the law Thursday, in a ruling that repeatedly put the term &#8220;biological sex&#8221; in scare quotes while endorsing...",
+   "source": "Daily Signal",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T00:14:47+00:00",
+   "collected": "2026-12-05T01:01:35.910889+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "A Washington judge revealed utter disdain for biological reality when granting a preliminary injunction blocking a ballot measure protecting fairness in women’s sports that 56% of Washingtonians suppo",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
+   ]
+  },
+  {
+   "id": "9316eed32f937aeb",
+   "title": "Greek-American Group Opposes F-35 Sale to Turkey, Even Without S-400s",
+   "link": "https://greekcitytimes.com/2026/12/05/f-35-sale-to-turkey/",
+   "summary_raw": "<p><img alt=\"US Air Force F-35A fighter jet in flight, illustrating the F-35 sale to Turkey debate\" class=\"attachment-full size-full wp-post-image\" height=\"675\" src=\"https://greekcitytimes.com/wp-content/uploads/2026/12/f-35a-lightning-ii-us-air-force.jpg\" style=\"float: right; margin: 0 0 10px 10px;\" width=\"1200\" />The American Hellenic Institute says any F-35 sale to Turkey should stay off the table, even if Ankara gets rid of its Russian S-400 systems.</p>\n<p>The post <a href=\"https://greekcitytimes.com/2026/12/05/f-35-sale-to-turkey/\">Greek-American Group Opposes F-35 Sale to Turkey, Even Without S-400s</a> appeared first on <a href=\"https://greekcitytimes.com\">Greek City Times</a>.</p>",
+   "source": "Greek City Times",
+   "side": "greek_diaspora",
+   "lang": "en",
+   "published": "2026-12-05T00:09:56+00:00",
+   "collected": "2026-12-05T01:01:10.668398+00:00",
+   "keywords_hit": [
+    "f-35",
+    "s-400"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "The American Hellenic Institute says any F-35 sale to Turkey should stay off the table, even if Ankara gets rid of its Russian S-400 systems. The post Greek-American Group Opposes F-35 Sale to Turkey,",
+   "angle": null,
+   "corroborated_by": [
+    "Telegram @OSINTLive"
+   ],
+   "locations": [
+    {
+     "name": "Άγκυρα",
+     "lat": 39.93,
+     "lon": 32.86
+    }
+   ]
+  },
+  {
+   "id": "f81c82b03ffd76e5",
+   "title": "GMI CNN and WSJ report that Iranian forces shot down a U.S. F-16, with the pilot successfully ejecting and being rescued.  If confirmed, the incident could prompt some form of U.S.…",
+   "link": "https://t.me/OSINTLive/599465",
+   "summary_raw": "GMI CNN and WSJ report that Iranian forces shot down a U.S. F-16, with the pilot successfully ejecting and being rescued.  If confirmed, the incident could prompt some form of U.S. military retaliation. tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-04T23:45:15+00:00",
+   "collected": "2026-12-05T01:02:09.568523+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "GMI CNN and WSJ report that Iranian forces shot down a U.S. F-16, with the pilot successfully ejecting and being rescued. If confirmed, the incident could prompt some form of U.S. military retaliation",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @me_observer_TG"
+   ]
+  },
+  {
+   "id": "3094969ad5431b76",
+   "title": "ELINT News RT @ZcohenCNN: Initial indications are that the U.S. F-16 was downed by hostile fire, the sources said.  Breaking: A US F-16 fighter jet went down near the Strait of Hor…",
+   "link": "https://t.me/OSINTLive/599462",
+   "summary_raw": "ELINT News RT @ZcohenCNN: Initial indications are that the U.S. F-16 was downed by hostile fire, the sources said.  Breaking: A US F-16 fighter jet went down near the Strait of Hormuz on Friday and the US military conducted a successful operation to rescue the pilot, sources familiar with the matter told me and @ZcohenCNN   An unmanned surface vessel did the initial rescue of the pilot and then a US Air Force combat search and rescue task force picked the pilot up, one of the sources said. initial indications are that it was downed by hostile fire. https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued - Natasha Bertrand tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-04T23:45:11+00:00",
+   "collected": "2026-12-05T01:02:09.568003+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "ELINT News RT @ZcohenCNN: Initial indications are that the U.S. F-16 was downed by hostile fire, the sources said. Breaking: A US F-16 fighter jet went down near the Strait of Hormuz on Friday and the",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @me_observer_TG"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "23264a4764b8b3a5",
+   "title": "Disclose.tv JUST IN - F-16 shot down by a surface-to-air missile near the Strait of Hormuz — WaPo tweet",
+   "link": "https://t.me/OSINTLive/599461",
+   "summary_raw": "Disclose.tv JUST IN - F-16 shot down by a surface-to-air missile near the Strait of Hormuz — WaPo tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-04T23:45:09+00:00",
+   "collected": "2026-12-05T01:02:09.567804+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Disclose.tv JUST IN - F-16 shot down by a surface-to-air missile near the Strait of Hormuz — WaPo tweet",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @me_observer_TG"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "ba8eea6e94a72993",
+   "title": "ELINT News RT @DanLamothe: Washington Post reports:  A U.S. military fighter jet went down near the Strait of Hormuz on Friday, triggering a complex and successful effort to rescue…",
+   "link": "https://t.me/OSINTLive/599460",
+   "summary_raw": "ELINT News RT @DanLamothe: Washington Post reports:  A U.S. military fighter jet went down near the Strait of Hormuz on Friday, triggering a complex and successful effort to rescue the pilot, officials said.  The Pentagon is treating the incident, involving an F-16, as a likely shoot-down by Iranian forces using a surface-to-air missile, one of the officials said.  @CENTCOM declined to comment.  https://www.washingtonpost.com/national-security/2026/12/04/us-military-jet-goes-down-near-iran-pilot-is-safely-rescued/ tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-04T23:45:08+00:00",
+   "collected": "2026-12-05T01:02:09.567709+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "ELINT News RT @DanLamothe: Washington Post reports: A U.S. military fighter jet went down near the Strait of Hormuz on Friday, triggering a complex and successful effort to rescue the pilot, officials",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @me_observer_TG"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    },
+    {
+     "name": "Ουάσιγκτον",
+     "lat": 38.91,
+     "lon": -77.04
+    }
+   ]
+  },
+  {
+   "id": "531b9772cf34360d",
+   "title": "ELINT News RT @DanLamothe: The Washington Post can confirm this news, citing three officials familiar with the matter. We withheld publication until it was clear the pilot and air …",
+   "link": "https://t.me/OSINTLive/599459",
+   "summary_raw": "ELINT News RT @DanLamothe: The Washington Post can confirm this news, citing three officials familiar with the matter. We withheld publication until it was clear the pilot and air crews were out of harm's way.  Story about to publish.  The jet is believed to have been shot down by a surface-to-air missile, one of the officials said.  SCOOP from @shelbyholliday: An F-16 jet fighter went down near the Strait of Hormuz on Friday and the pilot was rescued by an American drone boat, according to people familiar with the matter.  https://www.wsj.com/world/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05?mod=author_content_page_1_pos_1 - Lara Seligman tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-04T23:44:17+00:00",
+   "collected": "2026-12-05T01:02:09.567539+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "ELINT News RT @DanLamothe: The Washington Post can confirm this news, citing three officials familiar with the matter. We withheld publication until it was clear the pilot and air crews were out of ha",
+   "angle": null,
+   "corroborated_by": [
+    "Telegram @me_observer_TG"
+   ],
+   "locations": [
+    {
+     "name": "Ουάσιγκτον",
+     "lat": 38.91,
+     "lon": -77.04
+    }
+   ]
+  },
+  {
+   "id": "345d153c15e5f248",
+   "title": "🎦 Strait of Hormuz: US F-16 reportedly shot down; Trump says pilot rescued in very good condition",
+   "link": "https://t.me/me_observer_TG/1142323",
+   "summary_raw": "🎦 Strait of Hormuz: US F-16 reportedly shot down; Trump says pilot rescued in very good condition",
+   "source": "Telegram @me_observer_TG",
+   "side": "telegram_middle_east",
+   "lang": "en",
+   "published": "2026-12-04T23:42:20+00:00",
+   "collected": "2026-12-05T01:02:09.013969+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "🎦 Strait of Hormuz: US F-16 reportedly shot down; Trump says pilot rescued in very good condition",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @OSINTLive"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "b50f65d0dc638bea",
+   "title": "U.S. F-16 reportedly shot down near Strait of Hormuz; initial US intelligence assessment cites surface-to-air missile",
+   "link": "https://t.me/me_observer_TG/1142322",
+   "summary_raw": "U.S. F-16 reportedly shot down near Strait of Hormuz; initial US intelligence assessment cites surface-to-air missile",
+   "source": "Telegram @me_observer_TG",
+   "side": "telegram_middle_east",
+   "lang": "en",
+   "published": "2026-12-04T23:37:54+00:00",
+   "collected": "2026-12-05T01:02:09.013882+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "U.S. F-16 reportedly shot down near Strait of Hormuz; initial US intelligence assessment cites surface-to-air missile",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @OSINTLive"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "0891185fa5182724",
+   "title": "Αμερικανικό F-16 έπεσε στα Στενά του Ορμούζ: Μη επανδρωμένο σκάφος διέσωσε τον πιλότο, εξετάζεται η κατάρριψη από το Ιράν, βίντεο",
+   "link": "https://www.protothema.gr/world/article/1922049/amerikaniko-f-16-epese-sta-stena-tou-ormouz-mi-epandromeno-skafos-diesose-ton-piloto-exetazetai-i-katarripsi-apo-to-iran/?utm_source=rss",
+   "summary_raw": "Η Washington Post μεταφέρει εκτιμήσεις του Πενταγώνου για πλήγμα από αντιαεροπορικό πύραυλο –  «Κανείς δεν γνωρίζει τι ακριβώς συνέβη με το F-16, ο πιλότος είναι σε εξαιρετική κατάσταση», δήλωσε ο Τραμπ",
+   "source": "Πρώτο Θέμα",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-04T23:28:00+00:00",
+   "collected": "2026-12-05T01:01:28.831358+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Η Washington Post μεταφέρει εκτιμήσεις του Πενταγώνου για πλήγμα από αντιαεροπορικό πύραυλο – «Κανείς δεν γνωρίζει τι ακριβώς συνέβη με το F-16, ο πιλότος είναι σε εξαιρετική κατάσταση», δήλωσε ο Τραμ",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    },
+    {
+     "name": "Ουάσιγκτον",
+     "lat": 38.91,
+     "lon": -77.04
+    }
+   ]
+  },
+  {
+   "id": "d3e6cf18289b4a6d",
+   "title": "U.S. F-16 reportedly shot down near Strait of Hormuz; initial U.S. assessment cites a surface-to-air missile",
+   "link": "https://t.me/me_observer_TG/1142320",
+   "summary_raw": "U.S. F-16 reportedly shot down near Strait of Hormuz; initial U.S. assessment cites a surface-to-air missile",
+   "source": "Telegram @me_observer_TG",
+   "side": "telegram_middle_east",
+   "lang": "en",
+   "published": "2026-12-04T23:26:21+00:00",
+   "collected": "2026-12-05T01:02:09.013752+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "U.S. F-16 reportedly shot down near Strait of Hormuz; initial U.S. assessment cites a surface-to-air missile",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @OSINTLive"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "7b4aa8c0dedcc6cd",
+   "title": "⚡️ The Washington Post, citing a U.S. official, reported that the Pentagon believes the F-16 fighter jet may have been targeted by a surface-to-air missile fired by Iranian forces.…",
+   "link": "https://t.me/me_observer_TG/1142318",
+   "summary_raw": "⚡️ The Washington Post, citing a U.S. official, reported that the Pentagon believes the F-16 fighter jet may have been targeted by a surface-to-air missile fired by Iranian forces.  However, the cause of the crash has not yet been officially confirmed, and investigations are ongoing. The fighter jet’s pilot was also rescued.",
+   "source": "Telegram @me_observer_TG",
+   "side": "telegram_middle_east",
+   "lang": "en",
+   "published": "2026-12-04T23:20:49+00:00",
+   "collected": "2026-12-05T01:02:09.013528+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "⚡️ The Washington Post, citing a U.S. official, reported that the Pentagon believes the F-16 fighter jet may have been targeted by a surface-to-air missile fired by Iranian forces. However, the cause ",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @OSINTLive"
+   ],
+   "locations": [
+    {
+     "name": "Ουάσιγκτον",
+     "lat": 38.91,
+     "lon": -77.04
+    }
+   ]
+  },
+  {
+   "id": "5a86d685f12fe0ef",
+   "title": "F-16 aircraft shot down near Strait of Hormuz",
+   "link": "https://t.me/me_observer_TG/1142317",
+   "summary_raw": "F-16 aircraft shot down near Strait of Hormuz",
+   "source": "Telegram @me_observer_TG",
+   "side": "telegram_middle_east",
+   "lang": "en",
+   "published": "2026-12-04T23:19:39+00:00",
+   "collected": "2026-12-05T01:02:09.013380+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "F-16 aircraft shot down near Strait of Hormuz",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @OSINTLive"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "9942092e474f16c6",
+   "title": "⚡️ CNN confirms that a U.S. F-16 was shot down by Iran in the Strait of Hormuz.",
+   "link": "https://t.me/me_observer_TG/1142316",
+   "summary_raw": "⚡️ CNN confirms that a U.S. F-16 was shot down by Iran in the Strait of Hormuz.",
+   "source": "Telegram @me_observer_TG",
+   "side": "telegram_middle_east",
+   "lang": "en",
+   "published": "2026-12-04T23:19:21+00:00",
+   "collected": "2026-12-05T01:02:09.013318+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "⚡️ CNN confirms that a U.S. F-16 was shot down by Iran in the Strait of Hormuz.",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @OSINTLive"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "e780511a2c3d0f98",
+   "title": "ELINT News #BREAKING: U.S. F-16 downed over Strait of Hormuz believed to have been shot down by surface-to-air missile - official to @washingtonpost  The Washington Post can confir…",
+   "link": "https://t.me/OSINTLive/599457",
+   "summary_raw": "ELINT News #BREAKING: U.S. F-16 downed over Strait of Hormuz believed to have been shot down by surface-to-air missile - official to @washingtonpost  The Washington Post can confirm this news, citing three officials familiar with the matter. We withheld publication until it was clear the pilot and air crews were out of harm's way.  Story about to publish.  The jet is believed to have been shot down by a surface-to-air missile, one of the officials said. - Dan Lamothe tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-04T23:14:08+00:00",
+   "collected": "2026-12-05T01:02:09.567275+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "ELINT News #BREAKING: U.S. F-16 downed over Strait of Hormuz believed to have been shot down by surface-to-air missile - official to @washingtonpost The Washington Post can confirm this news, citing t",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @me_observer_TG"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    },
+    {
+     "name": "Ουάσιγκτον",
+     "lat": 38.91,
+     "lon": -77.04
+    }
+   ]
+  },
+  {
+   "id": "b8322dc100edbafd",
+   "title": "OSINTtechnical An American F-16 fighter went down near the Strait of Hormuz today -WSJ  A Saronic Corsair drone boat rescued the pilot, the type's second successful CSAR mission. t…",
+   "link": "https://t.me/OSINTLive/599456",
+   "summary_raw": "OSINTtechnical An American F-16 fighter went down near the Strait of Hormuz today -WSJ  A Saronic Corsair drone boat rescued the pilot, the type's second successful CSAR mission. tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-04T23:14:06+00:00",
+   "collected": "2026-12-05T01:02:09.567092+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "OSINTtechnical An American F-16 fighter went down near the Strait of Hormuz today -WSJ A Saronic Corsair drone boat rescued the pilot, the type's second successful CSAR mission. tweet",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @me_observer_TG"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "0ac26b72bc33c7be",
+   "title": "ELINT News RT @laraseligman: SCOOP from @shelbyholliday: An F-16 jet fighter went down near the Strait of Hormuz on Friday and the pilot was rescued by an American drone boat, acco…",
+   "link": "https://t.me/OSINTLive/599455",
+   "summary_raw": "ELINT News RT @laraseligman: SCOOP from @shelbyholliday: An F-16 jet fighter went down near the Strait of Hormuz on Friday and the pilot was rescued by an American drone boat, according to people familiar with the matter.  https://www.wsj.com/world/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05?mod=author_content_page_1_pos_1 tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-04T23:14:05+00:00",
+   "collected": "2026-12-05T01:02:09.566998+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "ELINT News RT @laraseligman: SCOOP from @shelbyholliday: An F-16 jet fighter went down near the Strait of Hormuz on Friday and the pilot was rescued by an American drone boat, according to people fami",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @me_observer_TG"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "a58c6425875c595b",
+   "title": "OSINTdefender The Wall Street Journal is reporting that a U.S. Air Force F-16 went down near the Strait of Hormuz earlier today saying it's pilot was rescued by an unmanned surface…",
+   "link": "https://t.me/OSINTLive/599454",
+   "summary_raw": "OSINTdefender The Wall Street Journal is reporting that a U.S. Air Force F-16 went down near the Strait of Hormuz earlier today saying it's pilot was rescued by an unmanned surface vessel. https://twitter.com/sentdefender/status/2128988281560080824/photo/1 tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-04T23:14:02+00:00",
+   "collected": "2026-12-05T01:02:09.566849+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "OSINTdefender The Wall Street Journal is reporting that a U.S. Air Force F-16 went down near the Strait of Hormuz earlier today saying it's pilot was rescued by an unmanned surface vessel. https://twi",
+   "angle": null,
+   "corroborated_by": [
+    "Greek City Times",
+    "OSINT613",
+    "Telegram @me_observer_TG"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "29ee61a75786ccad",
+   "title": "⚡️ Wall Street Journal: An F-16 fighter jet crashed near the Strait of Hormuz yesterday, Friday, and its pilot was rescued by a U.S. unmanned vessel 🔹The American fighter jet was c…",
+   "link": "https://t.me/me_observer_TG/1142313",
+   "summary_raw": "⚡️ Wall Street Journal: An F-16 fighter jet crashed near the Strait of Hormuz yesterday, Friday, and its pilot was rescued by a U.S. unmanned vessel 🔹The American fighter jet was carrying out a mission near the Strait of Hormuz when it crashed.",
+   "source": "Telegram @me_observer_TG",
+   "side": "telegram_middle_east",
+   "lang": "en",
+   "published": "2026-12-04T23:11:44+00:00",
+   "collected": "2026-12-05T01:02:09.013050+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "⚡️ Wall Street Journal: An F-16 fighter jet crashed near the Strait of Hormuz yesterday, Friday, and its pilot was rescued by a U.S. unmanned vessel 🔹The American fighter jet was carrying out a missio",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @OSINTLive"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "22c37e7937228af9",
+   "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
+   "link": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
+   "summary_raw": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+   "source": "Al Jazeera English",
+   "side": "international",
+   "lang": "en",
+   "published": "2026-12-04T23:02:12+00:00",
+   "collected": "2026-12-05T01:01:13.319248+00:00",
+   "keywords_hit": [
+    "migrant"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
+   "angle": null
+  },
+  {
+   "id": "2a743b30cd5fad9b",
+   "title": "⚡️ A U.S. F-16 fighter jet crashed near the Strait of Hormuz, and the pilot was rescued by a remotely operated boat, according to The Wall Street Journal.",
+   "link": "https://t.me/me_observer_TG/1142311",
+   "summary_raw": "⚡️ A U.S. F-16 fighter jet crashed near the Strait of Hormuz, and the pilot was rescued by a remotely operated boat, according to The Wall Street Journal.",
+   "source": "Telegram @me_observer_TG",
+   "side": "telegram_middle_east",
+   "lang": "en",
+   "published": "2026-12-04T23:00:32+00:00",
+   "collected": "2026-12-05T01:02:09.012767+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "⚡️ A U.S. F-16 fighter jet crashed near the Strait of Hormuz, and the pilot was rescued by a remotely operated boat, according to The Wall Street Journal.",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "Telegram @OSINTLive"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "a43ead2e51f1cbd7",
+   "title": "The Future of Free Enterprise and Limited Government: A Conversation with Senator Rand Paul - Cato Institute",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPblU2eUplSGR4eHVlLWlzWFo0N21NaFNJc1JudzcxbXBTb2h0RllTSlRkenBLYlNsZElvMXlYWGRwaWFZc2JBTXlNeXY1N1lqTHJ2cmhTeG5PM1c4eHBWUlBIb053VVFUVFBzaFZpZkxsd245bVBDVEVkRVJWR3dYN0J0eHM5WGN5UHdXQ0h3N0pITV9xNDRoZDhkNWVzYUF4T0E?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPblU2eUplSGR4eHVlLWlzWFo0N21NaFNJc1JudzcxbXBTb2h0RllTSlRkenBLYlNsZElvMXlYWGRwaWFZc2JBTXlNeXY1N1lqTHJ2cmhTeG5PM1c4eHBWUlBIb053VVFUVFBzaFZpZkxsd245bVBDVEVkRVJWR3dYN0J0eHM5WGN5UHdXQ0h3N0pITV9xNDRoZDhkNWVzYUF4T0E?oc=5\" target=\"_blank\">The Future of Free Enterprise and Limited Government: A Conversation with Senator Rand Paul</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cato Institute</font>",
+   "source": "Cato Institute",
+   "side": "conservative_lib",
+   "lang": "en",
+   "published": "2026-12-04T22:48:23+00:00",
+   "collected": "2026-12-05T01:01:45.829441+00:00",
+   "keywords_hit": [
+    "free enterprise",
+    "limited government"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "The Future of Free Enterprise and Limited Government: A Conversation with Senator Rand Paul Cato Institute",
+   "angle": null
+  },
+  {
+   "id": "aaf68ad43ba282ae",
+   "title": "COP31 delivered 'tangible progress' on disaster risk reduction, climate adaptation: UN official",
+   "link": "https://www.aa.com.tr/en/world/cop31-delivered-tangible-progress-on-disaster-risk-reduction-climate-adaptation-un-official/4148501",
+   "summary_raw": "UN disaster risk reduction chief Kamal Kishore credits leadership of Türkiye, Australia, cooperation among member states for progress achieved at climate summit",
+   "source": "Anadolu Agency (EN)",
+   "side": "turkish_state",
+   "lang": "en",
+   "published": "2026-12-04T22:34:17+00:00",
+   "collected": "2026-12-05T01:00:50.024315+00:00",
+   "keywords_hit": [
+    "climate",
+    "cop31"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": true,
+   "summary_el": "UN disaster risk reduction chief Kamal Kishore credits leadership of Türkiye, Australia, cooperation among member states for progress achieved at climate summit",
+   "angle": null,
+   "corroborated_by": [
+    "Guardian Environment"
+   ]
+  },
+  {
+   "id": "a0f24041f5a5d7ac",
+   "title": "Τυνησία: Τουλάχιστον 23 μετανάστες πνίγηκαν όταν βυθίστηκε το πλοιάριο στο οποίο επέβαιναν",
+   "link": "https://www.tanea.gr/2026/12/05/world/tynisia-toulaxiston-23-metanastes-pnigikan-otan-vythistike-to-ploiario-sto-opoio-epevainan/",
+   "summary_raw": "Δεκαπέντε άτομα διασώθηκαν από τις αρχές μετά το ναυάγιο, ενώ μεταξύ των θυμάτων περιλαμβάνονται τέσσερα παιδιά σύμφωνα με το Τυνησιακό Παρατηρητήριο Ανθρωπίνων Δικαιωμάτων",
+   "source": "Τα Νέα",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-04T22:32:28+00:00",
+   "collected": "2026-12-05T01:01:31.253553+00:00",
+   "keywords_hit": [
+    "ναυάγι"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Δεκαπέντε άτομα διασώθηκαν από τις αρχές μετά το ναυάγιο, ενώ μεταξύ των θυμάτων περιλαμβάνονται τέσσερα παιδιά σύμφωνα με το Τυνησιακό Παρατηρητήριο Ανθρωπίνων Δικαιωμάτων",
+   "angle": null,
+   "corroborated_by": [
+    "Πενταπόσταγμα"
+   ]
+  },
+  {
+   "id": "f7ff400aff5568a2",
+   "title": "HHS Report Slams Democrats' Whitewash of Rampant Smuggling of 'Unaccompanied Migrant Children'",
+   "link": "https://www.breitbart.com/immigration/2026/12/04/hhs-report-slams-democrats-whitewash-of-rampant-smuggling-of-unaccompanied-migrant-children/",
+   "summary_raw": "<p>The Trump Department of Health and Human Services (HHS) and its Office of Refugee Resettlement (ORR) recently published a report detailing the massive fraud and abuse in the Biden administration's Unaccompanied Alien Children (UAC) program that includes falsified documents, filings fraudulently claiming children as family members, and adults posing as children to gain entry to the U.S.</p>\n<p>The post <a href=\"https://www.breitbart.com/immigration/2026/12/04/hhs-report-slams-democrats-whitewash-of-rampant-smuggling-of-unaccompanied-migrant-children/\" rel=\"nofollow\">HHS Report Slams Democrats&#8217; Whitewash of Rampant Smuggling of &#8216;Unaccompanied Migrant Children&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-04T22:21:04+00:00",
+   "collected": "2026-12-05T01:01:35.706422+00:00",
+   "keywords_hit": [
+    "migrant",
+    "smuggl",
+    "refugee",
+    "unaccompanied",
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "The Trump Department of Health and Human Services (HHS) and its Office of Refugee Resettlement (ORR) recently published a report detailing the massive fraud and abuse in the Biden administration's Una",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "658d3e4dcfbabba8",
+   "title": "John Bolton Sentenced to 6 Months in Prison",
+   "link": "https://www.breitbart.com/politics/2026/12/04/john-bolton-sentenced-6-months-prison/",
+   "summary_raw": "<p>Former national security adviser John Bolton has been sentenced to six months in prison for mishandling classified information.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/12/04/john-bolton-sentenced-6-months-prison/\" rel=\"nofollow\">John Bolton Sentenced to 6 Months in Prison</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-04T21:45:32+00:00",
+   "collected": "2026-12-05T01:01:35.698655+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Former national security adviser John Bolton has been sentenced to six months in prison for mishandling classified information. The post John Bolton Sentenced to 6 Months in Prison appeared first on B",
+   "angle": null
+  },
+  {
+   "id": "6ccba361338e109e",
+   "title": "Κλιματική κρίση και ενέργεια: Τριπλασιασμός της πυρηνικής ισχύος",
+   "link": "https://www.kathimerini.gr/visual/infographics/564631438/klimatiki-krisi-kai-energeia-triplasiasmos-tis-pyrinikis-ischyos/",
+   "summary_raw": "Η πυρηνική ενέργεια επανέρχεται στο επίκεντρο, λόγω της ενεργειακής ασφάλειας και των απαιτήσεων της ΑΙ.",
+   "source": "Καθημερινή",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-04T21:27:59+00:00",
+   "collected": "2026-12-05T01:01:29.787106+00:00",
+   "keywords_hit": [
+    "πυρηνικ",
+    "κλιματικ"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Η πυρηνική ενέργεια επανέρχεται στο επίκεντρο, λόγω της ενεργειακής ασφάλειας και των απαιτήσεων της ΑΙ.",
+   "angle": null
+  },
+  {
+   "id": "dacf5220abb7905e",
+   "title": "Τυνησία: Τουλάχιστον 23 μετανάστες πνίγηκαν μετά τη βύθιση πλοιαρίου στο οποίο επέβαιναν",
+   "link": "https://www.pentapostagma.gr/kosmos/7401727_tynisia-toylahiston-23-metanastes-pnigikan-meta-ti-bythisi-ploiarioy-sto-opoio",
+   "summary_raw": "Σύμφωνα με τον Διεθνή Οργανισμό Μετανάστευσης, η κεντρική Μεσόγειος είναι η φονικότερη μεταναστευτική διαδρομή στον...",
+   "source": "Πενταπόσταγμα",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-04T21:06:20+00:00",
+   "collected": "2026-12-05T01:01:10.344279+00:00",
+   "keywords_hit": [
+    "μεταναστ"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Σύμφωνα με τον Διεθνή Οργανισμό Μετανάστευσης, η κεντρική Μεσόγειος είναι η φονικότερη μεταναστευτική διαδρομή στον...",
+   "angle": null,
+   "corroborated_by": [
+    "Τα Νέα"
+   ]
+  },
+  {
+   "id": "66532f1189cdb2ed",
+   "title": "Experts Warn of Qatar’s $400 Billion Influence Campaign in US",
+   "link": "https://www.dailysignal.com/2026/12/04/experts-warn-of-qatars-400-billion-influence-campaign-in-us/",
+   "summary_raw": "Summary Qatari donors appear to be conducting a massive influence campaign by spending hundreds of billions in the United States, national security experts warned at a Capitol Hill briefing Thursday.&#160; Donors from the oil-rich nation with about 330,000 citizens spent $400 billion in the U.S., much of it to influence schools and universities.&#160;“That is over...",
+   "source": "Daily Signal",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-04T20:28:47+00:00",
+   "collected": "2026-12-05T01:01:35.912563+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Summary Qatari donors appear to be conducting a massive influence campaign by spending hundreds of billions in the United States, national security experts warned at a Capitol Hill briefing Thursday. ",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
+   ]
+  },
+  {
+   "id": "cc5fb3212866c526",
+   "title": "‘RuPaul’s Drag Race’ Star Trashes Church and Family that ‘Indoctrinated’ Him into Voting for Trump",
+   "link": "https://www.breitbart.com/entertainment/2026/12/04/rupauls-drag-race-star-trashes-church-and-family-that-indoctrinated-him-into-voting-for-trump/",
+   "summary_raw": "<p>Tammy Fay Carrington, a drag queen cast member of \"RuPaul’s Drag Race\" season 19, is now ripping his family and Christianity and saying that he was \"indoctrinated\" into voting for Donald Trump in 2020.</p>\n<p>The post <a href=\"https://www.breitbart.com/entertainment/2026/12/04/rupauls-drag-race-star-trashes-church-and-family-that-indoctrinated-him-into-voting-for-trump/\" rel=\"nofollow\">‘RuPaul’s Drag Race’ Star Trashes Church and Family that ‘Indoctrinated’ Him into Voting for Trump</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-04T20:17:09+00:00",
+   "collected": "2026-12-05T01:01:35.705732+00:00",
+   "keywords_hit": [
+    "christianity",
+    "christian",
+    "church",
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Tammy Fay Carrington, a drag queen cast member of \"RuPaul’s Drag Race\" season 19, is now ripping his family and Christianity and saying that he was \"indoctrinated\" into voting for Donald Trump in 2020",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "190a7eaeee77c832",
+   "title": "NY Times: Having Fewer Migrants Leads to Higher Wages",
+   "link": "https://www.breitbart.com/economy/2026/12/04/ny-times-having-fewer-migrants-leads-to-higher-wages/",
+   "summary_raw": "<p>President Donald Trump's low-migration economy seems to be generating higher wages for Americans, an article in the New York Times says.</p>\n<p>The post <a href=\"https://www.breitbart.com/economy/2026/12/04/ny-times-having-fewer-migrants-leads-to-higher-wages/\" rel=\"nofollow\">NY Times: Having Fewer Migrants Leads to Higher Wages</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-04T20:16:44+00:00",
+   "collected": "2026-12-05T01:01:35.705994+00:00",
+   "keywords_hit": [
+    "migrant",
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "President Donald Trump's low-migration economy seems to be generating higher wages for Americans, an article in the New York Times says. The post NY Times: Having Fewer Migrants Leads to Higher Wages ",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "b23e652575b36478",
+   "title": "Ρωσία: Τι γνωρίζουμε για τη φονική έκρηξη σε ερευνητικό κέντρο – Για πειράματα με μη πυρηνικά εκρηκτικά μιλάει ο ΙΑΕΑ",
+   "link": "https://www.efsyn.gr/kosmos/1523963/rosia-ti-gnorizoyme-gia-ti-foniki-ekrixi-se-ereynitiko-kentro-gia-peiramata-me-mi-pyrinika-ekriktika-milaei-o-iaea/",
+   "summary_raw": "Σκοτώθηκαν πέντε μέλη του προσωπικού, για «έκρηξη πυρίτιδας σε εργαστήριο κατασκευής συνηθισμένων πυρομαχικών», μιλούν οι ρωσικές αρχές.",
+   "source": "Εφημερίδα των Συντακτών",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-04T20:09:17+00:00",
+   "collected": "2026-12-05T01:01:32.308066+00:00",
+   "keywords_hit": [
+    "πυρηνικ"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Σκοτώθηκαν πέντε μέλη του προσωπικού, για «έκρηξη πυρίτιδας σε εργαστήριο κατασκευής συνηθισμένων πυρομαχικών», μιλούν οι ρωσικές αρχές.",
+   "angle": null,
+   "corroborated_by": [
+    "OnAlert"
+   ]
+  },
+  {
+   "id": "5f95ebfb60716abc",
+   "title": "Οι ξένοι προστάτες ξαναμοιράζουν την τράπουλα στη Λιβύη - slpress.gr",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjVzRVl0Ymk3OEtBa2JYQlAtdVpjaUZIT3k5WXNlVHhOVXlDd25tRkpISE1UMW9idG52WmRfZk9iU0dSSHFfTmRiWU1iREtXRnA2ZGJldXdnS2ZMWDZNZ2pvbEtFVUZUelFmdGVjU2xzWTExc3ViV1lTYUVieUxyOXd2Zl9ZbkdNal840gGQAUFVX3lxTE1SS3FsN1k0VXpkMmQ0cnlMTHRwcnhjdVlEUWhmMTlsQVlxNEpIbldnbk0xLUp1SFZfaDZGYV90dmdTTEJTTUpuZHhnNU94Q1cxYzlMWTJaV2piRkRLVm53WGpVOHVjM1U5QUkxMDhUdHNRSEpXNk1xZVd3cEg1NllaOVBVVVBNVDNpb2hnVjAtcw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjVzRVl0Ymk3OEtBa2JYQlAtdVpjaUZIT3k5WXNlVHhOVXlDd25tRkpISE1UMW9idG52WmRfZk9iU0dSSHFfTmRiWU1iREtXRnA2ZGJldXdnS2ZMWDZNZ2pvbEtFVUZUelFmdGVjU2xzWTExc3ViV1lTYUVieUxyOXd2Zl9ZbkdNal840gGQAUFVX3lxTE1SS3FsN1k0VXpkMmQ0cnlMTHRwcnhjdVlEUWhmMTlsQVlxNEpIbldnbk0xLUp1SFZfaDZGYV90dmdTTEJTTUpuZHhnNU94Q1cxYzlMWTJaV2piRkRLVm53WGpVOHVjM1U5QUkxMDhUdHNRSEpXNk1xZVd3cEg1NllaOVBVVVBNVDNpb2hnVjAtcw?oc=5\" target=\"_blank\">Οι ξένοι προστάτες ξαναμοιράζουν την τράπουλα στη Λιβύη</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">slpress.gr</font>",
+   "source": "SLpress",
+   "side": "greek_analysis",
+   "lang": "el",
+   "published": "2026-12-04T19:54:11+00:00",
+   "collected": "2026-12-05T01:01:10.147943+00:00",
+   "keywords_hit": [
+    "λιβύη"
+   ],
+   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Οι ξένοι προστάτες ξαναμοιράζουν την τράπουλα στη Λιβύη slpress.gr",
+   "angle": null
+  },
+  {
+   "id": "6f0aba3c141c12bf",
+   "title": "Πυρά Τσίπρα από το Ναύπλιο για «πολιτική λειψυδρία»: Το νερό είναι δημόσιο αγαθό και δεν μπορεί να είναι εμπορεύσιμο",
+   "link": "https://www.in.gr/2026/12/04/politics/politiki-grammateia/pyra-tsipra-apo-to-nayplio-gia-politiki-leipsydria-to-nero-einai-dimosio-agatho-kai-den-mporei-na-einai-emporeysimo/",
+   "summary_raw": "<div><img alt=\"\" class=\"attachment-medium_large size-medium_large wp-post-image\" height=\"512\" src=\"https://www.in.gr/wp-content/uploads/2026/12/7190868-768x512.jpg\" style=\"margin-bottom: 15px;\" width=\"768\" /></div>\n<p>Στο πλαίσιο της περιοδείας του στην Αργολίδα, ο πρώην πρωθυπουργός συναντήθηκε με τοπικούς φορείς για τη διαχείριση των υδάτινων πόρων και κατήγγειλε όσους αντιμετωπίζουν την κλιματική κρίση ως ευκαιρία εμπορικής εκμετάλλευσης.</p>\n<p>The post <a href=\"https://www.in.gr/2026/12/04/politics/politiki-grammateia/pyra-tsipra-apo-to-nayplio-gia-politiki-leipsydria-to-nero-einai-dimosio-agatho-kai-den-mporei-na-einai-emporeysimo/\">Πυρά Τσίπρα από το Ναύπλιο για «πολιτική λειψυδρία»: Το νερό είναι δημόσιο αγαθό και δεν μπορεί να είναι εμπορεύσιμο</a> appeared first on <a href=\"https://www.in.gr\">in.gr</a>.</p>",
+   "source": "in.gr",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-04T19:43:36+00:00",
+   "collected": "2026-12-05T01:01:30.096662+00:00",
+   "keywords_hit": [
+    "κλιματικ"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Στο πλαίσιο της περιοδείας του στην Αργολίδα, ο πρώην πρωθυπουργός συναντήθηκε με τοπικούς φορείς για τη διαχείριση των υδάτινων πόρων και κατήγγειλε όσους αντιμετωπίζουν την κλιματική κρίση ως ευκαιρ",
+   "angle": null
+  },
+  {
+   "id": "cb1f8f883f393987",
+   "title": "Outraged China Condemns GTA6 After Finding Tiny Taiwanese Flag in Vice City",
+   "link": "https://www.breitbart.com/asia/2026/12/04/outraged-china-condemns-gta6-after-finding-tiny-taiwanese-flag-in-vice-city/",
+   "summary_raw": "<p>The Chinese state media outlet Global Times expressed outrage on Friday, claiming to be representing the sentiments of Chinese social media users, towards the video game Grand Theft Auto VI (GTA6) after the discovery of a small Taiwanese flag on the outside of a shop in the game.</p>\n<p>The post <a href=\"https://www.breitbart.com/asia/2026/12/04/outraged-china-condemns-gta6-after-finding-tiny-taiwanese-flag-in-vice-city/\" rel=\"nofollow\">Outraged China Condemns GTA6 After Finding Tiny Taiwanese Flag in Vice City</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-04T19:35:35+00:00",
+   "collected": "2026-12-05T01:01:35.703585+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "The Chinese state media outlet Global Times expressed outrage on Friday, claiming to be representing the sentiments of Chinese social media users, towards the video game Grand Theft Auto VI (GTA6) aft",
+   "angle": null,
+   "corroborated_by": [
+    "Cato Institute",
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "ccdd398744b27f9b",
+   "title": "Ρωσία: Πώς έγινε το δυστύχημα στο πυρηνικό κέντρο του Σαρόφ",
+   "link": "https://www.kathimerini.gr/world/564633217/rosia-pos-egine-to-polynekro-dystychima-sto-pyriniko-kentro-toy-sarof/",
+   "summary_raw": "Δεν υπάρχουν ενδείξεις διαρροής ραδιενέργειας από την εγκατάσταση μετά το δυστύχημα με πέντε νεκρούς.",
+   "source": "Καθημερινή",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-04T19:23:33+00:00",
+   "collected": "2026-12-05T01:01:29.788787+00:00",
+   "keywords_hit": [
+    "πυρηνικ"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Δεν υπάρχουν ενδείξεις διαρροής ραδιενέργειας από την εγκατάσταση μετά το δυστύχημα με πέντε νεκρούς.",
+   "angle": null
+  },
+  {
+   "id": "3eabc8e970d5c928",
+   "title": "Nolte: British Government Ready to Force People Who Don’t Watch BBC to Pay for BBC",
+   "link": "https://www.breitbart.com/the-media/2026/12/04/nolte-british-government-ready-to-force-people-who-dont-watch-bbc-to-pay-for-bbc/",
+   "summary_raw": "<p>The far-left, disgraced, Jew-hating BBC is so unpopular with the British people that the fascist British government is ready to force Brits who don’t watch the BBC to still pay for the BBC.</p>\n<p>The post <a href=\"https://www.breitbart.com/the-media/2026/12/04/nolte-british-government-ready-to-force-people-who-dont-watch-bbc-to-pay-for-bbc/\" rel=\"nofollow\">Nolte: British Government Ready to Force People Who Don’t Watch BBC to Pay for BBC</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-04T19:18:31+00:00",
+   "collected": "2026-12-05T01:01:35.703943+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "The far-left, disgraced, Jew-hating BBC is so unpopular with the British people that the fascist British government is ready to force Brits who don’t watch the BBC to still pay for the BBC. The post N",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "9f341f02946bca3d",
+   "title": "Climate Politics - Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzbEJvakFGbzJKcUllbXZST1ZudlZQanIzMk9WNkkzclZPMXdBQVJtd1ptR2p0X0ltTHlJb2taZFlSeFFORkVPZ013bVpBMXo3d25abTA1b3M1aEVt?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzbEJvakFGbzJKcUllbXZST1ZudlZQanIzMk9WNkkzclZPMXdBQVJtd1ptR2p0X0ltTHlJb2taZFlSeFFORkVPZ013bVpBMXo3d25abTA1b3M1aEVt?oc=5\" target=\"_blank\">Climate Politics</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Bloomberg.com</font>",
+   "source": "Bloomberg Green",
+   "side": "green_intl",
+   "lang": "en",
+   "published": "2026-12-04T19:16:29+00:00",
+   "collected": "2026-12-05T01:01:18.428642+00:00",
+   "keywords_hit": [
+    "climate"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Climate Politics Bloomberg.com",
+   "angle": null,
+   "corroborated_by": [
+    "Grist"
+   ]
+  },
+  {
+   "id": "43f805978083ca04",
+   "title": "Ανάλυση: Το ιδιοκτησιακό και νομικό καθεστώς των τουρκικών F-35 στις ΗΠΑ",
+   "link": "https://flight.com.gr/analysis-of-the-ownership-and-legal-status-of-turkish-f-35s-in-the-u-s/?utm_source=rss&utm_medium=rss&utm_campaign=analysis-of-the-ownership-and-legal-status-of-turkish-f-35s-in-the-u-s",
+   "summary_raw": "<p>Τα έξι F-35 που κατασκευάστηκαν για την Τουρκία αλλά δεν παραδόθηκαν ποτέ, βρέθηκαν στο επίκεντρο της επίσκεψης του υπουργού Άμυνας Γιασάρ Γκιουλέρ στην Καλιφόρνια. Η επίσκεψη, την οποία επιβεβαίωσε το Πεντάγωνο, πραγματοποιείται ενώ η Άγκυρα επιδιώκει την επιστροφή της στο πρόγραμμα, από το οποίο αποκλείστηκε το 2019 λόγω της απόκτησης των ρωσικών S-400. Αποτελεί μια [&#8230;]<br />\n</p>\n<p>Το άρθρο <a href=\"https://flight.com.gr/analysis-of-the-ownership-and-legal-status-of-turkish-f-35s-in-the-u-s/\">Ανάλυση: Το ιδιοκτησιακό και νομικό καθεστώς των τουρκικών F-35 στις ΗΠΑ</a> εμφανίστηκε πρώτα στο <a href=\"https://flight.com.gr\">ΠΤΗΣΗ</a>.</p>",
+   "source": "Πτήση & Διάστημα",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-04T18:59:00+00:00",
+   "collected": "2026-12-05T01:00:54.062778+00:00",
+   "keywords_hit": [
+    "f-35",
+    "s-400"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Τα έξι F-35 που κατασκευάστηκαν για την Τουρκία αλλά δεν παραδόθηκαν ποτέ, βρέθηκαν στο επίκεντρο της επίσκεψης του υπουργού Άμυνας Γιασάρ Γκιουλέρ στην Καλιφόρνια. Η επίσκεψη, την οποία επιβεβαίωσε τ",
+   "angle": null,
+   "corroborated_by": [
+    "Defence Point"
+   ],
+   "locations": [
+    {
+     "name": "Άγκυρα",
+     "lat": 39.93,
+     "lon": 32.86
+    }
+   ]
+  },
+  {
+   "id": "bb2bc3d0f198e43b",
+   "title": "World Economic Forum Announces Central Banker Christine Lagarde as Next Chair",
+   "link": "https://www.breitbart.com/europe/2026/12/04/world-economic-forum-announces-central-banker-lagarde-as-next-chair/",
+   "summary_raw": "<p>The World Economic Forum has announced that outgoing European Central Bank president Christine Lagarde will lead the globalist organisation as its next chairwoman.</p>\n<p>The post <a href=\"https://www.breitbart.com/europe/2026/12/04/world-economic-forum-announces-central-banker-lagarde-as-next-chair/\" rel=\"nofollow\">World Economic Forum Announces Central Banker Christine Lagarde as Next Chair</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-04T18:54:25+00:00",
+   "collected": "2026-12-05T01:01:35.704984+00:00",
+   "keywords_hit": [
+    "globalist"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "The World Economic Forum has announced that outgoing European Central Bank president Christine Lagarde will lead the globalist organisation as its next chairwoman. The post World Economic Forum Announ",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "863da73c72b4dd50",
+   "title": "Kuzey Kıbrıs’ta seçim: UBP’nin kalesi İskele CTP’ye geçebilir mi?",
+   "link": "https://medyascope.tv/2026/12/04/kuzey-kibrista-secim-ubpnin-kalesi-iskele-ctpye-gecebilir-mi/",
+   "summary_raw": "<p>Kuzey Kıbrıs'ta 6 Aralık seçimleri öncesinde UBP'nin geleneksel kalelerinden İskele'de CTP'nin belediyeyi kazanabileceği konuşuluyor. İktidara yönelik tepkiler sandığa nasıl yansıyacak? </p>\n<p><a href=\"https://medyascope.tv/2026/12/04/kuzey-kibrista-secim-ubpnin-kalesi-iskele-ctpye-gecebilir-mi/\">Kuzey Kıbrıs&#8217;ta seçim: UBP&#8217;nin kalesi İskele CTP&#8217;ye geçebilir mi?</a> <a href=\"https://medyascope.tv\">Medyascope</a></p>",
+   "source": "Medyascope (τουρκική αντιπολίτευση)",
+   "side": "turkish_opposition",
+   "lang": "tr",
+   "published": "2026-12-04T18:30:00+00:00",
+   "collected": "2026-12-05T01:01:16.782655+00:00",
+   "keywords_hit": [
+    "kıbrıs"
+   ],
+   "category": "Κυπριακό",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Kuzey Kıbrıs'ta 6 Aralık seçimleri öncesinde UBP'nin geleneksel kalelerinden İskele'de CTP'nin belediyeyi kazanabileceği konuşuluyor. İktidara yönelik tepkiler sandığa nasıl yansıyacak? Kuzey Kıbrıs’t",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Κύπρος",
+     "lat": 34.9,
+     "lon": 33.2
+    }
+   ]
+  },
   {
    "id": "331d556f217baaca",
    "title": "Karasu (Nestos) Belediye Başkanı ve 9 meclis üyesine 2 ay görevden uzaklaştırma cezası",
@@ -588,6 +1835,29 @@
    "angle": null
   },
   {
+   "id": "bbd1392fde526efb",
+   "title": "Friday Feature: Arrows Christian School - Cato Institute",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0UGVSRkJOa09qVmhheUUzUENoMnhFYXlqdDVBeFBkM2g0MXI1UnJyZlhHOTNmNkQ3Q3U1WHpfSGU2VGVCVVNJNklKUWREY2xRa1B5bjFnZl9yRjNqeW0teWZfZllrUE5NSEhUa3JmWWhJZw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTFB0UGVSRkJOa09qVmhheUUzUENoMnhFYXlqdDVBeFBkM2g0MXI1UnJyZlhHOTNmNkQ3Q3U1WHpfSGU2VGVCVVNJNklKUWREY2xRa1B5bjFnZl9yRjNqeW0teWZfZllrUE5NSEhUa3JmWWhJZw?oc=5\" target=\"_blank\">Friday Feature: Arrows Christian School</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cato Institute</font>",
+   "source": "Cato Institute",
+   "side": "conservative_lib",
+   "lang": "en",
+   "published": "2026-12-04T15:05:17+00:00",
+   "collected": "2026-12-05T01:01:45.827640+00:00",
+   "keywords_hit": [
+    "christian"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Friday Feature: Arrows Christian School Cato Institute",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart",
+    "Daily Signal"
+   ]
+  },
+  {
    "id": "b4b78e4f2947c34d",
    "title": "Autonomous tracked supply vehicle tested in Sweden",
    "link": "https://www.electrive.com/2026/12/04/autonomous-tracked-supply-vehicle-tested-in-sweden/",
@@ -706,6 +1976,25 @@
    ]
   },
   {
+   "id": "e96f59b9700e1221",
+   "title": "Eisenkot Aims to Form Broad Government",
+   "link": "https://www.osint613.com/post/eisenkot-aims-to-form-broad-government-29864",
+   "summary_raw": "Eisenkot: \"I am working to form a government as broad as possible next week. If I do not succeed - I will form a minority government, and I will work to expand it. I will not hesitate to return to the voter\"",
+   "source": "OSINT613",
+   "side": "osint_middle_east",
+   "lang": "en",
+   "published": "2026-12-04T14:10:54+00:00",
+   "collected": "2026-12-05T01:01:36.045816+00:00",
+   "keywords_hit": [
+    "minority"
+   ],
+   "category": "Διπλωματία",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Eisenkot: \"I am working to form a government as broad as possible next week. If I do not succeed - I will form a minority government, and I will work to expand it. I will not hesitate to return to the",
+   "angle": null
+  },
+  {
    "id": "2d0fcfc9f389b7b5",
    "title": "İlklerin SİHA’sı Bayraktar TB3, 10.000 başarılı uçuş saatini geride bıraktı!",
    "link": "https://www.defenceturk.net/ilklerin-sihasi-bayraktar-tb3-10-000-basarili-ucus-saatini-geride-birakti",
@@ -790,6 +2079,25 @@
    ]
   },
   {
+   "id": "f369611a5b258e96",
+   "title": "Γιατί ο Ερντογάν αναβάλλει τη νομοθέτηση της “Γαλάζιας Πατρίδας” - slpress.gr",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN0tFMjY1OUZpaUwwTTZCMTFZNXZoeVgxV2R6YXdab3hGSVJLQU5pY0psVjdCVHZpNEdLamwxTmoyLVZIUF8tVHFJaWdfd1MxdVhhd3Fkcm9MQ1FTZFZkaUtYMFlLUWVRcVlqdTF2Tk50UzNNRFFVY1FVTjMtcmYwaTdHSUlSYkVPeEJ6YlU5QmZGUFFyR1HSAZsBQVVfeXFMUG1YSlNBaDM2d1lpb3Ezc1V5bUpqN25GWVV3MlBHSTUtT3dUYk9qb2lFYWZRUkZrN3EzTjVxV3hkWnVLejg4RWhzcUNkS0lVcE9UREVPcFlpOG4ycml2WkpYVzJZbEFiRmJ1bEV0UmRWZHFudVBLMmVqV0hFYmhlV05COThMcjV2V2NEcHhHYnYtMVZEMF8zYjF1WFU?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQN0tFMjY1OUZpaUwwTTZCMTFZNXZoeVgxV2R6YXdab3hGSVJLQU5pY0psVjdCVHZpNEdLamwxTmoyLVZIUF8tVHFJaWdfd1MxdVhhd3Fkcm9MQ1FTZFZkaUtYMFlLUWVRcVlqdTF2Tk50UzNNRFFVY1FVTjMtcmYwaTdHSUlSYkVPeEJ6YlU5QmZGUFFyR1HSAZsBQVVfeXFMUG1YSlNBaDM2d1lpb3Ezc1V5bUpqN25GWVV3MlBHSTUtT3dUYk9qb2lFYWZRUkZrN3EzTjVxV3hkWnVLejg4RWhzcUNkS0lVcE9UREVPcFlpOG4ycml2WkpYVzJZbEFiRmJ1bEV0UmRWZHFudVBLMmVqV0hFYmhlV05COThMcjV2V2NEcHhHYnYtMVZEMF8zYjF1WFU?oc=5\" target=\"_blank\">Γιατί ο Ερντογάν αναβάλλει τη νομοθέτηση της “Γαλάζιας Πατρίδας”</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">slpress.gr</font>",
+   "source": "SLpress",
+   "side": "greek_analysis",
+   "lang": "el",
+   "published": "2026-12-04T13:55:49+00:00",
+   "collected": "2026-12-05T01:01:10.148578+00:00",
+   "keywords_hit": [
+    "ερντογάν"
+   ],
+   "category": "Ελληνοτουρκικά",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Γιατί ο Ερντογάν αναβάλλει τη νομοθέτηση της “Γαλάζιας Πατρίδας” slpress.gr",
+   "angle": null
+  },
+  {
    "id": "707216367fcd0c11",
    "title": "Polish government warns citizens about attending German Christmas markets",
    "link": "https://rmx.news/article/polish-government-warns-citizens-about-attending-german-christmas-markets/",
@@ -826,6 +2134,26 @@
    "severity": 3,
    "turkish_narrative": false,
    "summary_el": "Την ολοκλήρωση του τερματικού LNG στο Βασιλικό και την πλήρη διερεύνηση της υπόθεσης θέτει ως παράλληλους στόχους η Κυβέρνηση, με γνώμονα την προστασία του δημοσίου συμφέροντος, όπως δήλωσε ο Υπουργός",
+   "angle": null
+  },
+  {
+   "id": "bf174a5cb44871ef",
+   "title": "The Netherlands: Judge orders fines to be reinstated for government department processing asylum applications - InfoMigrants",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdGx4TUQxYjFQZ3dEeWI5NWtad2lGNzZ2b01wVFAzRXJZQkFCckxvOWd0Qm10UTYyalFBOUpMSkNtZ1phdzhuNXVyVi1LWFBWaC1JNHRGUkRuNnpKczk1M0twdjZlZ3JsVEFMUVBWc1E0a3JpUnNUd2ZkeVBGZWlNcF9UZXlWRG9LQUJUXzh3NVk0dFR0dTdOZkpmUHQzbkg0MkpTcE1VZHZTcHVmTnRLRVl4cnlZeEl6Rk13ZkZESzFRNFFMLS1CSGxGZWtHeXlTN3VBUVRITXFpdTVfN0psMlFCNnFDUQ?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdGx4TUQxYjFQZ3dEeWI5NWtad2lGNzZ2b01wVFAzRXJZQkFCckxvOWd0Qm10UTYyalFBOUpMSkNtZ1phdzhuNXVyVi1LWFBWaC1JNHRGUkRuNnpKczk1M0twdjZlZ3JsVEFMUVBWc1E0a3JpUnNUd2ZkeVBGZWlNcF9UZXlWRG9LQUJUXzh3NVk0dFR0dTdOZkpmUHQzbkg0MkpTcE1VZHZTcHVmTnRLRVl4cnlZeEl6Rk13ZkZESzFRNFFMLS1CSGxGZWtHeXlTN3VBUVRITXFpdTVfN0psMlFCNnFDUQ?oc=5\" target=\"_blank\">The Netherlands: Judge orders fines to be reinstated for government department processing asylum applications</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoMigrants</font>",
+   "source": "InfoMigrants",
+   "side": "migration",
+   "lang": "en",
+   "published": "2026-12-04T13:11:11+00:00",
+   "collected": "2026-12-05T01:01:04.016353+00:00",
+   "keywords_hit": [
+    "migrant",
+    "asylum"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "The Netherlands: Judge orders fines to be reinstated for government department processing asylum applications InfoMigrants",
    "angle": null
   },
   {
@@ -1135,6 +2463,48 @@
    "turkish_narrative": false,
    "summary_el": "Independent verification of the official accounts remains limited, as Sarov is a restricted closed city. Source",
    "angle": null
+  },
+  {
+   "id": "9761f0c2c7468817",
+   "title": "Future of large hydroelectric power project in Scottish Highlands in doubt",
+   "link": "https://www.theguardian.com/business/2026/dec/04/hydroelectric-power-project-scottish-highlands-sse-ofgem",
+   "summary_raw": "<p>Ofgem approves Coire Glas plan for state support – but SSE disappointed by details and will ‘carefully consider’ next steps</p><p>The future of a £3bn plan to build one of Great Britain’s first hydroelectric power projects in 40 years is in doubt after its developer took aim at the industry regulator.</p><p>SSE’s Coire Glas pumped hydro storage project in the Scottish Highlands was among 16 energy storage projects approved by Ofgem for state support on Friday.</p> <a href=\"https://www.theguardian.com/business/2026/dec/04/hydroelectric-power-project-scottish-highlands-sse-ofgem\">Continue reading...</a>",
+   "source": "Guardian Environment",
+   "side": "green_intl",
+   "lang": "en",
+   "published": "2026-12-04T11:21:06+00:00",
+   "collected": "2026-12-05T01:01:19.393338+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Ofgem approves Coire Glas plan for state support – but SSE disappointed by details and will ‘carefully consider’ next steps The future of a £3bn plan to build one of Great Britain’s first hydroelectri",
+   "angle": null,
+   "corroborated_by": [
+    "Inside Climate News"
+   ]
+  },
+  {
+   "id": "57b487837cf3f1f2",
+   "title": "Ρωσία: «Υπό έλεγχο» η κατάσταση στο πυρηνικό κέντρο του Σάροφ μετά το «σοβαρό περιστατικό» που κόστισε τη ζωή 5 εργαζομένων",
+   "link": "https://www.onalert.gr/kosmos/rosia-ypo-elegxo-i-katastasi-sto-pyriniko-kentro-tou-sarof-meta-to-sovaro-peristatiko-pou-kostise-ti-zoi-5-ergazomenon/837998/",
+   "summary_raw": "Το συμβάν σημειώθηκε σε βιομηχανικό χώρο με εγκαταστάσεις μη πυρηνικής παραγωγής, ενώ δεν προέκυψε κανενός είδους κίνδυνος για το περιβάλλον ή για το ευρύ κοινό",
+   "source": "OnAlert",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-04T11:18:31+00:00",
+   "collected": "2026-12-05T01:00:54.837649+00:00",
+   "keywords_hit": [
+    "πυρηνικ"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Το συμβάν σημειώθηκε σε βιομηχανικό χώρο με εγκαταστάσεις μη πυρηνικής παραγωγής, ενώ δεν προέκυψε κανενός είδους κίνδυνος για το περιβάλλον ή για το ευρύ κοινό",
+   "angle": null,
+   "corroborated_by": [
+    "Εφημερίδα των Συντακτών"
+   ]
   },
   {
    "id": "d6f45d2029160177",
@@ -1461,6 +2831,25 @@
    ]
   },
   {
+   "id": "0992977f72c84291",
+   "title": "Marandi: Iran Funds Hamas, Hezbollah",
+   "link": "https://www.osint613.com/post/marandi-iran-funds-hamas-hezbollah-29837",
+   "summary_raw": "Iranian regime mouthpiece Mohammad Marandi: \n\nIran continues to support Hamas and Hizbullah despite the difficulties. It pays \"a lot of money\" to smugglers to get things into Gaza and Lebanon.",
+   "source": "OSINT613",
+   "side": "osint_middle_east",
+   "lang": "en",
+   "published": "2026-12-04T08:55:36+00:00",
+   "collected": "2026-12-05T01:01:36.048487+00:00",
+   "keywords_hit": [
+    "smuggl"
+   ],
+   "category": "Διπλωματία",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Iranian regime mouthpiece Mohammad Marandi: Iran continues to support Hamas and Hizbullah despite the difficulties. It pays \"a lot of money\" to smugglers to get things into Gaza and Lebanon.",
+   "angle": null
+  },
+  {
    "id": "7b92916124dfe12d",
    "title": "Ρωσία: «Εκτακτο περιστατικό με σοβαρές συνέπειες» σε πυρηνικό κέντρο – Πέντε νεκροί",
    "link": "https://www.efsyn.gr/kosmos/1523513/rosia-ektakto-peristatiko-me-sovares-synepeies-se-pyriniko-kentro-sto-nizni-novgkoront/",
@@ -1601,6 +2990,28 @@
      "lat": 39.0,
      "lon": 22.0
     }
+   ]
+  },
+  {
+   "id": "95dd2337a59fa9ea",
+   "title": "Συναγερμός στη Ρωσία: «Σοβαρό περιστατικό» σε ερευνητικό κέντρο που ειδικεύεται στην ανάπτυξη πυρηνικών όπλων",
+   "link": "https://www.onalert.gr/kosmos/synagermos-sti-rosia-sovaro-peristatiko-se-ereynitiko-kentro-pou-eidikeyetai-stin-anaptyksi-pyrinikon-oplon/837930/",
+   "summary_raw": "Η εγκατάσταση φέρεται να ασχολείται μεταξύ άλλων με την παραγωγή κεφαλών για Sarmat, Yars και Bulava, καθώς και για το υποβρύχιο όχημα-τορπίλη Poseidon",
+   "source": "OnAlert",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-04T08:34:12+00:00",
+   "collected": "2026-12-05T01:00:54.838656+00:00",
+   "keywords_hit": [
+    "πυρηνικ"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Η εγκατάσταση φέρεται να ασχολείται μεταξύ άλλων με την παραγωγή κεφαλών για Sarmat, Yars και Bulava, καθώς και για το υποβρύχιο όχημα-τορπίλη Poseidon",
+   "angle": null,
+   "corroborated_by": [
+    "Εφημερίδα των Συντακτών"
    ]
   },
   {
@@ -2438,6 +3849,30 @@
    ]
   },
   {
+   "id": "dd617f3b2e2cfb62",
+   "title": "I have spent my life studying the impact of our rapidly heating world. How can the PM approve this coalmine? | Lesley Hughes",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/04/hunter-valley-coal-mine-approve-federal-government-climate-environment-ecology",
+   "summary_raw": "<p>Australia deserves better than a government that says it wants to be part of the climate solution – and then does the exact opposite</p><p>On Wednesday, while families across five states were being warned to stay out of the extreme heat bearing down on Australia, the Albanese government <a href=\"https://www.theguardian.com/australia-news/2026/dec/03/albanese-government-approves-hunter-valley-operations-singleton-largest-coalmine-expansion-nsw-history\">approved the largest coalmine expansion</a> in New South Wales history.</p><p>Hunter Valley Operations (HVO) has been cutting coal out of the Hunter since 1949. Now it has permission to keep cutting until 2045. Almost a century of two mining areas – this government’s <a href=\"https://www.climatecouncil.org.au/resources/albanese-government-approves-hvo/\">40th and 41st fossil fuel approval</a> – rubber-stamped by a government freshly back from leading climate negotiations at Cop31.</p> <a href=\"https://www.theguardian.com/commentisfree/2026/dec/04/hunter-valley-coal-mine-approve-federal-government-climate-environment-ecology\">Continue reading...</a>",
+   "source": "Guardian Environment",
+   "side": "green_intl",
+   "lang": "en",
+   "published": "2026-12-04T04:21:26+00:00",
+   "collected": "2026-12-05T01:01:19.395334+00:00",
+   "keywords_hit": [
+    "climate",
+    "cop31"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Australia deserves better than a government that says it wants to be part of the climate solution – and then does the exact opposite On Wednesday, while families across five states were being warned t",
+   "angle": null,
+   "corroborated_by": [
+    "Anadolu Agency (EN)",
+    "Inside Climate News"
+   ]
+  },
+  {
    "id": "d8722c506b1f03fe",
    "title": "Illegal Alien Babysitter Charged in Toddler Abduction, ICE Lodges Detainer",
    "link": "https://www.breitbart.com/immigration/2026/12/03/ice-detainer-illegal-alien-babysitter-abduction-loudoun-county-virginia/",
@@ -2689,6 +4124,28 @@
    ]
   },
   {
+   "id": "901040327fbfc810",
+   "title": "Trump Signs Permitting Reform Bill Estimated to Unlock Trillions of Dollars Worth of Projects, Lower Consumers' Energy Costs",
+   "link": "https://www.breitbart.com/politics/2026/12/03/trump-signs-permitting-reform-bill-estimated-to-unlock-trillions-of-dollars-worth-of-projects-lower-consumers-energy-costs/",
+   "summary_raw": "<p>WASHINGTON—President Donald Trump on Thursday signed bipartisan legislation that cuts red tape and speeds up infrastructure projects, unlocks an estimated $1.5 trillion in investment, and codifies his ratepayer-protection pledge. </p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/12/03/trump-signs-permitting-reform-bill-estimated-to-unlock-trillions-of-dollars-worth-of-projects-lower-consumers-energy-costs/\" rel=\"nofollow\">Trump Signs Permitting Reform Bill Estimated to Unlock Trillions of Dollars Worth of Projects, Lower Consumers&#8217; Energy Costs</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-04T01:21:16+00:00",
+   "collected": "2026-12-05T01:01:35.709393+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "WASHINGTON—President Donald Trump on Thursday signed bipartisan legislation that cuts red tape and speeds up infrastructure projects, unlocks an estimated $1.5 trillion in investment, and codifies his",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
    "id": "75e38b4d368ee19f",
    "title": "Trump Defends Nvidia CEO Jensen Huang as ‘Babe Ruth’ of Chip Industry, Calls Out Warren, Blumenthal, Warnock",
    "link": "https://www.breitbart.com/politics/2026/12/03/trump-defends-nvidia-ceo-jensen-huang-as-babe-ruth-of-chip-industry-calls-out-warren-blumenthal-warnock/",
@@ -2905,6 +4362,29 @@
    "angle": null,
    "corroborated_by": [
     "Daily Signal"
+   ]
+  },
+  {
+   "id": "ce56d5d4b4698377",
+   "title": "Πεντάγωνο: \"Κανένα F-35 για την Τουρκία, όσο υπάρχουν οι S-400\" - Defence-point.gr",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR244a0xZMVU2ZzdoZXdLZU50NXBPcDdZNXV2TnVsTmNHSEJXREJBUzVycTZWOG43U01IcjZVMDZtNXdzYnRpdnRzNnJobW16WHZQQ0dia3dPaDVfWjR5M1ViT3h4Q2pBODF1M051MU00b3pfbGpQc2xOMlZ1dmRwR1hzX3pRSlBKTnVFenlrS1BYTFptSnhlU3hUU3RzLVUw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQR244a0xZMVU2ZzdoZXdLZU50NXBPcDdZNXV2TnVsTmNHSEJXREJBUzVycTZWOG43U01IcjZVMDZtNXdzYnRpdnRzNnJobW16WHZQQ0dia3dPaDVfWjR5M1ViT3h4Q2pBODF1M051MU00b3pfbGpQc2xOMlZ1dmRwR1hzX3pRSlBKTnVFenlrS1BYTFptSnhlU3hUU3RzLVUw?oc=5\" target=\"_blank\">Πεντάγωνο: \"Κανένα F-35 για την Τουρκία, όσο υπάρχουν οι S-400\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Defence-point.gr</font>",
+   "source": "Defence Point",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-03T22:27:15+00:00",
+   "collected": "2026-12-05T01:00:53.290230+00:00",
+   "keywords_hit": [
+    "f-35",
+    "s-400"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Πεντάγωνο: \"Κανένα F-35 για την Τουρκία, όσο υπάρχουν οι S-400\" Defence-point.gr",
+   "angle": null,
+   "corroborated_by": [
+    "Πτήση & Διάστημα"
    ]
   },
   {
@@ -3334,6 +4814,25 @@
    "corroborated_by": [
     "Turkish Minute"
    ]
+  },
+  {
+   "id": "3856841d507b911f",
+   "title": "#Ukraine #EU  On December 3, 2026, NATO Secretary General Mark Rutte said allied support for Ukraine had narrowed a funding gap from $8 billion to $3 billion, while warning that Pa…",
+   "link": "https://t.me/OSINTdefender/20901",
+   "summary_raw": "#Ukraine #EU  On December 3, 2026, NATO Secretary General Mark Rutte said allied support for Ukraine had narrowed a funding gap from $8 billion to $3 billion, while warning that Patriot interceptors and other air-defense resources remained limited.   Subscribe to @OSINTdefender Chat room",
+   "source": "Telegram @OSINTdefender",
+   "side": "telegram_osint",
+   "lang": "en",
+   "published": "2026-12-03T19:02:21+00:00",
+   "collected": "2026-12-05T01:02:08.456642+00:00",
+   "keywords_hit": [
+    "patriot"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "#Ukraine #EU On December 3, 2026, NATO Secretary General Mark Rutte said allied support for Ukraine had narrowed a funding gap from $8 billion to $3 billion, while warning that Patriot interceptors an",
+   "angle": null
   },
   {
    "id": "fe4f6a22e3bd9c5d",
@@ -6727,6 +8226,28 @@
    "angle": null
   },
   {
+   "id": "3cd2d89c9da98fc8",
+   "title": "Hydrogen equipment supplier Resato insolvent: ITM Power acquires technology",
+   "link": "https://www.electrive.com/2026/12/02/hydrogen-equipment-supplier-resato-insolvent-itm-power-acquires-technology/",
+   "summary_raw": "<div><img alt=\"Resato itm power\" class=\"attachment-medium size-medium wp-post-image\" height=\"267\" src=\"https://www.electrive.com/media/2026/12/resato-itm-power-2026-400x267.jpg\" style=\"margin-bottom: 15px;\" title=\"resato itm power 2026\" width=\"400\" /></div>Hydrogen equipment supplier Resato Hydrogen Technology is insolvent; ITM Power is acquiring only parts of the business for around three million euros. Tank station operators and fleets face more expensive repairs, tighter supply chains, and potentially closed stations.",
+   "source": "Electrive (EU ηλεκτροκίνηση)",
+   "side": "green_emobility",
+   "lang": "en",
+   "published": "2026-12-02T17:00:00+00:00",
+   "collected": "2026-12-05T01:01:20.130829+00:00",
+   "keywords_hit": [
+    "hydrogen"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Hydrogen equipment supplier Resato Hydrogen Technology is insolvent; ITM Power is acquiring only parts of the business for around three million euros. Tank station operators and fleets face more expen",
+   "angle": null,
+   "corroborated_by": [
+    "Inside Climate News"
+   ]
+  },
+  {
    "id": "4ff07648e2e33bbd",
    "title": "Είσοδος των αντλιών θερμότητας στα προγράμματα ενεργειακής αναβάθμισης - Ο ΔΕΔΔΗΕ δύναται να αναλάβει φορέας υλοποίησης στα «Αλλάζω Σύστημα Θέρμανσης και Θερμοσίφωνα» και «Φωτοβολταϊκά στη Στέγη και στο Χωράφι» - Energypress",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeWtHdW1XbTBwYkxUamdob3A0UTVWdVZnWS1VMjdWeXQ1bmJ1QmVhamt2d1NLaU9vb01KbFJYYXlsQUFRMXAyX2lLVlB2VDZoeTlBSXFDOEloVGpzNVBnRmZBMVVsQ05yaUZucC1zeGpaOHp2bmtSVW1OVFd6ekMyR2cxUWZkVnFNNEZpR01YR2F3aDA4bV9WS1kzYjI5QU8yQTFGZGdvS1RwcndMLWQ1b1FmY25HN1F6Q21Udjl3?oc=5",
@@ -9206,6 +10727,25 @@
    "severity": 3,
    "turkish_narrative": false,
    "summary_el": "Falling gas demand and increased LNG import capacity means domestic storage targets are outdated, the European Commission said.",
+   "angle": null
+  },
+  {
+   "id": "d02626c6bc19626e",
+   "title": "Ν. Ανδρουλάκης: Καταθέτω ερώτηση στον Πρωθυπουργό να έρθει στη Βουλή και να απολογηθεί για το νέο σκάνδαλο με τα «σπιτάκια - E-evros",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTUxJaDR4THpSTUd5VHVpeEJpdm4zX0FWYkJpY3Q4Mm1WaHFaUGxJd1Z0eExfUUsxWnlNUTdmVTdvMXgtVE5abmxmWmlmVlBkTi12N1JzTV9XcWYwQUlOZjNUa0xmTEhfVWJxT0JKWFJDOEhPZ0UzM0VsWTdtUGdFX2dicTRZVFJlWWR0ajlFSi1DNFFabDVLckpWZlFJa0JZN0llajNoZFA2ZjdVblBZeFlOUVlrOXo1OWMtMmxQcXBtLUIzSjdzSk5FbURuQnc1ZDd3ZmJvbXZ3cTFOcTNDdjBfSWZ6MlRIVG14UW91SzE5VTByNkZ1RjNR?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxPTUxJaDR4THpSTUd5VHVpeEJpdm4zX0FWYkJpY3Q4Mm1WaHFaUGxJd1Z0eExfUUsxWnlNUTdmVTdvMXgtVE5abmxmWmlmVlBkTi12N1JzTV9XcWYwQUlOZjNUa0xmTEhfVWJxT0JKWFJDOEhPZ0UzM0VsWTdtUGdFX2dicTRZVFJlWWR0ajlFSi1DNFFabDVLckpWZlFJa0JZN0llajNoZFA2ZjdVblBZeFlOUVlrOXo1OWMtMmxQcXBtLUIzSjdzSk5FbURuQnc1ZDd3ZmJvbXZ3cTFOcTNDdjBfSWZ6MlRIVG14UW91SzE5VTByNkZ1RjNR?oc=5\" target=\"_blank\">Ν. Ανδρουλάκης: Καταθέτω ερώτηση στον Πρωθυπουργό να έρθει στη Βουλή και να απολογηθεί για το νέο σκάνδαλο με τα «σπιτάκια</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">E-evros</font>",
+   "source": "e-Evros",
+   "side": "migration_local",
+   "lang": "el",
+   "published": "2026-12-02T10:40:01+00:00",
+   "collected": "2026-12-05T01:01:28.733604+00:00",
+   "keywords_hit": [
+    "evros"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Ν. Ανδρουλάκης: Καταθέτω ερώτηση στον Πρωθυπουργό να έρθει στη Βουλή και να απολογηθεί για το νέο σκάνδαλο με τα «σπιτάκια E-evros",
    "angle": null
   },
   {
@@ -20484,6 +22024,25 @@
    ]
   },
   {
+   "id": "0ee6de27f3050d3e",
+   "title": "Libya, Tunisia discuss establishing land corridor linking Sabha to Chad and Niger - The Libya Observer",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFl3N0RObEVzVGJOY1kzck9yUl84MWZtTWtrMWNBamxweUV6WXhuLVBWSEdjVzlWMktjSEo2Z1JqdmEtQjFBeXZ1MXBUWHBWN0hjWHBObkNFUUJNUURsNERmeHhGMzQxMlJMNjJiLU9IVmtCb1RwSFpkbk5UMklyXzJRQ3J6ZVJlNUlsampFTjBrenN4OXZqN3dkdG95Mklqc21aTVhKTnBONlRHTFkw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFl3N0RObEVzVGJOY1kzck9yUl84MWZtTWtrMWNBamxweUV6WXhuLVBWSEdjVzlWMktjSEo2Z1JqdmEtQjFBeXZ1MXBUWHBWN0hjWHBObkNFUUJNUURsNERmeHhGMzQxMlJMNjJiLU9IVmtCb1RwSFpkbk5UMklyXzJRQ3J6ZVJlNUlsampFTjBrenN4OXZqN3dkdG95Mklqc21aTVhKTnBONlRHTFkw?oc=5\" target=\"_blank\">Libya, Tunisia discuss establishing land corridor linking Sabha to Chad and Niger</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Libya Observer</font>",
+   "source": "Libya Observer",
+   "side": "north_africa",
+   "lang": "en",
+   "published": "2026-11-29T17:04:50+00:00",
+   "collected": "2026-12-05T01:01:07.432721+00:00",
+   "keywords_hit": [
+    "libya"
+   ],
+   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Libya, Tunisia discuss establishing land corridor linking Sabha to Chad and Niger The Libya Observer",
+   "angle": null
+  },
+  {
    "id": "b59131a0cf43b8a6",
    "title": "Ισραήλ: Αλλάζει στρατηγική ο Άιζενκοτ μετά το ναυάγιο με Νετανιάχου – Σε διαπραγματεύσεις με υπερορθόδοξους – Στόχος ο σχηματισμός κυβέρνησης έως το τέλος της εβδομάδας",
    "link": "https://www.philenews.com/kosmos/article/1802272/israil-allazi-stratigiki-o-aizenkot-meta-to-navagio-me-netaniachou-se-diapragmatefsis-me-iperorthodoxous-stochos-o-schimatismos-kivernisis-eos-to-telos-tis-evdomadas/",
@@ -20884,6 +22443,25 @@
     "Kathimerini (EN)",
     "Liveuamap Middle East"
    ]
+  },
+  {
+   "id": "b3ea5875d70bf792",
+   "title": "Libyan Foreign Ministry denies political arrangements threatening agreements between Libyan parties - The Libya Observer",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMXFpVzlHVVREdjFHU2Z4SUhLRjU3WmZ3N0pabEs4WjFCOXRxdUdGMHJuT2FfaHYxVl9tTlc1TWpoT1ZFRHd2WlAzVU5pOXdQWFR1NmdBLU5Tb2lZcXp6OHNEWGJYZ1M1UGx3eXB2NFJSckwyX3l0dFNEVVNMYUo2TnJyV0RYN2NQcWFIZGRNSlFDRGR3UjFqSVFxSEswSmIxbU1WRXhqemVQTXVNVFRrSHRzUXN0b2FzRGlrLVI2SHA4Zw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMXFpVzlHVVREdjFHU2Z4SUhLRjU3WmZ3N0pabEs4WjFCOXRxdUdGMHJuT2FfaHYxVl9tTlc1TWpoT1ZFRHd2WlAzVU5pOXdQWFR1NmdBLU5Tb2lZcXp6OHNEWGJYZ1M1UGx3eXB2NFJSckwyX3l0dFNEVVNMYUo2TnJyV0RYN2NQcWFIZGRNSlFDRGR3UjFqSVFxSEswSmIxbU1WRXhqemVQTXVNVFRrSHRzUXN0b2FzRGlrLVI2SHA4Zw?oc=5\" target=\"_blank\">Libyan Foreign Ministry denies political arrangements threatening agreements between Libyan parties</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Libya Observer</font>",
+   "source": "Libya Observer",
+   "side": "north_africa",
+   "lang": "en",
+   "published": "2026-11-29T14:39:30+00:00",
+   "collected": "2026-12-05T01:01:07.431826+00:00",
+   "keywords_hit": [
+    "libya"
+   ],
+   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Libyan Foreign Ministry denies political arrangements threatening agreements between Libyan parties The Libya Observer",
+   "angle": null
   },
   {
    "id": "87b90ac4e7688190",
@@ -26657,1645 +28235,6 @@
      "name": "Κύπρος",
      "lat": 34.9,
      "lon": 33.2
-    }
-   ]
-  },
-  {
-   "id": "2f3acaa8947452d7",
-   "title": "Italy: Ukraine's attack on a ship in Benghazi was not coordinated with us.  Antonio Tajani, Italian Foreign Minister: 🔹Allies were not informed of Ukraine's action in Libya, and no…",
-   "link": "https://t.me/me_observer_TG/1138608",
-   "summary_raw": "Italy: Ukraine's attack on a ship in Benghazi was not coordinated with us.  Antonio Tajani, Italian Foreign Minister: 🔹Allies were not informed of Ukraine's action in Libya, and no coordination regarding the attack in Benghazi had taken place. ▫️Zelensky's admission of lying about coordinating attacks on Russian ships 🔹The President of Ukraine admitted in a phone conversation with the Italian Prime Minister that he had lied about coordinating attacks on Benghazi port in Libya with Kyiv's allies. 🔹Volodymyr Zelensky had previously claimed in an interview with the Ukrainian service of the BBC that Ukraine would never carry out such an operation without prior coordination with its partners.",
-   "source": "Telegram @me_observer_TG",
-   "side": "telegram_middle_east",
-   "lang": "en",
-   "published": "2026-11-28T00:30:54+00:00",
-   "collected": "2026-11-28T02:45:20.653426+00:00",
-   "keywords_hit": [
-    "libya",
-    "benghazi"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Italy: Ukraine's attack on a ship in Benghazi was not coordinated with us. Antonio Tajani, Italian Foreign Minister: 🔹Allies were not informed of Ukraine's action in Libya, and no coordination regardi",
-   "angle": null,
-   "corroborated_by": [
-    "Telegram @OSINTLive"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "c38f976f3a49bf4a",
-   "title": "Taiwan holds local elections, referendum on nuclear energy",
-   "link": "https://www.aa.com.tr/en/asia-pacific/taiwan-holds-local-elections-referendum-on-nuclear-energy/4141091",
-   "summary_raw": "Voters to elect officials for 11,051 local government positions, decide on reversing nuclear-free energy policy",
-   "source": "Anadolu Agency (EN)",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-11-28T00:02:27+00:00",
-   "collected": "2026-11-28T02:43:58.580786+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Voters to elect officials for 11,051 local government positions, decide on reversing nuclear-free energy policy",
-   "angle": null,
-   "corroborated_by": [
-    "Al Jazeera English"
-   ]
-  },
-  {
-   "id": "7a0b48bd693b3e1f",
-   "title": "The phony war for Trump’s crown",
-   "link": "https://unherd.com/2026/11/the-phoney-war-for-trumps-crown/?edition=us",
-   "summary_raw": "A Rubio-Vance race isn’t guaranteed",
-   "source": "UnHerd",
-   "side": "conservative_uk",
-   "lang": "en",
-   "published": "2026-11-28T00:02:25+00:00",
-   "collected": "2026-11-29T01:20:51.509866+00:00",
-   "keywords_hit": [
-    "trump",
-    "vance"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "A Rubio-Vance race isn’t guaranteed",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart",
-    "Cato Institute",
-    "Competitive Enterprise Institute"
-   ]
-  },
-  {
-   "id": "2d7044da7b2b3ce9",
-   "title": "Yunanistan Ticaret ve Girişimcilik Konfederasyonu’ndan ticaret sektörüne 700 milyon euroluk destek paketi önerisi - Παρατηρητής της Θράκης",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSGhUS3J6UUdPLXI5MnlzQWNhUTVIYUpNU2xpeS1zSEJ1RVFCTEkxSy1rR1FUNW5odnZkZ0JELVVfNlY1b0ZEUmQ1X3hYd3BGSEZ5MVlJUXpUQk9KR0dCbEdCRUIweU5aQkVOeU94WVpjb1Y5N1NlR09MLXhQMXY5T3hGZUZvUW9tY2RhY2NTd3FpcDZhal9pNDNPaEhfMWFzZ0tlT290a2VlNTRjTlhXRDRtdklOWDZpWk51QUFvT0VfeWxFRkdiZEk2OWNQeFF3QVgxNFlhcGllM2hzRzY3cjI2UTJGY0Y3bkhlcGdGeFRsOEY0Nk04Y3Y0SQ?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSGhUS3J6UUdPLXI5MnlzQWNhUTVIYUpNU2xpeS1zSEJ1RVFCTEkxSy1rR1FUNW5odnZkZ0JELVVfNlY1b0ZEUmQ1X3hYd3BGSEZ5MVlJUXpUQk9KR0dCbEdCRUIweU5aQkVOeU94WVpjb1Y5N1NlR09MLXhQMXY5T3hGZUZvUW9tY2RhY2NTd3FpcDZhal9pNDNPaEhfMWFzZ0tlT290a2VlNTRjTlhXRDRtdklOWDZpWk51QUFvT0VfeWxFRkdiZEk2OWNQeFF3QVgxNFlhcGllM2hzRzY3cjI2UTJGY0Y3bkhlcGdGeFRsOEY0Nk04Y3Y0SQ?oc=5\" target=\"_blank\">Yunanistan Ticaret ve Girişimcilik Konfederasyonu’ndan ticaret sektörüne 700 milyon euroluk destek paketi önerisi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Παρατηρητής της Θράκης</font>",
-   "source": "Παρατηρητής της Θράκης",
-   "side": "thrace_greek",
-   "lang": "el",
-   "published": "2026-11-28T00:00:00+00:00",
-   "collected": "2026-11-30T00:22:28.523987+00:00",
-   "keywords_hit": [
-    "yunanistan",
-    "θράκη",
-    "yunan"
-   ],
-   "category": "Θράκη",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Yunanistan Ticaret ve Girişimcilik Konfederasyonu’ndan ticaret sektörüne 700 milyon euroluk destek paketi önerisi Παρατηρητής της Θράκης",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    },
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "b7afc187649781fc",
-   "title": "At least eight found dead on migrant boat off Spain’s Canary Islands",
-   "link": "https://www.aljazeera.com/news/2026/11/27/at-least-eight-found-dead-on-migrant-boat-off-spains-canary-islands?traffic_source=rss",
-   "summary_raw": "Six people airlifted to hospital in serious condition, Spanish rescue service says.",
-   "source": "Al Jazeera English",
-   "side": "international",
-   "lang": "en",
-   "published": "2026-11-27T23:57:03+00:00",
-   "collected": "2026-11-28T02:44:18.405019+00:00",
-   "keywords_hit": [
-    "migrant"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Six people airlifted to hospital in serious condition, Spanish rescue service says.",
-   "angle": null
-  },
-  {
-   "id": "cdf89f91f03dfc3f",
-   "title": "Sen. Eric Schmitt Rejects Democrat Demand to Remove USAID Files: 'No Way'",
-   "link": "https://www.breitbart.com/politics/2026/11/27/sen-eric-schmitt-rejects-democrat-demand-pull-usaid-files-no-way/",
-   "summary_raw": "<p>Sen. Eric Schmitt (R-MO) on Friday rejected a demand from two senior congressional Democrats that the Trump administration remove newly published USAID records from the agency's website, writing that Democrats are \"running scared.\"</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/11/27/sen-eric-schmitt-rejects-democrat-demand-pull-usaid-files-no-way/\" rel=\"nofollow\">Sen. Eric Schmitt Rejects Democrat Demand to Remove USAID Files: &#8216;No Way&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-27T23:46:10+00:00",
-   "collected": "2026-11-28T20:16:02.941895+00:00",
-   "keywords_hit": [
-    "trump"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Sen. Eric Schmitt (R-MO) on Friday rejected a demand from two senior congressional Democrats that the Trump administration remove newly published USAID records from the agency's website, writing that ",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "51e181b878d2bb37",
-   "title": "Pharma Company to Move Production to U.S. After Trump Trade Crackdown",
-   "link": "https://www.breitbart.com/politics/2026/11/27/pharma-company-to-move-production-to-u-s-after-trump-trade-crackdown/",
-   "summary_raw": "<p>ACG Capsules Inc., an India-based pill capsule manufacturer, is making a $125 million investment to build a manufacturing facility in Whitsett, North Carolina.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/11/27/pharma-company-to-move-production-to-u-s-after-trump-trade-crackdown/\" rel=\"nofollow\">Pharma Company to Move Production to U.S. After Trump Trade Crackdown</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-27T23:25:01+00:00",
-   "collected": "2026-11-28T02:44:51.121589+00:00",
-   "keywords_hit": [
-    "trump"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "ACG Capsules Inc., an India-based pill capsule manufacturer, is making a $125 million investment to build a manufacturing facility in Whitsett, North Carolina. The post Pharma Company to Move Producti",
-   "angle": null,
-   "corroborated_by": [
-    "Cato Institute"
-   ]
-  },
-  {
-   "id": "8aaa5b2e77a5c59c",
-   "title": "U.S. Disables Ship Attempting to Breach Iran Blockade — Tehran Threatens Military Action from ‘Air and Sea’",
-   "link": "https://www.breitbart.com/politics/2026/11/27/u-s-disables-ship-attempting-to-breach-iran-blockade-tehran-threatens-military-action-from-air-and-sea/",
-   "summary_raw": "<p>U.S. forces struck and disabled a commercial vessel attempting to breach the naval blockade of Iranian ports, U.S. Central Command (CENTCOM) announced Friday, as Tehran threatened military action from “the air and sea.”</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/11/27/u-s-disables-ship-attempting-to-breach-iran-blockade-tehran-threatens-military-action-from-air-and-sea/\" rel=\"nofollow\">U.S. Disables Ship Attempting to Breach Iran Blockade — Tehran Threatens Military Action from ‘Air and Sea’</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-27T23:21:17+00:00",
-   "collected": "2026-11-28T11:54:15.240517+00:00",
-   "keywords_hit": [],
-   "category": "Διπλωματία",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "U.S. forces struck and disabled a commercial vessel attempting to breach the naval blockade of Iranian ports, U.S. Central Command (CENTCOM) announced Friday, as Tehran threatened military action from",
-   "angle": null
-  },
-  {
-   "id": "09dbcf13b3317449",
-   "title": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
-   "link": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
-   "summary_raw": "Voters will decide on Saturday whether to scrap the country&#039;s &#039;nuclear-free homeland&#039; policy.",
-   "source": "Al Jazeera English",
-   "side": "international",
-   "lang": "en",
-   "published": "2026-11-27T23:09:04+00:00",
-   "collected": "2026-11-28T02:44:18.405188+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Voters will decide on Saturday whether to scrap the country's 'nuclear-free homeland' policy.",
-   "angle": null,
-   "corroborated_by": [
-    "Anadolu Agency (EN)"
-   ]
-  },
-  {
-   "id": "f70ab5f0fc7dcd79",
-   "title": "Λιβύη: Ρωσική νηοπομπή έκανε αναστροφή μετά τη βύθιση πολεμικού πλοίου στις 22 Νοεμβρίου",
-   "link": "https://www.in.gr/2026/11/28/world/livyi-rosiki-niopompi-ekane-anastrofi-meta-ti-vythisi-polemikou-ploiou-stis-22-noemvriou/",
-   "summary_raw": "<div><img alt=\"\" class=\"attachment-medium_large size-medium_large wp-post-image\" height=\"512\" src=\"https://www.in.gr/wp-content/uploads/2026/11/2026-11-27T191950Z_843213422_RC2QTOAJC6CY_RTRMADP_5_UKRAINE-CRISIS-SHIPS-LIBYA-768x512.jpg\" style=\"margin-bottom: 15px;\" width=\"768\" /></div>\n<p>Η νηοπομπή συνοδευόταν από ρωσική φρεγάτα. Έκανε αναστροφή κοντά στο Στενό της Σικελίας την ίδια ημέρα που σημειώθηκε η επίθεση στη Βεγγάζη. Τα πλοία μετέφεραν ρωσικά στρατιωτικά οχήματα.</p>\n<p>The post <a href=\"https://www.in.gr/2026/11/28/world/livyi-rosiki-niopompi-ekane-anastrofi-meta-ti-vythisi-polemikou-ploiou-stis-22-noemvriou/\">Λιβύη: Ρωσική νηοπομπή έκανε αναστροφή μετά τη βύθιση πολεμικού πλοίου στις 22 Νοεμβρίου</a> appeared first on <a href=\"https://www.in.gr\">in.gr</a>.</p>",
-   "source": "in.gr",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T22:15:41+00:00",
-   "collected": "2026-11-28T02:44:45.954275+00:00",
-   "keywords_hit": [
-    "libya",
-    "λιβύη",
-    "βεγγάζη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Η νηοπομπή συνοδευόταν από ρωσική φρεγάτα. Έκανε αναστροφή κοντά στο Στενό της Σικελίας την ίδια ημέρα που σημειώθηκε η επίθεση στη Βεγγάζη. Τα πλοία μετέφεραν ρωσικά στρατιωτικά οχήματα. The post Λιβ",
-   "angle": null,
-   "corroborated_by": [
-    "SLpress",
-    "Πενταπόσταγμα",
-    "Πρώτο Θέμα"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "b28707f33ae2db84",
-   "title": "Victor Davis Hanson: Affordability Was Never the Real Goal of the Democrats",
-   "link": "https://www.dailysignal.com/2026/11/27/hanson-affordability-never-real-democrats/",
-   "summary_raw": "Editor’s note: This is a lightly edited transcript of today’s video from Daily Signal senior contributor Victor Davis Hanson.&#160;Subscribe to our YouTube channel to see more of his videos. Hello, this is Victor Davis Hanson for the Daily Signal. &#160; The Democrats won the campaign on the sloganeering that they were going to address affordability—that...",
-   "source": "Daily Signal",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-27T22:00:00+00:00",
-   "collected": "2026-11-28T02:44:51.255282+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Editor’s note: This is a lightly edited transcript of today’s video from Daily Signal senior contributor Victor Davis Hanson. Subscribe to our YouTube channel to see more of his videos. Hello, this is",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart"
-   ]
-  },
-  {
-   "id": "29db336e8653690f",
-   "title": "Την Δευτέρα η πρώτη πληρωμή των αγροτικών ενισχύσεων μέσω της νέας πλατφόρμας - Παρατηρητής της Θράκης",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSHhEREQ2OWVlaXprNllfSGxLVnBRWGFzQ0NNTU8wY21IWkIzWkQ1SWZ1V1ZfYnh5TmYwWFNUMUNHcGxRRlUzZ1dqbUZKNmlzRlVtZEJ5dlEwWmlrd0xvemlIMF9XVzZfYngwYm1LS1Z3NzVid0d0WjgxOEswdm8tUlNES3ZyU3RBTVNPdEpxS1AtU3lJNUI2djMyUWlhNWl2UTA1S0tubUFlS24tQ0F4UWpRT2lQOUhNZWlj?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSHhEREQ2OWVlaXprNllfSGxLVnBRWGFzQ0NNTU8wY21IWkIzWkQ1SWZ1V1ZfYnh5TmYwWFNUMUNHcGxRRlUzZ1dqbUZKNmlzRlVtZEJ5dlEwWmlrd0xvemlIMF9XVzZfYngwYm1LS1Z3NzVid0d0WjgxOEswdm8tUlNES3ZyU3RBTVNPdEpxS1AtU3lJNUI2djMyUWlhNWl2UTA1S0tubUFlS24tQ0F4UWpRT2lQOUhNZWlj?oc=5\" target=\"_blank\">Την Δευτέρα η πρώτη πληρωμή των αγροτικών ενισχύσεων μέσω της νέας πλατφόρμας</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Παρατηρητής της Θράκης</font>",
-   "source": "Παρατηρητής της Θράκης",
-   "side": "thrace_greek",
-   "lang": "el",
-   "published": "2026-11-27T22:00:00+00:00",
-   "collected": "2026-11-29T08:53:02.576678+00:00",
-   "keywords_hit": [
-    "θράκη"
-   ],
-   "category": "Θράκη",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Την Δευτέρα η πρώτη πληρωμή των αγροτικών ενισχύσεων μέσω της νέας πλατφόρμας Παρατηρητής της Θράκης",
-   "angle": null,
-   "corroborated_by": [
-    "Evros News"
-   ],
-   "locations": [
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "43f18e8478b50e0b",
-   "title": "‘Activists of rhythm’: Fighting Spain’s far-right through art",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/11/27/activists-of-rhythm-fighting-spains-far-right-through-art?traffic_source=rss",
-   "summary_raw": "Madrid’s La Parceria and Espacio Afro cultural centres are using the arts to fight racism and boost migrant voices.",
-   "source": "Al Jazeera English",
-   "side": "international",
-   "lang": "en",
-   "published": "2026-11-27T21:59:11+00:00",
-   "collected": "2026-11-28T02:44:18.405437+00:00",
-   "keywords_hit": [
-    "migrant"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Madrid’s La Parceria and Espacio Afro cultural centres are using the arts to fight racism and boost migrant voices.",
-   "angle": null
-  },
-  {
-   "id": "b39295f5a0c1c50c",
-   "title": "Με ποιον συνεννοήθηκε ο Ζελένσκι για το πλήγμα στη Λιβύη; Θύμωσε ο Μελόνι και του τηλεφώνησε - slpress.gr",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMVNveHNoM0d3dlJlVi1SY2ptQ1RzWDVmX25Kdi1UX29tRWhEdU8xQktOdFVvczJraFdoSzYyb3drbndqVlZMVS1heC0tVk5ma20wanYzVEh1LXlGVFZjNjlYeHFBS0FobHJIcEs3dUpsTjBfSEd6RC1Fc3hzX2lqWUJrMVNiaWVuRVRxT0luUWFfajhUZ3RUblhLTWlOeXZzcnRmaDlhdTFuRGFuMklNZVJMcTNJUHZBWnZIM3R30gHDAUFVX3lxTE9BX1Y0a2VPWUItWDVkc3NqR01aUjVPb25ZTHRRNjdZcjl3aTBrNzA2UWdWSkM0cUFCLVIxOTR4b1J6WDZBYloyM2hRczRMTjdwcVFGa1U2RXpHR2s2a2tRTVdOb1FhTXNEcXBXbHpLZjBLNkNzS1BoWlZ2enVwNUpaSndoNERKZWRXcVozaktsZ3gzdE1TY19LaEdxS0V5VXZmaVpvbElKMVVCaldNOEVVcUR0YjZqU2M1STRWUURHeUdNWQ?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOMVNveHNoM0d3dlJlVi1SY2ptQ1RzWDVmX25Kdi1UX29tRWhEdU8xQktOdFVvczJraFdoSzYyb3drbndqVlZMVS1heC0tVk5ma20wanYzVEh1LXlGVFZjNjlYeHFBS0FobHJIcEs3dUpsTjBfSEd6RC1Fc3hzX2lqWUJrMVNiaWVuRVRxT0luUWFfajhUZ3RUblhLTWlOeXZzcnRmaDlhdTFuRGFuMklNZVJMcTNJUHZBWnZIM3R30gHDAUFVX3lxTE9BX1Y0a2VPWUItWDVkc3NqR01aUjVPb25ZTHRRNjdZcjl3aTBrNzA2UWdWSkM0cUFCLVIxOTR4b1J6WDZBYloyM2hRczRMTjdwcVFGa1U2RXpHR2s2a2tRTVdOb1FhTXNEcXBXbHpLZjBLNkNzS1BoWlZ2enVwNUpaSndoNERKZWRXcVozaktsZ3gzdE1TY19LaEdxS0V5VXZmaVpvbElKMVVCaldNOEVVcUR0YjZqU2M1STRWUURHeUdNWQ?oc=5\" target=\"_blank\">Με ποιον συνεννοήθηκε ο Ζελένσκι για το πλήγμα στη Λιβύη; Θύμωσε ο Μελόνι και του τηλεφώνησε</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">slpress.gr</font>",
-   "source": "SLpress",
-   "side": "greek_analysis",
-   "lang": "el",
-   "published": "2026-11-27T21:56:32+00:00",
-   "collected": "2026-11-28T02:44:15.567597+00:00",
-   "keywords_hit": [
-    "λιβύη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Με ποιον συνεννοήθηκε ο Ζελένσκι για το πλήγμα στη Λιβύη; Θύμωσε ο Μελόνι και του τηλεφώνησε slpress.gr",
-   "angle": null,
-   "corroborated_by": [
-    "Philenews",
-    "in.gr",
-    "ΕΡΤ News",
-    "Πενταπόσταγμα",
-    "Πρώτο Θέμα"
-   ]
-  },
-  {
-   "id": "46be636a92bd3574",
-   "title": "Η Ιταλία δίνει στεγνά τον Ζελένσκι: «Είπε ψέματα, η επίθεση στη Λιβύη δεν έγινε μετά από συνεννόηση» – Αυστηρό μήνυμα Μελόνι",
-   "link": "https://www.pentapostagma.gr/kosmos/7400680_i-italia-dinei-stegna-ton-zelenski-eipe-psemata-i-epithesi-sti-libyi-den-egine-meta",
-   "summary_raw": "Σύμφωνα με την ιταλική κυβέρνηση, η επιχείρηση αυτή «παραβίασε την κυριαρχία της Λιβύης και κινδυνεύει να προκαλέσει...",
-   "source": "Πενταπόσταγμα",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-11-27T21:40:48+00:00",
-   "collected": "2026-11-28T02:44:15.728145+00:00",
-   "keywords_hit": [
-    "λιβύη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Σύμφωνα με την ιταλική κυβέρνηση, η επιχείρηση αυτή «παραβίασε την κυριαρχία της Λιβύης και κινδυνεύει να προκαλέσει...",
-   "angle": null,
-   "corroborated_by": [
-    "Philenews",
-    "SLpress",
-    "in.gr",
-    "ΕΡΤ News",
-    "Πρώτο Θέμα"
-   ]
-  },
-  {
-   "id": "9d501a4be1149110",
-   "title": "Will Ohio Have More Pro-Life Laws Before New Legislature Takes Control?",
-   "link": "https://www.dailysignal.com/2026/11/27/ohio-pro-life-laws-new-legislature/",
-   "summary_raw": "Summary Ohio Republicans are trying to pass pro-life legislation before a Democrat governor takes office and their majority narrows. Supporters of such bills frame them as regulating medical procedures and protecting patients. State Rep. Adam Mathews, a cosponsor of House Bill 324, the Patient Protection Act, which involves safeguards for prescribing drugs, spoke to the...",
-   "source": "Daily Signal",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-27T21:30:00+00:00",
-   "collected": "2026-11-28T02:44:51.255526+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Summary Ohio Republicans are trying to pass pro-life legislation before a Democrat governor takes office and their majority narrows. Supporters of such bills frame them as regulating medical procedure",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart",
-    "Cato Institute"
-   ]
-  },
-  {
-   "id": "f2969390201a0f83",
-   "title": "WATCH: U.S. Military Strikes Commercial Ship that 'Refused to Comply' with Naval Blockade Near Strait of Hormuz",
-   "link": "https://www.breitbart.com/middle-east/2026/11/27/watch-u-s-military-strikes-commercial-ship-that-refused-to-comply-with-naval-blockade-near-strait-of-hormuz/",
-   "summary_raw": "<p>The U.S. military shot at and disabled a commercial ship in the Gulf of Oman on Thursday after its crew \"refused to comply\" with the ongoing U.S. naval blockade, officials announced.</p>\n<p>The post <a href=\"https://www.breitbart.com/middle-east/2026/11/27/watch-u-s-military-strikes-commercial-ship-that-refused-to-comply-with-naval-blockade-near-strait-of-hormuz/\" rel=\"nofollow\">WATCH: U.S. Military Strikes Commercial Ship that &#8216;Refused to Comply&#8217; with Naval Blockade Near Strait of Hormuz</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-27T21:29:59+00:00",
-   "collected": "2026-11-28T11:54:15.239989+00:00",
-   "keywords_hit": [],
-   "category": "Διπλωματία",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "The U.S. military shot at and disabled a commercial ship in the Gulf of Oman on Thursday after its crew \"refused to comply\" with the ongoing U.S. naval blockade, officials announced. The post WATCH: U",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ορμούζ",
-     "lat": 26.57,
-     "lon": 56.25
-    }
-   ]
-  },
-  {
-   "id": "927d438a9518a066",
-   "title": "Η Μελόνι υψώνει ανάστημα απέναντι στον Ζελένσκι: «Η στήριξη της Ιταλίας δεν σημαίνει αποδοχή ενεργειών που απειλούν τη Μεσόγειο»",
-   "link": "https://www.philenews.com/kosmos/article/1801775/i-meloni-ipsoni-anastima-apenanti-ston-zelenski-i-stirixi-tis-italias-den-simeni-apodochi-energion-pou-apiloun-ti-mesogio/",
-   "summary_raw": "<p>Σαφές μήνυμα προς τον Βολοντίμιρ Ζελένσκι (Volodymyr Zelenskyy) ότι η υποστήριξη της Ιταλίας προς την Ουκρανία δεν σημαίνει αποδοχή στρατιωτικών ενεργειών που ενδέχεται να απειλήσουν την ασφάλεια της Μεσογείου έστειλε η Τζόρτζια Μελόνι (Giorgia Meloni). Η Ιταλίδα πρωθυπουργός εξέφρασε την έντονη ανησυχία της για τις ουκρανικές επιθέσεις εναντίον δύο ρωσικών πλοίων στο λιμάνι της Βεγγάζης [&#8230;]</p>\n<p>Το άρθρο <a href=\"https://www.philenews.com/kosmos/article/1801775/i-meloni-ipsoni-anastima-apenanti-ston-zelenski-i-stirixi-tis-italias-den-simeni-apodochi-energion-pou-apiloun-ti-mesogio/\">Η Μελόνι υψώνει ανάστημα απέναντι στον Ζελένσκι: «Η στήριξη της Ιταλίας δεν σημαίνει αποδοχή ενεργειών που απειλούν τη Μεσόγειο»</a> εμφανίστηκε πρώτα στο <a href=\"https://www.philenews.com\">Philenews</a>.</p>",
-   "source": "Philenews",
-   "side": "cypriot_media",
-   "lang": "el",
-   "published": "2026-11-27T21:25:20+00:00",
-   "collected": "2026-11-28T02:44:16.569755+00:00",
-   "keywords_hit": [
-    "βεγγάζη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Σαφές μήνυμα προς τον Βολοντίμιρ Ζελένσκι (Volodymyr Zelenskyy) ότι η υποστήριξη της Ιταλίας προς την Ουκρανία δεν σημαίνει αποδοχή στρατιωτικών ενεργειών που ενδέχεται να απειλήσουν την ασφάλεια της ",
-   "angle": null,
-   "corroborated_by": [
-    "SLpress",
-    "ΕΡΤ News",
-    "Πενταπόσταγμα",
-    "Πρώτο Θέμα"
-   ]
-  },
-  {
-   "id": "4d79c8d250a6904d",
-   "title": "Ιταλία: Τηλεφωνική συνομιλία Μελόνι- Ζελένσκι με αντικείμενο την ουκρανική επιχείρηση κατά ρωσικών πλοίων στο λιμάνι της Βεγγάζης",
-   "link": "https://www.ertnews.gr/eidiseis/italia-tilefoniki-synomilia-meloni-zelenski-me-antikeimeno-tin-oukraniki-epixeirisi-kata-rosikon-ploion-sto-limani-tis-veggazis/",
-   "summary_raw": "<img alt=\"Belgium Europe Summit\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1707\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/11/meloni-zelenskiy-scaled.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"2560\" /><p>Η κυβέρνηση της Ρώμης ανακοίνωσε ότι η Ιταλίδα πρωθυπουργός Τζόρτζια Μελόνι είχε σήμερα τηλεφωνική συνομιλία με τον Ουκρανό πρόεδρο Βολοντίμιρ Ζελένσκι. Όπως αναφέρεται, «η Μελόνι εξέφρασε την ανησυχία της ιταλικής κυβέρνησης για την επιχείρηση η οποία πραγματοποιήθηκε από τις ουκρανικές δυνάμεις στο λιμάνι της Βεγγάζης». Σύμφωνα με την ιταλική κυβέρνηση, η επιχείρηση αυτή «παραβίασε την ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/italia-tilefoniki-synomilia-meloni-zelenski-me-antikeimeno-tin-oukraniki-epixeirisi-kata-rosikon-ploion-sto-limani-tis-veggazis/\" title=\"Ιταλία: Τηλεφωνική συνομιλία Μελόνι- Ζελένσκι με αντικείμενο την ουκρανική επιχείρηση κατά ρωσικών πλοίων στο λιμάνι της Βεγγάζης\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-11-27T21:23:47+00:00",
-   "collected": "2026-11-28T02:44:01.495036+00:00",
-   "keywords_hit": [
-    "βεγγάζη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Η κυβέρνηση της Ρώμης ανακοίνωσε ότι η Ιταλίδα πρωθυπουργός Τζόρτζια Μελόνι είχε σήμερα τηλεφωνική συνομιλία με τον Ουκρανό πρόεδρο Βολοντίμιρ Ζελένσκι. Όπως αναφέρεται, «η Μελόνι εξέφρασε την ανησυχί",
-   "angle": null,
-   "corroborated_by": [
-    "Philenews",
-    "SLpress",
-    "Πενταπόσταγμα"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "f74589de7c270ac8",
-   "title": "Η Τουρκία γίνεται η 1η χώρα που αποκτά μη επανδρωμένα μαχητικά αεροπλάνα",
-   "link": "https://www.in.gr/2026/11/27/world/i-tourkia-ginetai-i-1i-xora-pou-apokta-mi-epandromena-maxitika-aeroplana/",
-   "summary_raw": "<div><img alt=\"\" class=\"attachment-medium_large size-medium_large wp-post-image\" height=\"512\" src=\"https://www.in.gr/wp-content/uploads/2026/11/246275-768x512.jpg\" style=\"margin-bottom: 15px;\" width=\"768\" /></div>\n<p>«Το KIZILELMA, βρίσκεται πλέον σε υπηρεσία για τις αερομαχίες του μέλλοντος!» δήλωσε η κατασκευάστρια εταιρεία Baykar</p>\n<p>The post <a href=\"https://www.in.gr/2026/11/27/world/i-tourkia-ginetai-i-1i-xora-pou-apokta-mi-epandromena-maxitika-aeroplana/\">Η Τουρκία γίνεται η 1η χώρα που αποκτά μη επανδρωμένα μαχητικά αεροπλάνα</a> appeared first on <a href=\"https://www.in.gr\">in.gr</a>.</p>",
-   "source": "in.gr",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T21:20:17+00:00",
-   "collected": "2026-11-28T02:44:45.956061+00:00",
-   "keywords_hit": [
-    "kizilelma"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 5,
-   "turkish_narrative": true,
-   "summary_el": "«Το KIZILELMA, βρίσκεται πλέον σε υπηρεσία για τις αερομαχίες του μέλλοντος!» δήλωσε η κατασκευάστρια εταιρεία Baykar The post Η Τουρκία γίνεται η 1η χώρα που αποκτά μη επανδρωμένα μαχητικά αεροπλάνα ",
-   "angle": null,
-   "corroborated_by": [
-    "Τα Νέα"
-   ]
-  },
-  {
-   "id": "3bfcf34fcbd2490e",
-   "title": "Amnesty Advocates Tell Americans: Stop Saying 'Amnesty'",
-   "link": "https://www.breitbart.com/economy/2026/11/27/amnesty-advocates-tell-americans-stop-saying-amnesty/",
-   "summary_raw": "<p>Investor-backed amnesty advocates are telling Vice President JD Vance — and all American citizens — to stop using the word \"amnesty.\"</p>\n<p>The post <a href=\"https://www.breitbart.com/economy/2026/11/27/amnesty-advocates-tell-americans-stop-saying-amnesty/\" rel=\"nofollow\">Amnesty Advocates Tell Americans: Stop Saying &#8216;Amnesty&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-27T21:13:52+00:00",
-   "collected": "2026-11-30T00:23:05.768968+00:00",
-   "keywords_hit": [
-    "vance",
-    "jd vance"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Investor-backed amnesty advocates are telling Vice President JD Vance — and all American citizens — to stop using the word \"amnesty.\" The post Amnesty Advocates Tell Americans: Stop Saying ‘Amnesty’ a",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "11c5457af75e46b6",
-   "title": "«Ως εδώ!»: Η Μελόνι τραβάει κόκκινη γραμμή στον Ζελένσκι μετά τις επιθέσεις σε ρωσικά πλοία στη Βεγγάζη - «Δεν θα δεχτούμε να θέσετε σε κίνδυνο τη Μεσόγειο»",
-   "link": "https://www.protothema.gr/world/article/1918272/epithesi-meloni-se-zelenski-paraviasate-tin-kuriarhia-tis-livuis-thetete-se-kinduno-tin-asfaleia-sti-mesogeio/?utm_source=rss",
-   "summary_raw": "Η στήριξη της Ιταλίας στην Ουκρανία δεν συνεπάγεται την αποδοχή στρατιωτικών επιχειρήσεων που θέτουν σε κίνδυνο την ασφάλεια της Μεσογείου, είπε η Μελόνι σε τηλεφωνική επικοινωνία με τον Ουκρανό πρόεδρο - Τι παραδέχτηκε εκείνος",
-   "source": "Πρώτο Θέμα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T21:11:00+00:00",
-   "collected": "2026-11-28T02:44:44.909593+00:00",
-   "keywords_hit": [
-    "βεγγάζη"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Η στήριξη της Ιταλίας στην Ουκρανία δεν συνεπάγεται την αποδοχή στρατιωτικών επιχειρήσεων που θέτουν σε κίνδυνο την ασφάλεια της Μεσογείου, είπε η Μελόνι σε τηλεφωνική επικοινωνία με τον Ουκρανό πρόεδ",
-   "angle": null,
-   "corroborated_by": [
-    "Εφημερίδα των Συντακτών",
-    "Καθημερινή"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "388d8b0f0130259e",
-   "title": "Δορυφορικά δεδομένα δείχνουν αφρικανικές πόλεις να βυθίζονται πιο γρήγορα απ’ ό,τι πιστεύαμε",
-   "link": "https://www.ertnews.gr/eidiseis/diethni/doryforika-dedomena-deixnoun-afrikanikes-poleis-na-vythizontai-pio-grigora-ap-o-ti-pisteyame/",
-   "summary_raw": "<img alt=\"PARAGUAY-WEATHER-CLIMATE-FLOODS\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1684\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/10/000-d3fa7xe.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"2529\" /><p>Σύμφωνα με νέα δορυφορική έρευνα, μερικές από τις μεγαλύτερες πόλεις της Αφρικής βυθίζονται με ρυθμό ταχύτερο από ό,τι είχε υπολογιστεί παλαιότερα. Οι επιστήμονες χρησιμοποίησαν δεδομένα από τους δορυφόρους Sentinel-1 της Ευρωπαϊκής Υπηρεσίας Διαστήματος για να χαρτογραφήσουν πόσο έχει μετακινηθεί το έδαφος κάτω από 20 παράκτιες πόλεις της Αφρικής. Η μελέτη διαπίστωσε ότι ορισμένες πόλεις &#8211; ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/diethni/doryforika-dedomena-deixnoun-afrikanikes-poleis-na-vythizontai-pio-grigora-ap-o-ti-pisteyame/\" title=\"Δορυφορικά δεδομένα δείχνουν αφρικανικές πόλεις να βυθίζονται πιο γρήγορα απ’ ό,τι πιστεύαμε\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-11-27T21:06:01+00:00",
-   "collected": "2026-11-28T02:44:01.495636+00:00",
-   "keywords_hit": [
-    "climate"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Σύμφωνα με νέα δορυφορική έρευνα, μερικές από τις μεγαλύτερες πόλεις της Αφρικής βυθίζονται με ρυθμό ταχύτερο από ό,τι είχε υπολογιστεί παλαιότερα. Οι επιστήμονες χρησιμοποίησαν δεδομένα από τους δορυ",
-   "angle": null
-  },
-  {
-   "id": "75a3734207e40690",
-   "title": "Έρχεται πολεμική σύγκρουση ΗΠΑ-Ρωσίας στην Μαύρη Θάλασσα",
-   "link": "https://www.pentapostagma.gr/kosmos/ipa/7400619_erhetai-polemiki-sygkroysi-ipa-rosias-stin-mayri-thalassa",
-   "summary_raw": "Οι εχθροπραξίες έχουν μετατοπιστεί εγγύτερα, και ενίοτε έχουν εισέλθει, στα χωρικά ύδατα τριών κρατών-μελών του ΝΑΤΟ...",
-   "source": "Πενταπόσταγμα",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-11-27T21:04:44+00:00",
-   "collected": "2026-11-28T02:44:15.728324+00:00",
-   "keywords_hit": [
-    "χωρικά ύδατα"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Οι εχθροπραξίες έχουν μετατοπιστεί εγγύτερα, και ενίοτε έχουν εισέλθει, στα χωρικά ύδατα τριών κρατών-μελών του ΝΑΤΟ...",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Μαύρη Θάλασσα",
-     "lat": 43.0,
-     "lon": 34.0
-    }
-   ]
-  },
-  {
-   "id": "27f7adeeb44a75b6",
-   "title": "Reuters: Ρωσική στρατιωτική νηοπομπή με προορισμό τη Λιβύη έκανε αναστροφή μετά τη βύθιση πολεμικού πλοίου στις 22 Νοεμβρίου",
-   "link": "https://www.ertnews.gr/eidiseis/diethni/reuters-rosiki-stratiotiki-niopompi-me-proorismo-ti-livyi-ekane-anastrofi-meta-ti-vythisi-polemikou-ploiou-stis-22-noemvriou/",
-   "summary_raw": "<img alt=\"UCRANIA-GUERRA\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1490\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/11/ap26327627290334-1-1.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"2454\" /><p>Μια νηοπομπή ρωσικών πλοίων που μετέφεραν στρατιωτικά οχήματα με προορισμό τη Λιβύη έκανε αναστροφή στη Μεσόγειο, αφότου ουκρανικά θαλάσσια μη επανδρωμένα σκάφη βύθισαν μια ρωσική κορβέτα στο λιμάνι της Βεγγάζης στις 22 Νοεμβρίου, όπως δήλωσαν σήμερα στο Reuters τρία άτομα από τις στρατιωτικές υπηρεσίες και τις υπηρεσίες ασφαλείας. Η αλλαγή πορείας της νηοπομπής, η οποία ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/diethni/reuters-rosiki-stratiotiki-niopompi-me-proorismo-ti-livyi-ekane-anastrofi-meta-ti-vythisi-polemikou-ploiou-stis-22-noemvriou/\" title=\"Reuters: Ρωσική στρατιωτική νηοπομπή με προορισμό τη Λιβύη έκανε αναστροφή μετά τη βύθιση πολεμικού πλοίου στις 22 Νοεμβρίου\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-11-27T20:54:21+00:00",
-   "collected": "2026-11-28T02:44:01.495953+00:00",
-   "keywords_hit": [
-    "λιβύη",
-    "βεγγάζη"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Μια νηοπομπή ρωσικών πλοίων που μετέφεραν στρατιωτικά οχήματα με προορισμό τη Λιβύη έκανε αναστροφή στη Μεσόγειο, αφότου ουκρανικά θαλάσσια μη επανδρωμένα σκάφη βύθισαν μια ρωσική κορβέτα στο λιμάνι τ",
-   "angle": null,
-   "corroborated_by": [
-    "Εφημερίδα των Συντακτών"
-   ]
-  },
-  {
-   "id": "a776237e4e088536",
-   "title": "Κλιματική κρίση και ενέργεια: Ο κρίσιμος παράγων της θερμοκρασίας",
-   "link": "https://www.kathimerini.gr/visual/infographics/564616309/klimatiki-krisi-kai-energeia-o-krisimos-paragon-tis-thermokrasias/",
-   "summary_raw": "Η αύξηση των εισοδημάτων και του πληθυσμού συνεπάγεται αυξανόμενες ενεργειακές ανάγκες. Η άνοδος της θερμοκρασίας εντείνει τις πιέσεις, με τις ανάγκες για ψύξη να ξεπερνούν για πρώτη φορά εκείνες της θέρμανσης.",
-   "source": "Καθημερινή",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T20:52:11+00:00",
-   "collected": "2026-11-28T02:44:45.862290+00:00",
-   "keywords_hit": [
-    "κλιματικ"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Η αύξηση των εισοδημάτων και του πληθυσμού συνεπάγεται αυξανόμενες ενεργειακές ανάγκες. Η άνοδος της θερμοκρασίας εντείνει τις πιέσεις, με τις ανάγκες για ψύξη να ξεπερνούν για πρώτη φορά εκείνες της ",
-   "angle": null
-  },
-  {
-   "id": "36dd16f26aa3a52f",
-   "title": "South Korea, Nation with World's Lowest Birth Rate, Sees Record 14 Percent Rebound in 2026 so far",
-   "link": "https://www.breitbart.com/asia/2026/11/27/south-korea-nation-with-worlds-lowest-birth-rate-sees-record-14-percent-rebound-in-2026-so-far/",
-   "summary_raw": "<p>The Statistics Ministry of South Korea revealed this week that it has documented the largest increase in the nation's fertility rate in history throughout 2026, a meaningful boost in a nation that has long endured the world's lowest birth rate.</p>\n<p>The post <a href=\"https://www.breitbart.com/asia/2026/11/27/south-korea-nation-with-worlds-lowest-birth-rate-sees-record-14-percent-rebound-in-2026-so-far/\" rel=\"nofollow\">South Korea, Nation with World&#8217;s Lowest Birth Rate, Sees Record 14 Percent Rebound in 2026 so far</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-27T20:48:42+00:00",
-   "collected": "2026-11-28T02:44:51.124832+00:00",
-   "keywords_hit": [
-    "fertility rate",
-    "birth rate"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "The Statistics Ministry of South Korea revealed this week that it has documented the largest increase in the nation's fertility rate in history throughout 2026, a meaningful boost in a nation that has",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "eed577d4e537f9cd",
-   "title": "Άλις Βάιντελ: «Μου αρέσουν και οι άνδρες» – Ο ναζί παππούς, οι αντιφάσεις και τo παράδοξο της λεσβίας που ηγείται του ομοφοβικού AfD",
-   "link": "https://www.in.gr/2026/11/27/life/lgbtqi/alis-vaintel-mou-aresoun-kai-oi-andres-nazi-progonos-antifaseis-kai-to-paradokso-tis-lesvias-pou-igeitai-tou-omofovikou-afd-exei-apantisi/",
-   "summary_raw": "<div><img alt=\"\" class=\"attachment-medium_large size-medium_large wp-post-image\" height=\"403\" src=\"https://www.in.gr/wp-content/uploads/2026/11/alis-vaintel-mou-aresoun-kai-oi-andres-nazi-progonos-antifaseis-kai-to-paradokso-tis-lesvias-pou-igeitai-tou-omofovikou-afd-exei-apantisi-768x403.webp\" style=\"margin-bottom: 15px;\" width=\"768\" /></div>\n<p>Η Άλις Βάιντελ του ομοφοβικού και αντιμεταναστευτικού AfD μίλησε σε νέο podcast για την ερωτική της ζωή και τον γάμο της με γυναίκα με καταγωγή από τη Σρι Λάνκα </p>\n<p>The post <a href=\"https://www.in.gr/2026/11/27/life/lgbtqi/alis-vaintel-mou-aresoun-kai-oi-andres-nazi-progonos-antifaseis-kai-to-paradokso-tis-lesvias-pou-igeitai-tou-omofovikou-afd-exei-apantisi/\">Άλις Βάιντελ: «Μου αρέσουν και οι άνδρες» &#8211; Ο ναζί παππούς, οι αντιφάσεις και τo παράδοξο της λεσβίας που ηγείται του ομοφοβικού AfD</a> appeared first on <a href=\"https://www.in.gr\">in.gr</a>.</p>",
-   "source": "in.gr",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T20:40:36+00:00",
-   "collected": "2026-11-28T02:44:45.957410+00:00",
-   "keywords_hit": [
-    "μεταναστ"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Η Άλις Βάιντελ του ομοφοβικού και αντιμεταναστευτικού AfD μίλησε σε νέο podcast για την ερωτική της ζωή και τον γάμο της με γυναίκα με καταγωγή από τη Σρι Λάνκα The post Άλις Βάιντελ: «Μου αρέσουν και",
-   "angle": null
-  },
-  {
-   "id": "153c0e0c731105ca",
-   "title": "Δυσαρέσκεια Μελόνι για το ουκρανικό χτύπημα στη Λιβύη – Κάλεσε τον Ζελένσκι να αποφεύγει τέτοιες «πρωτοβουλίες»",
-   "link": "https://www.efsyn.gr/kosmos/1519333/dysareskeia-meloni-gia-to-oykraniko-htypima-sti-livyi-kalese-ton-zelenski-na-apofeygei-tetoies-protovoylies/",
-   "summary_raw": "«Ο Ζελένσκι είπε ψέματα», κατήγγειλε από την πλευρά του ο Ιταλός υπουργός Εξωτερικών Αντόνιο Ταγιάνι.",
-   "source": "Εφημερίδα των Συντακτών",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T20:40:15+00:00",
-   "collected": "2026-11-28T02:44:48.032762+00:00",
-   "keywords_hit": [
-    "λιβύη"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "«Ο Ζελένσκι είπε ψέματα», κατήγγειλε από την πλευρά του ο Ιταλός υπουργός Εξωτερικών Αντόνιο Ταγιάνι.",
-   "angle": null,
-   "corroborated_by": [
-    "ΕΡΤ News",
-    "Καθημερινή",
-    "Πρώτο Θέμα"
-   ]
-  },
-  {
-   "id": "4bd8ea061c135e7e",
-   "title": "Putin unveils new Russian nuclear-powered submarine with hypersonic weapons",
-   "link": "https://www.aljazeera.com/news/2026/11/27/putin-unveils-new-russian-nuclear-powered-submarine-with-hypersonic-weapons?traffic_source=rss",
-   "summary_raw": "The Kremlin plans to expand its naval fleet with five new nuclear submarines by 2030.",
-   "source": "Al Jazeera English",
-   "side": "international",
-   "lang": "en",
-   "published": "2026-11-27T20:39:57+00:00",
-   "collected": "2026-11-28T02:44:18.405757+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "The Kremlin plans to expand its naval fleet with five new nuclear submarines by 2030.",
-   "angle": null
-  },
-  {
-   "id": "95ce9a073ebe4ac5",
-   "title": "Η Ισπανία μπροστά σε δεξιά στροφή – Οι έξι μεγάλες αλλαγές που φέρνουν οι εκλογές για Μαδρίτη και Βρυξέλλες",
-   "link": "https://www.protothema.gr/economy/article/1918299/i-ispania-brosta-se-dexia-strofi-oi-exi-megales-allages-pou-fernoun-oi-ekloges-gia-madriti-kai-vruxelles/?utm_source=rss",
-   "summary_raw": "Το Politico, σε ανάλυση του, χαρτογραφεί τις αλλαγές που θα μπορούσε να φέρει μια κυβέρνηση της Δεξιάς στην Ισπανία, από το μεταναστευτικό και την πράσινη μετάβαση μέχρι την τεχνολογία, την Κίνα και τα κοινωνικά δικαιώματα",
-   "source": "Πρώτο Θέμα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T20:33:09+00:00",
-   "collected": "2026-11-28T02:44:44.907959+00:00",
-   "keywords_hit": [
-    "μεταναστ"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Το Politico, σε ανάλυση του, χαρτογραφεί τις αλλαγές που θα μπορούσε να φέρει μια κυβέρνηση της Δεξιάς στην Ισπανία, από το μεταναστευτικό και την πράσινη μετάβαση μέχρι την τεχνολογία, την Κίνα και τ",
-   "angle": null
-  },
-  {
-   "id": "e00c123ea22d5644",
-   "title": "«ΜΑΣ ΑΦΗΣΑΤΕ ΧΩΡΙΣ PATRIOT!»: Ξέσπασμα Ζελένσκι κατά Τραμπ - «Πεθαίνει κόσμος από τις καθυστερήσεις»",
-   "link": "https://www.pentapostagma.gr/videos/7400678_mas-afisate-horis-patriot-xespasma-zelenski-kata-tramp-pethainei-kosmos-apo-tis",
-   "summary_raw": "Περισσότερα βίντεο στο Pentapostagma TV: https://www.youtube.com/channel/UCdsoNzPCkE9OpUTkOobHWUg ...",
-   "source": "Πενταπόσταγμα",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-11-27T20:30:35+00:00",
-   "collected": "2026-11-28T02:44:15.728575+00:00",
-   "keywords_hit": [
-    "patriot"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Περισσότερα βίντεο στο Pentapostagma TV: https://www.youtube.com/channel/UCdsoNzPCkE9OpUTkOobHWUg ...",
-   "angle": null
-  },
-  {
-   "id": "fc7c7a44674b730c",
-   "title": "Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East",
-   "link": "https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east",
-   "summary_raw": "<p>It's a mystery why these AIM-9Xs have emerged now, but work has continued on F-35-specific versions with reduced radar reflectivity.</p>\n<p>The post <a href=\"https://www.twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east\">Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
-   "source": "The War Zone",
-   "side": "defense_intl",
-   "lang": "en",
-   "published": "2026-11-27T20:28:44+00:00",
-   "collected": "2026-11-28T02:44:09.922484+00:00",
-   "keywords_hit": [
-    "f-35"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "It's a mystery why these AIM-9Xs have emerged now, but work has continued on F-35-specific versions with reduced radar reflectivity. The post Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The M",
-   "angle": null
-  },
-  {
-   "id": "f45a3e612570f3a3",
-   "title": "BofA: Στα 80 δολάρια το Brent το 2027 – Τα τρία σενάρια και ο κίνδυνος εκτίναξης πάνω από τα 150 δολάρια",
-   "link": "https://www.protothema.gr/economy/article/1918298/bofa-sta-80-dolaria-to-brent-to-2027-ta-tria-senaria-kai-o-kindunos-ektinaxis-pano-apo-ta-150-dolaria/?utm_source=rss",
-   "summary_raw": "Η Bank of America διατηρεί αμετάβλητες τις προβλέψεις της για τις τιμές του πετρελαίου το 2027, την ώρα που οι νέες επιθέσεις σε ενεργειακές υποδομές και δεξαμενόπλοια αναζωπυρώνουν τις ανησυχίες για την προσφορά - Τι βλέπει για το φυσικό αέριο",
-   "source": "Πρώτο Θέμα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T20:17:04+00:00",
-   "collected": "2026-11-28T02:44:44.908085+00:00",
-   "keywords_hit": [
-    "φυσικό αέριο"
-   ],
-   "category": "Ενέργεια",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Η Bank of America διατηρεί αμετάβλητες τις προβλέψεις της για τις τιμές του πετρελαίου το 2027, την ώρα που οι νέες επιθέσεις σε ενεργειακές υποδομές και δεξαμενόπλοια αναζωπυρώνουν τις ανησυχίες για ",
-   "angle": null
-  },
-  {
-   "id": "b03679a08e342c69",
-   "title": "WarTranslated Russian ships carrying military gear to Libya backed off. One convoy turned around in the Mediterranean after Ukrainian naval drones sank the corvette in Benghazi, Re…",
-   "link": "https://t.me/OSINTLive/597424",
-   "summary_raw": "WarTranslated Russian ships carrying military gear to Libya backed off. One convoy turned around in the Mediterranean after Ukrainian naval drones sank the corvette in Benghazi, Reuters reports. Another, escorted by the frigate Golovko, turned back near the Strait of Sicily that day, a European official says. tweet",
-   "source": "Telegram @OSINTLive",
-   "side": "telegram_x_mirror",
-   "lang": "en",
-   "published": "2026-11-27T20:11:10+00:00",
-   "collected": "2026-11-28T02:45:21.195397+00:00",
-   "keywords_hit": [
-    "libya",
-    "benghazi"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "WarTranslated Russian ships carrying military gear to Libya backed off. One convoy turned around in the Mediterranean after Ukrainian naval drones sank the corvette in Benghazi, Reuters reports. Anoth",
-   "angle": null,
-   "corroborated_by": [
-    "Telegram @me_observer_TG"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "fc223d066bd8be9f",
-   "title": "The Spectator Index BREAKING: The US encouraged Venezuela and Iraq to leave OPEC, according to Reuters report. tweet",
-   "link": "https://t.me/OSINTLive/597422",
-   "summary_raw": "The Spectator Index BREAKING: The US encouraged Venezuela and Iraq to leave OPEC, according to Reuters report. tweet",
-   "source": "Telegram @OSINTLive",
-   "side": "telegram_x_mirror",
-   "lang": "en",
-   "published": "2026-11-27T20:11:07+00:00",
-   "collected": "2026-11-28T02:45:21.195198+00:00",
-   "keywords_hit": [
-    "opec"
-   ],
-   "category": "Ενέργεια",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "The Spectator Index BREAKING: The US encouraged Venezuela and Iraq to leave OPEC, according to Reuters report. tweet",
-   "angle": null
-  },
-  {
-   "id": "a5b81a51a822063e",
-   "title": "Τουρκία, Πακιστάν και Σαουδική Αραβία ανοίγουν την αμυντική συμμαχία της Μέκκας σε νέα μέλη",
-   "link": "https://www.tanea.gr/2026/11/27/world/tourkia-pakistan-kai-saoudiki-aravia-anoigoun-tin-amyntiki-symmaxia-tis-mekkas-se-nea-meli/",
-   "summary_raw": "Ο Τούρκος υπουργός Εξωτερικών Χακάν Φιντάν ανακοίνωσε ότι οι τρεις χώρες συμφώνησαν σε ορισμένες αρχές για την ένταξη νέων μελών εξετάζοντας τα επόμενα βήματα",
-   "source": "Τα Νέα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T20:03:36+00:00",
-   "collected": "2026-11-28T02:44:47.126448+00:00",
-   "keywords_hit": [
-    "φιντάν"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": true,
-   "summary_el": "Ο Τούρκος υπουργός Εξωτερικών Χακάν Φιντάν ανακοίνωσε ότι οι τρεις χώρες συμφώνησαν σε ορισμένες αρχές για την ένταξη νέων μελών εξετάζοντας τα επόμενα βήματα",
-   "angle": null,
-   "corroborated_by": [
-    "in.gr"
-   ]
-  },
-  {
-   "id": "26abef5140464b27",
-   "title": "Reuters: Ρωσική στρατιωτική νηοπομπή προς τη Λιβύη έκανε αναστροφή μετά τη βύθιση πολεμικού πλοίου από την Ουκρανία",
-   "link": "https://www.protothema.gr/world/article/1918293/reuters-rosiki-stratiotiki-niopobi-pros-ti-livui-ekane-anastrofi-meta-ti-vuthisi-polemikou-ploiou-apo-tin-oukrania/?utm_source=rss",
-   "summary_raw": "Η Μόσχα προσπαθεί απεγνωσμένα να προστατεύσει τα ναυτικά της μέσα μετά την επίθεση που βύθισε ένα πολεμικό πλοίο περίπου 2.000 χλμ. μακριά από το πεδίο μάχης στην Ουκρανία",
-   "source": "Πρώτο Θέμα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T20:00:35+00:00",
-   "collected": "2026-11-28T02:44:44.908387+00:00",
-   "keywords_hit": [
-    "λιβύη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Η Μόσχα προσπαθεί απεγνωσμένα να προστατεύσει τα ναυτικά της μέσα μετά την επίθεση που βύθισε ένα πολεμικό πλοίο περίπου 2.000 χλμ. μακριά από το πεδίο μάχης στην Ουκρανία",
-   "angle": null,
-   "corroborated_by": [
-    "Philenews",
-    "SLpress",
-    "in.gr",
-    "Πενταπόσταγμα"
-   ]
-  },
-  {
-   "id": "182b8c9ccae8b8ee",
-   "title": "California School Board Defies State Law in Victory for Girls Sports",
-   "link": "https://www.dailysignal.com/2026/11/27/girls-sports-win-california/",
-   "summary_raw": "A small win for girls sports came out of California last week when the Chino Valley Unified School District, led by school board President Sonja Shaw, a parental rights advocate who has garnered support from conservatives nationwide, adopted a policy to protect female athletes. The board voted 4-1 to adopt a policy titled “Fairness in...",
-   "source": "Daily Signal",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-27T20:00:00+00:00",
-   "collected": "2026-11-28T02:44:51.256078+00:00",
-   "keywords_hit": [
-    "parental rights"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "A small win for girls sports came out of California last week when the Chino Valley Unified School District, led by school board President Sonja Shaw, a parental rights advocate who has garnered suppo",
-   "angle": null
-  },
-  {
-   "id": "6c9037ba85ceb2c8",
-   "title": "Πολεμικό Ναυτικό: Στις ελληνικές θάλασσες η νέα φρεγάτα Belharra «Νέαρχος» -Το μήνυμα του αρχηγού ΓΕΝ - iefimerida.gr",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN2pJZS1QbHc0dVhXU1Q1bW5xR0p5YVpuUndYamwxOFlqbkdSSlQxb1k5MUJiR3NaV0FnenRyNG9VYk1kQ3F5U1VDZFFQYnFWbkdQQlY2ZVlNRE9aSkQ3N01zOURka2R0amg3Uzl3dWdWZ3IyNHgtUXJuWDJEbFJyVHpReDNPeTBnY0s0?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN2pJZS1QbHc0dVhXU1Q1bW5xR0p5YVpuUndYamwxOFlqbkdSSlQxb1k5MUJiR3NaV0FnenRyNG9VYk1kQ3F5U1VDZFFQYnFWbkdQQlY2ZVlNRE9aSkQ3N01zOURka2R0amg3Uzl3dWdWZ3IyNHgtUXJuWDJEbFJyVHpReDNPeTBnY0s0?oc=5\" target=\"_blank\">Πολεμικό Ναυτικό: Στις ελληνικές θάλασσες η νέα φρεγάτα Belharra «Νέαρχος» -Το μήνυμα του αρχηγού ΓΕΝ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iefimerida.gr</font>",
-   "source": "iefimerida",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T19:58:32+00:00",
-   "collected": "2026-11-28T02:44:47.582270+00:00",
-   "keywords_hit": [
-    "belharra"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Πολεμικό Ναυτικό: Στις ελληνικές θάλασσες η νέα φρεγάτα Belharra «Νέαρχος» -Το μήνυμα του αρχηγού ΓΕΝ iefimerida.gr",
-   "angle": null
-  },
-  {
-   "id": "c3fcc4efc3ef4173",
-   "title": "Ιταλία – Υπ. Άμυνας: Ο Ζελένσκι είπε ψέματα, η επίθεση στη Λιβύη δεν έγινε μετά από συνεννόηση",
-   "link": "https://www.ertnews.gr/eidiseis/italia-yp-amynas-o-zelenski-eipe-psemata-i-epithesi-sti-livyi-den-egine-meta-apo-synennoisi/",
-   "summary_raw": "<img alt=\"Guido Crosetto\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"512\" src=\"https://www.ertnews.gr/wp-content/uploads/2025/08/ap23174597964424-768x512-1.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"768\" /><p>Μετά τον Ιταλό υπουργό Εξωτερικών Αντόνιο Ταγιάνι, και ο υπουργός Αμυνας Γκουίντο Κροζέτο αναφέρθηκε στις δηλώσεις του Ουκρανού προέδρου Βολοντίμιρ Ζελένσκι σχετικά με την επίθεση του Κιέβου κατά ρωσικών πλοίων στ&#8217; ανοικτά της Βεγγάζης. Πιό αναλυτικά, ο επικεφαλής του ιταλικού υπουργείου Αμυνας υπογράμμισε: «Ο Ζελένσκι είπε ψέματα. Είπε ψέματα σε ό,τι αφορά την Ιταλία, αλλά ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/italia-yp-amynas-o-zelenski-eipe-psemata-i-epithesi-sti-livyi-den-egine-meta-apo-synennoisi/\" title=\"Ιταλία &#8211; Υπ. Άμυνας: Ο Ζελένσκι είπε ψέματα, η επίθεση στη Λιβύη δεν έγινε μετά από συνεννόηση\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-11-27T19:54:55+00:00",
-   "collected": "2026-11-27T19:59:29.848745+00:00",
-   "keywords_hit": [
-    "λιβύη",
-    "βεγγάζη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Μετά τον Ιταλό υπουργό Εξωτερικών Αντόνιο Ταγιάνι, και ο υπουργός Αμυνας Γκουίντο Κροζέτο αναφέρθηκε στις δηλώσεις του Ουκρανού προέδρου Βολοντίμιρ Ζελένσκι σχετικά με την επίθεση του Κιέβου κατά ρωσι",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "in.gr",
-    "Καθημερινή"
-   ]
-  },
-  {
-   "id": "985e66718a927ef3",
-   "title": "Ιταλία: Ο Ζελένσκι είπε ψέματα – Δεν υπήρξε συνεννόηση για την επίθεση στη Λιβύη",
-   "link": "https://www.in.gr/2026/11/27/world/italia-o-zelenski-eipe-psemata-den-ypirkse-synennoisi-gia-tin-epithesi-sti-livyi/",
-   "summary_raw": "<div><img alt=\"\" class=\"attachment-medium_large size-medium_large wp-post-image\" height=\"494\" src=\"https://www.in.gr/wp-content/uploads/2026/11/photo_5771412181915210089_w-768x494.jpg\" style=\"margin-bottom: 15px;\" width=\"768\" /></div>\n<p>Τόσο ο ιταλός υπουργός Άμυνας, όσο και ο υπουργός Εξωτερικών διέψευσαν προηγούμενη συνεννόηση με την Ουκρανία για το χτύπημα στην ρωσική κορβέτα «Mercury».</p>\n<p>The post <a href=\"https://www.in.gr/2026/11/27/world/italia-o-zelenski-eipe-psemata-den-ypirkse-synennoisi-gia-tin-epithesi-sti-livyi/\">Ιταλία: Ο Ζελένσκι είπε ψέματα &#8211; Δεν υπήρξε συνεννόηση για την επίθεση στη Λιβύη</a> appeared first on <a href=\"https://www.in.gr\">in.gr</a>.</p>",
-   "source": "in.gr",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T19:50:06+00:00",
-   "collected": "2026-11-27T20:00:09.349736+00:00",
-   "keywords_hit": [
-    "λιβύη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Τόσο ο ιταλός υπουργός Άμυνας, όσο και ο υπουργός Εξωτερικών διέψευσαν προηγούμενη συνεννόηση με την Ουκρανία για το χτύπημα στην ρωσική κορβέτα «Mercury». The post Ιταλία: Ο Ζελένσκι είπε ψέματα – Δε",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "ΕΡΤ News",
-    "Καθημερινή"
-   ]
-  },
-  {
-   "id": "89e08f13ce781d51",
-   "title": "Επικοινωνία Μελόνι – Ζελένσκι με φόντο την ουκρανική επίθεση στη Βεγγάζη",
-   "link": "https://www.kathimerini.gr/world/564618613/epikoinonia-meloni-zelenski-me-fonto-tin-oykraniki-epithesi-sti-veggazi/",
-   "summary_raw": "Σύμφωνα με την ιταλική κυβέρνηση, η επιχείρηση αυτή «παραβίασε την κυριαρχία της Λιβύης και κινδυνεύει να προκαλέσει την επέκταση της σύρραξης στη Μεσόγειο».",
-   "source": "Καθημερινή",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T19:45:01+00:00",
-   "collected": "2026-11-28T02:44:45.862922+00:00",
-   "keywords_hit": [
-    "λιβύη",
-    "βεγγάζη"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Σύμφωνα με την ιταλική κυβέρνηση, η επιχείρηση αυτή «παραβίασε την κυριαρχία της Λιβύης και κινδυνεύει να προκαλέσει την επέκταση της σύρραξης στη Μεσόγειο».",
-   "angle": null,
-   "corroborated_by": [
-    "Εφημερίδα των Συντακτών",
-    "Πρώτο Θέμα"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "f6fad9a1cec4ee6c",
-   "title": "Visioner BIG | 🇺🇦🇷🇺🇱🇾🇩🇿‼️‼️ Russia’s military supply routes to Africa face a major setback as two naval convoys reportedly halt their advance towards Libya following the sinking of…",
-   "link": "https://t.me/OSINTLive/597421",
-   "summary_raw": "Visioner BIG | 🇺🇦🇷🇺🇱🇾🇩🇿‼️‼️ Russia’s military supply routes to Africa face a major setback as two naval convoys reportedly halt their advance towards Libya following the sinking of the Russian corvette Merkury in Benghazi.  According to Reuters, two Russian military flotillas carrying vehicles and equipment have interrupted their journeys across the Mediterranean following the November 22 attack. One convoy, escorted by the Russian frigate Admiral Golovko, turned back near the Strait of Sicily on the day of the attack, while a second flotilla reportedly halted off the Algerian coast, according to Ukrainian military intelligence and a Middle Eastern security source.  The disruption exposes the vulnerability of Moscow’s maritime logistics in the Mediterranean. Beyond the loss of a warship, prolonged interruptions to military shipments could undermine Russia’s ability to sustain its military presence in Libya and support operations across Africa.  See the latest updates with us: @visionergeo tweet",
-   "source": "Telegram @OSINTLive",
-   "side": "telegram_x_mirror",
-   "lang": "en",
-   "published": "2026-11-27T19:41:03+00:00",
-   "collected": "2026-11-27T20:00:48.798833+00:00",
-   "keywords_hit": [
-    "libya",
-    "benghazi"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Visioner BIG | 🇺🇦🇷🇺🇱🇾🇩🇿‼️‼️ Russia’s military supply routes to Africa face a major setback as two naval convoys reportedly halt their advance towards Libya following the sinking of the Russian corvett",
-   "angle": null,
-   "corroborated_by": [
-    "Anadolu Agency (EN)",
-    "Libya Observer",
-    "Libya Review",
-    "Telegram @clashreport",
-    "Turkish Minute"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "0398df03fb9d8b25",
-   "title": "Visioner BIG | 🇫🇷‼️‼️ France has officially commissioned the De Grasse nuclear-powered attack submarine, strengthening its naval combat capabilities.  According to the French Minis…",
-   "link": "https://t.me/OSINTLive/597419",
-   "summary_raw": "Visioner BIG | 🇫🇷‼️‼️ France has officially commissioned the De Grasse nuclear-powered attack submarine, strengthening its naval combat capabilities.  According to the French Ministry of the Armed Forces and Veterans Affairs, Admiral Christophe Cluzel approved the submarine’s entry into active service on November 20, following sea trials that began in February. The Suffren-class submarine has a surface displacement of 4,700 tonnes and a submerged displacement of 5,300 tonnes. It measures 99.5 meters in length and 8.8 meters in diameter, can exceed 25 knots underwater and is powered by a 150 MW pressurized-water nuclear reactor. Its four 533 mm torpedo tubes accommodate a weapons load of up to 20 munitions, including F21 heavyweight torpedoes, Exocet SM39 anti-ship missiles and MdCN cruise missiles. The submarine can also carry a removable hangar for special operations underwater vehicles.  The commissioning of De Grasse strengthens France’s underwater warfare, intelligence-gathering and long-range precision strike capabilities, while supporting its ability to conduct independent naval operations in strategically important regions.  See the latest updates with us: @visionergeo tweet",
-   "source": "Telegram @OSINTLive",
-   "side": "telegram_x_mirror",
-   "lang": "en",
-   "published": "2026-11-27T19:40:57+00:00",
-   "collected": "2026-11-27T20:00:48.798432+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Visioner BIG | 🇫🇷‼️‼️ France has officially commissioned the De Grasse nuclear-powered attack submarine, strengthening its naval combat capabilities. According to the French Ministry of the Armed Forc",
-   "angle": null,
-   "corroborated_by": [
-    "Telegram @clashreport"
-   ]
-  },
-  {
-   "id": "664216e3267477a8",
-   "title": "Mecca Alliance's primary goal is to contribute to peace, stability: Turkish foreign minister",
-   "link": "https://www.aa.com.tr/en/turkiye/mecca-alliances-primary-goal-is-to-contribute-to-peace-stability-turkish-foreign-minister/4140919",
-   "summary_raw": "Hakan Fidan says alliance aims to generate greater strength and influence by pooling member countries' military and defense industry capabilities",
-   "source": "Anadolu Agency (EN)",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-11-27T19:40:42+00:00",
-   "collected": "2026-11-27T19:59:26.617454+00:00",
-   "keywords_hit": [
-    "fidan"
-   ],
-   "category": "Διπλωματία",
-   "severity": 2,
-   "turkish_narrative": true,
-   "summary_el": "Hakan Fidan says alliance aims to generate greater strength and influence by pooling member countries' military and defense industry capabilities",
-   "angle": null
-  },
-  {
-   "id": "9ca51ad6e6162029",
-   "title": "Canadian Doctor Urges Police to Investigate Two Suspicious MAID Euthanasia Killings",
-   "link": "https://www.breitbart.com/health/2026/11/27/canadian-doctor-urges-police-investigae-two-suspicious-maid-euthanasia-killings/",
-   "summary_raw": "<p>A Canadian doctor affirmed before the House of Commons that two MAID cases in Ontario should have been referred to the police.</p>\n<p>The post <a href=\"https://www.breitbart.com/health/2026/11/27/canadian-doctor-urges-police-investigae-two-suspicious-maid-euthanasia-killings/\" rel=\"nofollow\">Canadian Doctor Urges Police to Investigate Two Suspicious MAID Euthanasia Killings</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-27T19:40:37+00:00",
-   "collected": "2026-11-28T02:44:51.128236+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "A Canadian doctor affirmed before the House of Commons that two MAID cases in Ontario should have been referred to the police. The post Canadian Doctor Urges Police to Investigate Two Suspicious MAID ",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "603a4d5bab0b0e47",
-   "title": "French Rafales Train on Finnish Highway for First Time in Protective Fence Drill  READ MORE",
-   "link": "https://t.me/ClashReport/107798",
-   "summary_raw": "French Rafales Train on Finnish Highway for First Time in Protective Fence Drill  READ MORE",
-   "source": "Telegram @clashreport",
-   "side": "telegram_osint",
-   "lang": "en",
-   "published": "2026-11-27T19:40:12+00:00",
-   "collected": "2026-11-27T20:00:47.019026+00:00",
-   "keywords_hit": [
-    "rafale"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "French Rafales Train on Finnish Highway for First Time in Protective Fence Drill READ MORE",
-   "angle": null,
-   "corroborated_by": [
-    "Telegram @OSINTLive"
-   ]
-  },
-  {
-   "id": "858880d66d454cbb",
-   "title": "Algerian state media accuses France of waging ‘war’ on non-hydrocarbon exports to Europe",
-   "link": "https://www.aa.com.tr/en/africa/algerian-state-media-accuses-france-of-waging-war-on-non-hydrocarbon-exports-to-europe/4140913",
-   "summary_raw": "Report says Paris has obstructed meetings of Algeria-EU Association Council, which last convened in 2020",
-   "source": "Anadolu Agency (EN)",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-11-27T19:29:33+00:00",
-   "collected": "2026-11-28T02:43:58.582867+00:00",
-   "keywords_hit": [
-    "hydrocarbon"
-   ],
-   "category": "Διπλωματία",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Report says Paris has obstructed meetings of Algeria-EU Association Council, which last convened in 2020",
-   "angle": null
-  },
-  {
-   "id": "410af38005ff49c8",
-   "title": "EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5\" target=\"_blank\">EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-   "source": "Reuters World",
-   "side": "international",
-   "lang": "en",
-   "published": "2026-11-27T19:17:56+00:00",
-   "collected": "2026-11-27T19:59:39.767665+00:00",
-   "keywords_hit": [
-    "libya"
-   ],
-   "category": "Διπλωματία",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say Reuters",
-   "angle": null
-  },
-  {
-   "id": "63c146921caab55e",
-   "title": "Η Αποκάλυψη του Ιωάννη και η Τεχνητή Νοημοσύνη: Ο Πατριάρχης Κύριλλος προειδοποιεί για το τέλος της ανθρώπινης κυριαρχίας και καλεί τους Χριστιανούς να την «τιθασεύσουν»",
-   "link": "https://www.tanea.gr/2026/11/27/world/i-apokalypsi-tou-ioanni-kai-i-texniti-noimosyni-o-patriarxis-kyrillos-proeidopoiei-gia-to-telos-tis-anthropinis-kyriarxias-kai-kalei-tous-xristianous-na-tin-tithaseysoun/",
-   "summary_raw": "Ο προκαθήμενος της Ρωσικής Εκκλησίας υποστήριξε ότι η τεχνολογία αυτή αποτελεί μεγαλύτερη πρόκληση από την πυρηνική ενέργεια, καθώς οι μηχανές ενδέχεται να θεωρήσουν τον άνθρωπο περιττό",
-   "source": "Τα Νέα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T19:17:12+00:00",
-   "collected": "2026-11-27T20:00:10.870182+00:00",
-   "keywords_hit": [
-    "πυρηνικ"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Ο προκαθήμενος της Ρωσικής Εκκλησίας υποστήριξε ότι η τεχνολογία αυτή αποτελεί μεγαλύτερη πρόκληση από την πυρηνική ενέργεια, καθώς οι μηχανές ενδέχεται να θεωρήσουν τον άνθρωπο περιττό",
-   "angle": null,
-   "corroborated_by": [
-    "Πρώτο Θέμα"
-   ]
-  },
-  {
-   "id": "b6d29649b22f3ec9",
-   "title": "Στη δίνη της κακοκαιρίας η χώρα: Σε red code Ήπειρος, Αιτωλοακαρνανία, Ιόνιο – «Πνίγηκε» η Θεσπρωτία [εικόνες – βίντεο]",
-   "link": "https://www.efsyn.gr/ellada/1519285/sti-dini-tis-kakokairias-i-hora-se-red-code-ipeiros-aitoloakarnania-ionio-pnigike-i-thesprotia-eikones-vinteo/",
-   "summary_raw": "Νέα επιδείνωση αναμένεται την Κυριακή, καθώς στο Αιγαίο θα επικρατήσουν συνθήκες θύελλας, με τους ανέμους να αγγίζουν ακόμη και τα 10 μποφόρ",
-   "source": "Εφημερίδα των Συντακτών",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T19:15:49+00:00",
-   "collected": "2026-11-27T20:00:11.934788+00:00",
-   "keywords_hit": [
-    "αιγαίο"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Νέα επιδείνωση αναμένεται την Κυριακή, καθώς στο Αιγαίο θα επικρατήσουν συνθήκες θύελλας, με τους ανέμους να αγγίζουν ακόμη και τα 10 μποφόρ",
-   "angle": null
-  },
-  {
-   "id": "e83024991e6581cf",
-   "title": "Μισό αιώνα μετά τον Φράνκο, η Ακροδεξιά χτυπά την πόρτα της εξουσίας στην Ισπανία: Ποιος είναι ο Σαντιάγο Αμπασκάλ, που διεκδικεί τα κλειδιά της κυβέρνησης",
-   "link": "https://www.protothema.gr/world/article/1918258/abaskal/?utm_source=rss",
-   "summary_raw": "Ο 50χρονος Αμπασκάλ και η διαδρομή του από το Λαϊκό Κόμμα στην ηγεσία του Vox - Τα παιδικά χρόνια υπό την απειλή της ΕΤΑ, οι σχέσεις με Τραμπ, Μελόνι και Λεπέν, τα δάνεια από την Ουγγαρία και το μεταναστευτικό",
-   "source": "Πρώτο Θέμα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T19:14:00+00:00",
-   "collected": "2026-11-27T20:00:07.551109+00:00",
-   "keywords_hit": [
-    "μεταναστ"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Ο 50χρονος Αμπασκάλ και η διαδρομή του από το Λαϊκό Κόμμα στην ηγεσία του Vox - Τα παιδικά χρόνια υπό την απειλή της ΕΤΑ, οι σχέσεις με Τραμπ, Μελόνι και Λεπέν, τα δάνεια από την Ουγγαρία και το μεταν",
-   "angle": null
-  },
-  {
-   "id": "1f1a6e193a18cc51",
-   "title": "Mecca defence pact on track: Fidan - TRT World",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wUDhLcFBwN3g3TkY5bXFOQVZzLW9KQnZITDZIY0RWZksyanlTanRGYXRtMXlwY081Q19VcE9vNUdOa2RYVGFHaHNUQUc3aG1wbXREc2hTTlU?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wUDhLcFBwN3g3TkY5bXFOQVZzLW9KQnZITDZIY0RWZksyanlTanRGYXRtMXlwY081Q19VcE9vNUdOa2RYVGFHaHNUQUc3aG1wbXREc2hTTlU?oc=5\" target=\"_blank\">Mecca defence pact on track: Fidan</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TRT World</font>",
-   "source": "TRT World",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-11-27T19:01:44+00:00",
-   "collected": "2026-12-01T16:10:36.278728+00:00",
-   "keywords_hit": [
-    "fidan"
-   ],
-   "category": "Διπλωματία",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Mecca defence pact on track: Fidan TRT World",
-   "angle": null
-  },
-  {
-   "id": "997b95b332cd311a",
-   "title": "Hackers Breach US Air Force Flagship Cloud One Computing Platform",
-   "link": "https://www.dailysignal.com/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
-   "summary_raw": "Summary WASHINGTON, Nov. 27 (Reuters) &#8211; Hackers have breached the U.S. Air Force&#8216;s flagship cloud computing platform, three people familiar with the matter told Reuters, in a development that could jeopardize a vast swath of sensitive tactical, personnel and logistics data.  The intrusion at Cloud One was discovered within the past month or so during...",
-   "source": "Daily Signal",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-27T19:00:00+00:00",
-   "collected": "2026-11-29T01:20:52.112663+00:00",
-   "keywords_hit": [],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Summary WASHINGTON, Nov. 27 (Reuters) – Hackers have breached the U.S. Air Force‘s flagship cloud computing platform, three people familiar with the matter told Reuters, in a development that could je",
-   "angle": null
-  },
-  {
-   "id": "403ec6992d309372",
-   "title": "Γαλλική Αεροπορία: Άσκηση κρίσιμης επιχειρησιακής αυτονομίας των Rafale για 48 ώρες",
-   "link": "https://flight.com.gr/french-air-force-exercise-on-the-rafales-critical-operational-autonomy-for-48-hours/?utm_source=rss&utm_medium=rss&utm_campaign=french-air-force-exercise-on-the-rafales-critical-operational-autonomy-for-48-hours",
-   "summary_raw": "<p>Τη δυνατότητα διατήρησης του κανονικού ρυθμού αεροπορικών επιχειρήσεων υπό συνθήκες υποβαθμισμένης υποστήριξης δοκιμάζει η Γαλλική Αεροπορία και Διαστημική Δύναμη (Armée de l’Air et de l’Espace), στο πλαίσιο της άσκησης «Big Bang» της 5ης Πτέρυγας Μαχητικών (5e Escadre de Chasse), στην αεροπορική βάση BA 115 Orange-Caritat. &#8220;Χωρίς δίκτυα, χωρίς επίγεια συγκροτήματα υποστήριξης αεροσκαφών: για 48 ώρες [&#8230;]<br />\n</p>\n<p>Το άρθρο <a href=\"https://flight.com.gr/french-air-force-exercise-on-the-rafales-critical-operational-autonomy-for-48-hours/\">Γαλλική Αεροπορία: Άσκηση κρίσιμης επιχειρησιακής αυτονομίας των Rafale για 48 ώρες</a> εμφανίστηκε πρώτα στο <a href=\"https://flight.com.gr\">ΠΤΗΣΗ</a>.</p>",
-   "source": "Πτήση & Διάστημα",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-11-27T18:59:00+00:00",
-   "collected": "2026-11-27T19:59:31.126833+00:00",
-   "keywords_hit": [
-    "rafale"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Τη δυνατότητα διατήρησης του κανονικού ρυθμού αεροπορικών επιχειρήσεων υπό συνθήκες υποβαθμισμένης υποστήριξης δοκιμάζει η Γαλλική Αεροπορία και Διαστημική Δύναμη (Armée de l’Air et de l’Espace), στο ",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert"
-   ]
-  },
-  {
-   "id": "ce6da4bb2aa43bfd",
-   "title": "Sen. Bernie Moreno: Investigate How Much USAID Money Went into 'Dark Money Accounts Funding Democrats'",
-   "link": "https://www.breitbart.com/politics/2026/11/27/sen-bernie-moreno-investigate-how-much-usaid-money-went-into-dark-money-accounts-funding-democrats/",
-   "summary_raw": "<p>Lawmakers should investigate how much U.S. Agency for International Development (USAID) money \"made its way back into dark money accounts funding Democrats,\" Sen. Bernie Moreno (R-OH) said this week after the release of a trove of documents showcasing how the now-defunct agency was \"weaponized to advance a radical agenda fundamentally at odds with American values.”</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/11/27/sen-bernie-moreno-investigate-how-much-usaid-money-went-into-dark-money-accounts-funding-democrats/\" rel=\"nofollow\">Sen. Bernie Moreno: Investigate How Much USAID Money Went into &#8216;Dark Money Accounts Funding Democrats&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-27T18:55:33+00:00",
-   "collected": "2026-11-28T02:44:51.125615+00:00",
-   "keywords_hit": [
-    "vance"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Lawmakers should investigate how much U.S. Agency for International Development (USAID) money \"made its way back into dark money accounts funding Democrats,\" Sen. Bernie Moreno (R-OH) said this week a",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "5fc81fbd8dc5499d",
-   "title": "Κανάρια νησιά: Τουλάχιστον οκτώ μετανάστες εντοπίστηκαν νεκροί – Περισσότεροι από 80 άλλοι διασώθηκαν",
-   "link": "https://www.in.gr/2026/11/27/world/kanaria-nisia-toulaxiston-okto-metanastes-entopistikan-nekroi-perissoteroi-apo-80-alloi-diasothikan/",
-   "summary_raw": "<div><img alt=\"\" class=\"attachment-medium_large size-medium_large wp-post-image\" height=\"512\" src=\"https://www.in.gr/wp-content/uploads/2026/11/2026-11-27T142751Z_1291341632_RC2CWOAR6KEM_RTRMADP_5_MIGRATION-SPAIN-CANARY-ISLANDS-768x512.jpg\" style=\"margin-bottom: 15px;\" width=\"768\" /></div>\n<p>Σημαντική εισροή μεταναστών αντιμετωπίζει το νησί Ελ Ιέρο, στα Κανάρια. Ο εντοπισμός του πλοιαρίου με τους νεκρούς μετανάστες προκάλεσε περαιτέρω προεκλογική σύγκρουση στην Ισπανία.</p>\n<p>The post <a href=\"https://www.in.gr/2026/11/27/world/kanaria-nisia-toulaxiston-okto-metanastes-entopistikan-nekroi-perissoteroi-apo-80-alloi-diasothikan/\">Κανάρια νησιά: Τουλάχιστον οκτώ μετανάστες εντοπίστηκαν νεκροί &#8211; Περισσότεροι από 80 άλλοι διασώθηκαν</a> appeared first on <a href=\"https://www.in.gr\">in.gr</a>.</p>",
-   "source": "in.gr",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T18:53:04+00:00",
-   "collected": "2026-11-27T20:00:09.351769+00:00",
-   "keywords_hit": [
-    "μεταναστ"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Σημαντική εισροή μεταναστών αντιμετωπίζει το νησί Ελ Ιέρο, στα Κανάρια. Ο εντοπισμός του πλοιαρίου με τους νεκρούς μετανάστες προκάλεσε περαιτέρω προεκλογική σύγκρουση στην Ισπανία. The post Κανάρια ν",
-   "angle": null,
-   "corroborated_by": [
-    "ΕΡΤ News"
-   ]
-  },
-  {
-   "id": "269dd083e6351c8e",
-   "title": "«Ραντεβού» τεσσάρων ανάστροφων πλωρών στον Φαληρικό όρμο για την υποδοχή του «Νέαρχου»",
-   "link": "https://www.tanea.gr/2026/11/27/greece/rantevou-tessaron-anastrofon-ploron-ston-faliriko-ormo-gia-tin-ypodoxi-tou-nearxou/",
-   "summary_raw": "Τη Δευτέρα 30 Νοεμβρίου το πρωι καταπλέει στην Ελλάδα η δεύτερη ελληνική φρεγάτα FDI Belharra – Πλάι της στον Σαρωνικό θα πλεύσει η «Κίμων»",
-   "source": "Τα Νέα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T18:40:27+00:00",
-   "collected": "2026-11-27T20:00:10.870840+00:00",
-   "keywords_hit": [
-    "belharra",
-    "fdi"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Τη Δευτέρα 30 Νοεμβρίου το πρωι καταπλέει στην Ελλάδα η δεύτερη ελληνική φρεγάτα FDI Belharra – Πλάι της στον Σαρωνικό θα πλεύσει η «Κίμων»",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "Πρώτο Θέμα",
-    "Πτήση & Διάστημα"
-   ],
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    }
-   ]
-  },
-  {
-   "id": "2b1fc62626432a70",
-   "title": "Visioner BIG | 🇺🇦🇷🇺‼️‼️ “THERE IS NO SAFE REAR ANYMORE” — RUSSIAN MILITARY PROPAGANDIST ALEXANDER KOTS WARNS THAT UKRAINIAN NAVAL DRONES CAN REACH RUSSIAN TARGETS ANYWHERE, FOLLOWI…",
-   "link": "https://t.me/OSINTLive/597407",
-   "summary_raw": "Visioner BIG | 🇺🇦🇷🇺‼️‼️ “THERE IS NO SAFE REAR ANYMORE” — RUSSIAN MILITARY PROPAGANDIST ALEXANDER KOTS WARNS THAT UKRAINIAN NAVAL DRONES CAN REACH RUSSIAN TARGETS ANYWHERE, FOLLOWING THE REPORTED SINKING OF THE RUSSIAN CORVETTE MERCURY OFF LIBYA.  Russian pro-war commentator Alexander Kots expressed serious concern following the reported Ukrainian Security Service (SBU) operation against the corvette Mercury near the Libyan coast. He warned that any civilian vessel could potentially carry Ukrainian naval drones and launch attacks against Russian naval facilities thousands of kilometers away. According to Kots, such vessels could approach Avacha Bay in Kamchatka and target Russia’s nuclear submarine base, or travel along the Northern Sea Route and attack Northern Fleet submarine facilities. He argued that Russia no longer has a safe rear area and described the reported incident as a major humiliation for a country whose navy is being challenged by Ukraine, despite Kyiv lacking a comparable conventional fleet.  Ukraine’s expanding naval drone capabilities are forcing Russia to reconsider the security of its naval assets far beyond the Black Sea. The reported operation near Libya sugg",
-   "source": "Telegram @OSINTLive",
-   "side": "telegram_x_mirror",
-   "lang": "en",
-   "published": "2026-11-27T18:40:16+00:00",
-   "collected": "2026-11-27T20:00:48.797015+00:00",
-   "keywords_hit": [
-    "libya",
-    "nuclear"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Visioner BIG | 🇺🇦🇷🇺‼️‼️ “THERE IS NO SAFE REAR ANYMORE” — RUSSIAN MILITARY PROPAGANDIST ALEXANDER KOTS WARNS THAT UKRAINIAN NAVAL DRONES CAN REACH RUSSIAN TARGETS ANYWHERE, FOLLOWING THE REPORTED SINK",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart"
-   ]
-  },
-  {
-   "id": "495856cb25bf6466",
-   "title": "Reuters: Νηοπομπή ρωσικών πλοίων στη Μεσόγειο έκανε αναστροφή μετά την επίθεση ουκρανικών drones στη Λιβύη",
-   "link": "https://www.onalert.gr/kosmos/reuters-niopompi-rosikon-ploion-sti-mesogeio-ekane-anastrofi-meta-tin-epithesi-oukranikon-drones-sti-livyi/836564/",
-   "summary_raw": "Δεύτερη νηοπομπή που συνοδευόταν από τη φρεγάτα «Golovko» έκανε αναστροφή κοντά στο Στενό της Σικελίας",
-   "source": "OnAlert",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-11-27T18:40:13+00:00",
-   "collected": "2026-11-27T19:59:32.132867+00:00",
-   "keywords_hit": [
-    "λιβύη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Δεύτερη νηοπομπή που συνοδευόταν από τη φρεγάτα «Golovko» έκανε αναστροφή κοντά στο Στενό της Σικελίας",
-   "angle": null,
-   "corroborated_by": [
-    "in.gr",
-    "ΕΡΤ News",
-    "Καθημερινή",
-    "Πρώτο Θέμα"
-   ]
-  },
-  {
-   "id": "fda5ac1a0961518a",
-   "title": "Ανησυχία και των περιβαλλοντολόγων για τα σχέδια μείωσης των αγροτικών επιδοτήσεων της ΕΕ",
-   "link": "https://www.ertnews.gr/eidiseis/diethni/anisyxia-kai-ton-perivallontologon-gia-ta-sxedia-meiosis-ton-agrotikon-epidotiseon-tis-ee/",
-   "summary_raw": "<img alt=\"FRANCE-ENVIRONMENT-CLIMATE-ANIMAL\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1200\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/11/medias-11.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1800\" /><p>Ο Έντγκαρ Τόμας είναι πρόεδρος της τοπικής ένωσης αγροτών (BBV) στη βαυαρική πόλη του Μπαντ Κίσινγκεν, με εμπειρία σε διαμαρτυρίες. Για αυτόν, είναι τώρα η ώρα να βγει και πάλι στους δρόμους. Ταξίδεψε 6,5 ώρες μέχρι τις Βρυξέλλες για να διαδηλώσει κατά τη διάρκεια των διαπραγματεύσεων για τον προϋπολογισμό της γεωργίας: &#8220;Προβλέπονται μαζικές περικοπές για ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/diethni/anisyxia-kai-ton-perivallontologon-gia-ta-sxedia-meiosis-ton-agrotikon-epidotiseon-tis-ee/\" title=\"Ανησυχία και των περιβαλλοντολόγων για τα σχέδια μείωσης των αγροτικών επιδοτήσεων της ΕΕ\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-11-27T18:37:54+00:00",
-   "collected": "2026-11-27T19:59:29.851319+00:00",
-   "keywords_hit": [
-    "climate"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Ο Έντγκαρ Τόμας είναι πρόεδρος της τοπικής ένωσης αγροτών (BBV) στη βαυαρική πόλη του Μπαντ Κίσινγκεν, με εμπειρία σε διαμαρτυρίες. Για αυτόν, είναι τώρα η ώρα να βγει και πάλι στους δρόμους. Ταξίδεψε",
-   "angle": null
-  },
-  {
-   "id": "45b3dffba9965be1",
-   "title": "Two Russian military convoys bound for Libya have turned around in the Mediterranean after Ukrainian naval drones sank a Russian warship in Benghazi on November 22.  Source: Reuter…",
-   "link": "https://t.me/ClashReport/107790",
-   "summary_raw": "Two Russian military convoys bound for Libya have turned around in the Mediterranean after Ukrainian naval drones sank a Russian warship in Benghazi on November 22.  Source: Reuters",
-   "source": "Telegram @clashreport",
-   "side": "telegram_osint",
-   "lang": "en",
-   "published": "2026-11-27T18:37:44+00:00",
-   "collected": "2026-11-27T20:00:47.018370+00:00",
-   "keywords_hit": [
-    "libya",
-    "benghazi"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Two Russian military convoys bound for Libya have turned around in the Mediterranean after Ukrainian naval drones sank a Russian warship in Benghazi on November 22. Source: Reuters",
-   "angle": null,
-   "corroborated_by": [
-    "Anadolu Agency (EN)",
-    "Libya Observer",
-    "Libya Review",
-    "Telegram @OSINTLive",
-    "Turkish Minute"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "935e96ec3a95b5bf",
-   "title": "Στις ελληνικές θάλασσες η φρεγάτα «Νέαρχος»: Το Πολεμικό Ναυτικό καλωσορίζει τη νέα Belharra",
-   "link": "https://www.protothema.gr/greece/article/1918251/stis-ellinikes-thalasses-i-fregata-belharra-nearhos-to-polemiko-nautiko-kalosorizei-ti-nea-belharra/?utm_source=rss",
-   "summary_raw": "Στο μήνυμα, το οποίο υπογράφει ο αρχηγός του Γενικού Επιτελείου Ναυτικού, Αντιναύαρχος Δημήτριος Ελευθέριος Κατάρας, εκφράζεται η ικανοποίηση για την άφιξη του πλοίου, αλλά και για την εξαιρετική απόδοση και τον επαγγελματισμό του πληρώματος κατά τη διαδικασία παραλαβής",
-   "source": "Πρώτο Θέμα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T18:33:00+00:00",
-   "collected": "2026-11-27T20:00:07.551572+00:00",
-   "keywords_hit": [
-    "belharra"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Στο μήνυμα, το οποίο υπογράφει ο αρχηγός του Γενικού Επιτελείου Ναυτικού, Αντιναύαρχος Δημήτριος Ελευθέριος Κατάρας, εκφράζεται η ικανοποίηση για την άφιξη του πλοίου, αλλά και για την εξαιρετική απόδ",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "Τα Νέα"
-   ]
-  },
-  {
-   "id": "0f70ff933de1408d",
-   "title": "#Iran   The Behjatabad underground facility is being built inside a mountain in central Iran, about 62 kilometers from both the Isfahan nuclear site and Natanz’s Pickaxe Mountain. …",
-   "link": "https://t.me/OSINTdefender/20855",
-   "summary_raw": "#Iran   The Behjatabad underground facility is being built inside a mountain in central Iran, about 62 kilometers from both the Isfahan nuclear site and Natanz’s Pickaxe Mountain. Its purpose remains unclear; possible military uses include housing missile systems, and a nuclear connection has not been ruled out.  Subscribe to @OSINTdefender Chat room",
-   "source": "Telegram @OSINTdefender",
-   "side": "telegram_osint",
-   "lang": "en",
-   "published": "2026-11-27T18:29:12+00:00",
-   "collected": "2026-11-27T20:00:47.609697+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "#Iran The Behjatabad underground facility is being built inside a mountain in central Iran, about 62 kilometers from both the Isfahan nuclear site and Natanz’s Pickaxe Mountain. Its purpose remains un",
-   "angle": null
-  },
-  {
-   "id": "309c6a2a4084c46a",
-   "title": "ΝΕΑΡΧΟΣ: Η δεύτερη φρεγάτα FDI πλέει σε ελληνικές θάλασσες",
-   "link": "https://www.onalert.gr/enoples-dynameis/gen/nearxos-i-deyteri-fregata-fdi-pleei-se-ellinikes-thalasses/836569/",
-   "summary_raw": "Το νέο απόκτημα του Πολεμικού Ναυτικού θα καταπλεύσει στον Ναύσταθμο Σαλαμίνας στις 30 Νοεμβρίου 2026",
-   "source": "OnAlert",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-11-27T18:27:48+00:00",
-   "collected": "2026-11-27T19:59:32.132963+00:00",
-   "keywords_hit": [
-    "fdi"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Το νέο απόκτημα του Πολεμικού Ναυτικού θα καταπλεύσει στον Ναύσταθμο Σαλαμίνας στις 30 Νοεμβρίου 2026",
-   "angle": null,
-   "corroborated_by": [
-    "Πρώτο Θέμα",
-    "Πτήση & Διάστημα",
-    "Τα Νέα"
-   ]
-  },
-  {
-   "id": "43fc5887dfca59ed",
-   "title": "Bloomberg: Türkiye, COP31 için yaklaşık 700 milyon dolar harcadı",
-   "link": "https://medyascope.tv/2026/11/27/bloomberg-turkiye-cop31-icin-yaklasik-700-milyon-dolar-harcadi/",
-   "summary_raw": "<p>Bloomberg, Türkiye’nin Antalya’da düzenlenen COP31 iklim zirvesi için yaklaşık 700 milyon dolar harcadığını yazdı. </p>\n<p><a href=\"https://medyascope.tv/2026/11/27/bloomberg-turkiye-cop31-icin-yaklasik-700-milyon-dolar-harcadi/\">Bloomberg: Türkiye, COP31 için yaklaşık 700 milyon dolar harcadı</a> <a href=\"https://medyascope.tv\">Medyascope</a></p>",
-   "source": "Medyascope (τουρκική αντιπολίτευση)",
-   "side": "turkish_opposition",
-   "lang": "tr",
-   "published": "2026-11-27T18:25:14+00:00",
-   "collected": "2026-11-27T19:59:55.942457+00:00",
-   "keywords_hit": [
-    "cop31"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Bloomberg, Türkiye’nin Antalya’da düzenlenen COP31 iklim zirvesi için yaklaşık 700 milyon dolar harcadığını yazdı. Bloomberg: Türkiye, COP31 için yaklaşık 700 milyon dolar harcadı Medyascope",
-   "angle": null
-  },
-  {
-   "id": "a4eff339b24973d3",
-   "title": "Reuters: Ρωσικά πλοία αλλάζουν πορεία στη Μεσόγειο μετά την ουκρανική επίθεση στη Λιβύη",
-   "link": "https://www.kathimerini.gr/world/564618403/reuters-rosika-ploia-allazoyn-poreia-sti-mesogeio-meta-tin-oykraniki-epithesi-sti-livyi/",
-   "summary_raw": "Η βύθιση ρωσικής κορβέτας στη Βεγγάζη αναγκάζει τη Μόσχα να επανεξετάσει τις κινήσεις των πολεμικών της πλοίων στη Μεσόγειο.",
-   "source": "Καθημερινή",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T18:24:37+00:00",
-   "collected": "2026-11-27T20:00:08.720148+00:00",
-   "keywords_hit": [
-    "λιβύη",
-    "βεγγάζη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Η βύθιση ρωσικής κορβέτας στη Βεγγάζη αναγκάζει τη Μόσχα να επανεξετάσει τις κινήσεις των πολεμικών της πλοίων στη Μεσόγειο.",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "in.gr",
-    "ΕΡΤ News",
-    "Πρώτο Θέμα"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "49fe44d25d3d287c",
-   "title": "Putin:  Russia is one of the few countries in the world capable of building such powerful nuclear-powered submarines — weapons of global scale and significance.  Our design bureaus…",
-   "link": "https://t.me/ClashReport/107787",
-   "summary_raw": "Putin:  Russia is one of the few countries in the world capable of building such powerful nuclear-powered submarines — weapons of global scale and significance.  Our design bureaus and shipyards possess advanced technologies, engineering solutions, extensive experience and highly qualified personnel.  READ MORE",
-   "source": "Telegram @clashreport",
-   "side": "telegram_osint",
-   "lang": "en",
-   "published": "2026-11-27T18:22:29+00:00",
-   "collected": "2026-11-27T20:00:47.018090+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Putin: Russia is one of the few countries in the world capable of building such powerful nuclear-powered submarines — weapons of global scale and significance. Our design bureaus and shipyards possess",
-   "angle": null
-  },
-  {
-   "id": "a5026cdf9d290696",
-   "title": "Ιερό κήρυγμα κατά της Τεχνητής Νοημοσύνης: Ο Πατριάρχης Κύριλλος την συνδέει με την Αποκάλυψη του Ιωάννη και ζητά από τους Χριστιανούς να την «τιθασεύσουν»",
-   "link": "https://www.protothema.gr/world/article/1918237/iero-kirugma-kata-tis-tehnitis-noimosunis-o-patriarhis-kurillos-tin-sundeei-me-tin-apokalupsi-tou-ioanni/?utm_source=rss",
-   "summary_raw": "Ο Πατριάρχης Μόσχας και πασών των Ρωσιών υποστηρίζει ότι η ανθρωπότητα βρίσκεται αντιμέτωπη με μια δύναμη ισχυρότερη από την πυρηνική ενέργεια, η οποία θα μπορούσε να υποκαταστήσει τον άνθρωπο και, εν τέλει, να τον καταστήσει περιττό",
-   "source": "Πρώτο Θέμα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-27T18:18:00+00:00",
-   "collected": "2026-11-27T20:00:07.552376+00:00",
-   "keywords_hit": [
-    "πυρηνικ"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Ο Πατριάρχης Μόσχας και πασών των Ρωσιών υποστηρίζει ότι η ανθρωπότητα βρίσκεται αντιμέτωπη με μια δύναμη ισχυρότερη από την πυρηνική ενέργεια, η οποία θα μπορούσε να υποκαταστήσει τον άνθρωπο και, εν",
-   "angle": null,
-   "corroborated_by": [
-    "Τα Νέα"
-   ]
-  },
-  {
-   "id": "de86dd5451c2123e",
-   "title": "Turkish president to meet Greek counterpart in Istanbul",
-   "link": "https://www.aa.com.tr/en/politics/turkish-president-to-meet-greek-counterpart-in-istanbul/4140864",
-   "summary_raw": "Recep Tayyip Erdogan, Konstantinos Tasoulas scheduled to hold talks on Saturday, according to Türkiye's communications director",
-   "source": "Anadolu Agency (EN)",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-11-27T18:08:50+00:00",
-   "collected": "2026-11-27T19:59:26.617967+00:00",
-   "keywords_hit": [
-    "erdogan",
-    "greek"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Recep Tayyip Erdogan, Konstantinos Tasoulas scheduled to hold talks on Saturday, according to Türkiye's communications director",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κωνσταντινούπολη",
-     "lat": 41.01,
-     "lon": 28.98
     }
    ]
   }
