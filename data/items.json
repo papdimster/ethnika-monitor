@@ -1,7 +1,894 @@
 {
- "updated": "2026-12-05T09:11:44.191682+00:00",
- "count": 1168,
+ "updated": "2026-12-05T18:07:03.076644+00:00",
+ "count": 1147,
  "items": [
+  {
+   "id": "bf72a016e16b4353",
+   "title": "Podcast | Dünya, Yunanistan ve Batı Trakya'dan haberler",
+   "link": "https://www.milletgazetesi.gr/yunanistan/podcast-dunya-yunanistan-ve-bati-trakyadan-haberler-pd-151",
+   "summary_raw": "",
+   "source": "Millet Gazetesi (Yunanistan)",
+   "side": "thrace_minority_media",
+   "lang": "tr",
+   "published": "2026-12-05T18:06:07.588896+00:00",
+   "collected": "2026-12-05T18:06:07.588898+00:00",
+   "keywords_hit": [],
+   "category": "Θράκη",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "",
+   "angle": null,
+   "corroborated_by": [
+    "Millet Gazetesi (Batı Trakya)"
+   ],
+   "locations": [
+    {
+     "name": "Ελλάδα",
+     "lat": 39.0,
+     "lon": 22.0
+    },
+    {
+     "name": "Θράκη",
+     "lat": 41.1,
+     "lon": 25.5
+    }
+   ]
+  },
+  {
+   "id": "410785196879cb00",
+   "title": "Çınar Camii davasında gece yarısı kararı: 4 Batı Trakya Türküne 17’şer ay hapis cezası!",
+   "link": "https://www.milletgazetesi.gr/bati-trakya/cinar-camii-davasinda-gece-yarisi-karari-17-aylik-hapis-cezalari-ertlendi",
+   "summary_raw": "",
+   "source": "Millet Gazetesi (Batı Trakya)",
+   "side": "thrace_minority_media",
+   "lang": "tr",
+   "published": "2026-12-05T18:06:06.281551+00:00",
+   "collected": "2026-12-05T18:06:06.281556+00:00",
+   "keywords_hit": [],
+   "category": "Θράκη",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "",
+   "angle": null,
+   "corroborated_by": [
+    "Millet Gazetesi (Yunanistan)"
+   ],
+   "locations": [
+    {
+     "name": "Θράκη",
+     "lat": 41.1,
+     "lon": 25.5
+    }
+   ]
+  },
+  {
+   "id": "27ce30d613cc1af8",
+   "title": "Avrupa Konseyi’nden Yunanistan’a Batı Trakya uyarısı: Mart 2027’ye kadar süre!",
+   "link": "https://www.milletgazetesi.gr/bati-trakya/avrupa-konseyinden-yunanistana-bati-trakya-uyarisi-mart-2027ye-kadar-sure",
+   "summary_raw": "",
+   "source": "Millet Gazetesi (Batı Trakya)",
+   "side": "thrace_minority_media",
+   "lang": "tr",
+   "published": "2026-12-05T18:06:06.281526+00:00",
+   "collected": "2026-12-05T18:06:06.281528+00:00",
+   "keywords_hit": [],
+   "category": "Θράκη",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "",
+   "angle": null,
+   "corroborated_by": [
+    "Millet Gazetesi (Yunanistan)"
+   ],
+   "locations": [
+    {
+     "name": "Ελλάδα",
+     "lat": 39.0,
+     "lon": 22.0
+    },
+    {
+     "name": "Θράκη",
+     "lat": 41.1,
+     "lon": 25.5
+    }
+   ]
+  },
+  {
+   "id": "f33a929e046fe312",
+   "title": "Open Source Intel What looks like a Turkish-made Sarsılmaz SAR-308 spotted with armed Hezbollah supporters in Beirut.  Possibly smuggled from Syria. The rest of the group is carryi…",
+   "link": "https://t.me/OSINTLive/599661",
+   "summary_raw": "Open Source Intel What looks like a Turkish-made Sarsılmaz SAR-308 spotted with armed Hezbollah supporters in Beirut.  Possibly smuggled from Syria. The rest of the group is carrying Kalashnikovs. https://x.com/war_noir/status/2129255265962693081/video/1 tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-05T17:45:22+00:00",
+   "collected": "2026-12-05T18:06:03.925126+00:00",
+   "keywords_hit": [
+    "smuggl"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Open Source Intel What looks like a Turkish-made Sarsılmaz SAR-308 spotted with armed Hezbollah supporters in Beirut. Possibly smuggled from Syria. The rest of the group is carrying Kalashnikovs. http",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "The War Zone"
+   ],
+   "locations": [
+    {
+     "name": "Βηρυτός",
+     "lat": 33.89,
+     "lon": 35.5
+    }
+   ]
+  },
+  {
+   "id": "399713ef3494899c",
+   "title": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe' - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckI0NVNLSmk2MGMtbUxzV05HZFYzZ1g2TEVJdThORjFYY0l4Z2xZcDM0UThXUC1oaHhzOUZtMTBhdU9sdDh3MGlhdFdxNVgyTW85eDRkUkpKbW9RdmplVnBUaDNPRG5RYTB4Vm9JT29UeHlCRGN1SjBDa1Y0NmtCVHAxWFhZM2p2REdDVVc4RU1EcDE0UEVtZzVMck0wZ1M1NE82aXlEVWZCTTVkSGZpYU1iRF9WaDVjUUhaRUFwY0Q?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckI0NVNLSmk2MGMtbUxzV05HZFYzZ1g2TEVJdThORjFYY0l4Z2xZcDM0UThXUC1oaHhzOUZtMTBhdU9sdDh3MGlhdFdxNVgyTW85eDRkUkpKbW9RdmplVnBUaDNPRG5RYTB4Vm9JT29UeHlCRGN1SjBDa1Y0NmtCVHAxWFhZM2p2REdDVVc4RU1EcDE0UEVtZzVMck0wZ1M1NE82aXlEVWZCTTVkSGZpYU1iRF9WaDVjUUhaRUFwY0Q?oc=5\" target=\"_blank\">Ireland makes new proposals on car CO2 emissions, 'Made in Europe'</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+   "source": "Reuters Sustainability",
+   "side": "green_intl",
+   "lang": "en",
+   "published": "2026-12-05T17:28:26+00:00",
+   "collected": "2026-12-05T18:05:08.512160+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Ireland makes new proposals on car CO2 emissions, 'Made in Europe' Reuters",
+   "angle": null
+  },
+  {
+   "id": "2ef62c7994f084af",
+   "title": "Δεν έφτασε στον Ερντογάν η προσέγγιση με τον Χαφτάρ: Αναβλήθηκε εκ νέου η σύνοδος της Τρίπολης, το παρασκήνιο του διπλωματικού ναυαγίου",
+   "link": "https://www.protothema.gr/world/article/1922280/den-eftase-ston-erdogan-i-proseggisi-me-ton-haftar-anavlithike-ek-neou-i-sunodos-tis-tripolis-olo-to/?utm_source=rss",
+   "summary_raw": "Η Άγκυρα προσδοκούσε να αξιοποιήσει τη σύνοδο για την υπογραφή συμφωνίας επανένωσης της Λιβύης, παρουσιάζοντας τον Τούρκο πρόεδρο ως βασικό διαμεσολαβητή για την επίλυση της πολυετούς πολιτικής κρίσης",
+   "source": "Πρώτο Θέμα",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-05T17:27:00+00:00",
+   "collected": "2026-12-05T18:05:21.400527+00:00",
+   "keywords_hit": [
+    "ερντογάν",
+    "λιβύη",
+    "χαφτάρ"
+   ],
+   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
+   "severity": 4,
+   "turkish_narrative": true,
+   "summary_el": "Η Άγκυρα προσδοκούσε να αξιοποιήσει τη σύνοδο για την υπογραφή συμφωνίας επανένωσης της Λιβύης, παρουσιάζοντας τον Τούρκο πρόεδρο ως βασικό διαμεσολαβητή για την επίλυση της πολυετούς πολιτικής κρίσης",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Άγκυρα",
+     "lat": 39.93,
+     "lon": 32.86
+    },
+    {
+     "name": "Τρίπολη",
+     "lat": 32.89,
+     "lon": 13.19
+    }
+   ]
+  },
+  {
+   "id": "846a2521b325c161",
+   "title": "Turkish Rifle Seen With Hezbollah Men",
+   "link": "https://www.osint613.com/post/turkish-rifle-seen-with-hezbollah-men-29908",
+   "summary_raw": "What looks like a Turkish-made Sarsılmaz SAR-308 spotted with armed Hezbollah supporters in Beirut.\n\nPossibly smuggled from Syria. The rest of the group is carrying Kalashnikovs.",
+   "source": "OSINT613",
+   "side": "osint_middle_east",
+   "lang": "en",
+   "published": "2026-12-05T17:24:04+00:00",
+   "collected": "2026-12-05T18:05:28.761576+00:00",
+   "keywords_hit": [
+    "smuggl"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "What looks like a Turkish-made Sarsılmaz SAR-308 spotted with armed Hezbollah supporters in Beirut. Possibly smuggled from Syria. The rest of the group is carrying Kalashnikovs.",
+   "angle": null,
+   "corroborated_by": [
+    "Telegram @OSINTLive"
+   ],
+   "locations": [
+    {
+     "name": "Βηρυτός",
+     "lat": 33.89,
+     "lon": 35.5
+    }
+   ]
+  },
+  {
+   "id": "4f847e6fda627ece",
+   "title": "F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)",
+   "link": "https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz",
+   "summary_raw": "<p>The incident happened as skirmishes between the U.S. and Iran over the key body of water are on the rise again.</p>\n<p>The post <a href=\"https://www.twz.com/air/f-16-pilot-rescued-by-drone-boat-after-jet-crashes-in-strait-of-hormuz\">F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated)</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
+   "source": "The War Zone",
+   "side": "defense_intl",
+   "lang": "en",
+   "published": "2026-12-05T17:20:04+00:00",
+   "collected": "2026-12-05T18:04:52.691914+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "The incident happened as skirmishes between the U.S. and Iran over the key body of water are on the rise again. The post F-16 Pilot Rescued By Drone Boat After Jet Crashes In Strait Of Hormuz (Updated",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "in-cyprus (Philenews)"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "6ff5c9e216f32708",
+   "title": "An Illegal Immigrant Truck Driver Changed Her Life Forever. Congress Still Hasn’t Acted.",
+   "link": "https://www.dailysignal.com/2026/12/05/illegal-immigrant-truck-driver-marcus-coleman-dalilah/",
+   "summary_raw": "Summary Marcus Coleman described seeing his then-5-year-old daughter, Dalilah, in the hospital after the vehicle she was traveling in was struck by an illegal immigrant driving a semi-truck in June 2024. “And then as you walk closer, you can see like the top of the tube, a little bit of her hair, and Iliana just...",
+   "source": "Daily Signal",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T17:15:00+00:00",
+   "collected": "2026-12-05T18:05:28.619573+00:00",
+   "keywords_hit": [
+    "migrant"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Summary Marcus Coleman described seeing his then-5-year-old daughter, Dalilah, in the hospital after the vehicle she was traveling in was struck by an illegal immigrant driving a semi-truck in June 20",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
+   ]
+  },
+  {
+   "id": "c0553c82641c0a53",
+   "title": "Πιθανά φίλια πυρά πίσω από την απώλεια του αμερικανικού F-16 στο Ορμούζ",
+   "link": "https://flight.com.gr/possible-friendly-fire-behind-the-loss-of-the-u-s-f-16-in-the-strait-of-hormuz/?utm_source=rss&utm_medium=rss&utm_campaign=possible-friendly-fire-behind-the-loss-of-the-u-s-f-16-in-the-strait-of-hormuz",
+   "summary_raw": "<p>Από άλλο αμερικανικό μαχητικό εκτιμάται ότι επλήγη το F-16 της Αμερικανικής Αεροπορίας που κατέπεσε στις 4 Δεκεμβρίου κοντά στα Στενά του Ορμούζ. Την πληροφορία δημοσίευσε το Air &#38; Space Forces Magazine, επικαλούμενο πηγές με γνώση της αρχικής διερεύνησης. Πρόκειται όμως  προκαταρκτική εκτίμηση, καθώς η Κεντρική Διοίκηση των ΗΠΑ, CENTCOM, δεν έχει ανακοινώσει επίσημο συμπέρασμα για [&#8230;]<br />\n</p>\n<p>Το άρθρο <a href=\"https://flight.com.gr/possible-friendly-fire-behind-the-loss-of-the-u-s-f-16-in-the-strait-of-hormuz/\">Πιθανά φίλια πυρά πίσω από την απώλεια του αμερικανικού F-16 στο Ορμούζ</a> εμφανίστηκε πρώτα στο <a href=\"https://flight.com.gr\">ΠΤΗΣΗ</a>.</p>",
+   "source": "Πτήση & Διάστημα",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-05T17:13:10+00:00",
+   "collected": "2026-12-05T18:04:43.668144+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Από άλλο αμερικανικό μαχητικό εκτιμάται ότι επλήγη το F-16 της Αμερικανικής Αεροπορίας που κατέπεσε στις 4 Δεκεμβρίου κοντά στα Στενά του Ορμούζ. Την πληροφορία δημοσίευσε το Air & Space Forces Magazi",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
+    }
+   ]
+  },
+  {
+   "id": "0f47447486750088",
+   "title": "NBC News: Ο Χέγκσεθ καθυστερεί την αποστολή  PAC-3 για Patriot στην Ουκρανία, αν και έχουν πληρωθεί από τους Ευρωπαίους",
+   "link": "https://www.onalert.gr/eksoplismoi/nbc-news-o-xegkseth-kathysterei-tin-apostoli-pac-3-gia-patriot-stin-oukrania-an-kai-exoun-plirothei-apo-tous-eyropaious/838222/",
+   "summary_raw": "Αμερικανός αξιωματούχος και δεύτερη πηγή ανέφεραν ότι τα αποθέματα της Ουκρανίας σε PAC-3 είναι σχεδόν εξαντλημένα",
+   "source": "OnAlert",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-05T17:02:43+00:00",
+   "collected": "2026-12-05T18:04:44.609355+00:00",
+   "keywords_hit": [
+    "patriot"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Αμερικανός αξιωματούχος και δεύτερη πηγή ανέφεραν ότι τα αποθέματα της Ουκρανίας σε PAC-3 είναι σχεδόν εξαντλημένα",
+   "angle": null
+  },
+  {
+   "id": "ac69ec358c81f4a2",
+   "title": "A Generational Betrayal",
+   "link": "https://www.dailysignal.com/2026/12/05/young-americans-betrayal/",
+   "summary_raw": "America is living through a paradox.&#160;&#160; This is the greatest country in the history of the world. Material possessions have never been so abundant. Elon Musk leads a team of Americans with their eyes on Mars. Our military remains mighty.&#160;&#160; Yet, as polling from the last election cycle showed, America&#8217;s youngest voters want to break...",
+   "source": "Daily Signal",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T17:00:00+00:00",
+   "collected": "2026-12-05T18:05:28.619888+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "America is living through a paradox. This is the greatest country in the history of the world. Material possessions have never been so abundant. Elon Musk leads a team of Americans with their eyes on ",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
+   ]
+  },
+  {
+   "id": "c8d6962b855534e5",
+   "title": "Greek authorities investigate cyberattack on government information systems",
+   "link": "https://www.aa.com.tr/en/europe/greek-authorities-investigate-cyberattack-on-government-information-systems/4149079",
+   "summary_raw": "Incident, which took place earlier this week, reportedly being treated as serious by government officials",
+   "source": "Anadolu Agency (EN)",
+   "side": "turkish_state",
+   "lang": "en",
+   "published": "2026-12-05T16:48:20+00:00",
+   "collected": "2026-12-05T18:04:38.975410+00:00",
+   "keywords_hit": [
+    "greek"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Incident, which took place earlier this week, reportedly being treated as serious by government officials",
+   "angle": null
+  },
+  {
+   "id": "16d240d462e4f651",
+   "title": "Μελόνι και Λεπέν ετοιμάζουν μια πολιτική συμμαχία ικανή να τελειώσει το μεταναστευτικό στην Ευρωπαϊκή Ένωση",
+   "link": "https://www.pentapostagma.gr/kosmos/7401841_meloni-kai-lepen-etoimazoyn-mia-politiki-symmahia-ikani-na-teleiosei-metanasteytiko",
+   "summary_raw": "Στην προσέγγιση των δύο πολιτικών, που στο παρελθόν ανταγωνίζονταν για την ηγεσία της ευρωπαϊκής δεξιάς, συμβάλλουν ο...",
+   "source": "Πενταπόσταγμα",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-05T16:41:36+00:00",
+   "collected": "2026-12-05T18:05:00.256767+00:00",
+   "keywords_hit": [
+    "μεταναστ"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Στην προσέγγιση των δύο πολιτικών, που στο παρελθόν ανταγωνίζονταν για την ηγεσία της ευρωπαϊκής δεξιάς, συμβάλλουν ο...",
+   "angle": null
+  },
+  {
+   "id": "d19453d74f8a4b15",
+   "title": "Αραγτσί: Το Ιράν είναι έτοιμο να επιστρέψει στη διπλωματία με τις ΗΠΑ αν συμφωνήσουν με τους όρους μας",
+   "link": "https://www.in.gr/2026/12/05/world/aragtsi-to-iran-einai-etoimo-na-epistrepsei-sti-diplomatia-me-tis-ipa-an-symfonisoun-me-tous-orous-mas/",
+   "summary_raw": "<div><img alt=\"Αραγτσί\" class=\"attachment-medium_large size-medium_large wp-post-image\" height=\"512\" src=\"https://www.in.gr/wp-content/uploads/2026/12/2026-11-11T151749Z_1609917587_RC2RLOAV4U6A_RTRMADP_5_CLIMATE-COP31-768x512.jpg\" style=\"margin-bottom: 15px;\" width=\"768\" /></div>\n<p>Μιλώντας στο Φόρουμ της Ντόχα, ο Αμπάς Αραγτσί δήλωσε ότι οι ΗΠΑ μπορούν να επιλέξουν μεταξύ της διπλωματίας και ενός νέου πολέμου, προσθέτοντας ότι το Ιράν είναι προετοιμασμένο για οποιοδήποτε σενάριο.</p>\n<p>The post <a href=\"https://www.in.gr/2026/12/05/world/aragtsi-to-iran-einai-etoimo-na-epistrepsei-sti-diplomatia-me-tis-ipa-an-symfonisoun-me-tous-orous-mas/\">Αραγτσί: Το Ιράν είναι έτοιμο να επιστρέψει στη διπλωματία με τις ΗΠΑ αν συμφωνήσουν με τους όρους μας</a> appeared first on <a href=\"https://www.in.gr\">in.gr</a>.</p>",
+   "source": "in.gr",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-05T16:29:12+00:00",
+   "collected": "2026-12-05T18:05:22.635862+00:00",
+   "keywords_hit": [
+    "climate",
+    "cop31"
+   ],
+   "category": "Διπλωματία",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Μιλώντας στο Φόρουμ της Ντόχα, ο Αμπάς Αραγτσί δήλωσε ότι οι ΗΠΑ μπορούν να επιλέξουν μεταξύ της διπλωματίας και ενός νέου πολέμου, προσθέτοντας ότι το Ιράν είναι προετοιμασμένο για οποιοδήποτε σενάρι",
+   "angle": null
+  },
+  {
+   "id": "3f461c2d04ef705a",
+   "title": "US Jet May Have Hit F-16 Off Oman",
+   "link": "https://www.osint613.com/post/us-jet-may-have-hit-f-16-off-oman-29896",
+   "summary_raw": "According to Air &amp; Space Forces Magazine, another American fighter jet is believed to have fired on the U.S. Air Force F-16 that crashed off the coast of Oman near Iran on Friday.",
+   "source": "OSINT613",
+   "side": "osint_middle_east",
+   "lang": "en",
+   "published": "2026-12-05T16:29:04+00:00",
+   "collected": "2026-12-05T18:05:28.762860+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "According to Air & Space Forces Magazine, another American fighter jet is believed to have fired on the U.S. Air Force F-16 that crashed off the coast of Oman near Iran on Friday.",
+   "angle": null,
+   "corroborated_by": [
+    "The War Zone",
+    "in-cyprus (Philenews)"
+   ]
+  },
+  {
+   "id": "0c8e753328731f1c",
+   "title": "Trump Selects UN Ambassador Waltz to Be Press Secretary",
+   "link": "https://www.dailysignal.com/2026/12/05/trump-selects-un-ambassador-waltz-to-be-press-secretary/",
+   "summary_raw": "President Donald Trump announced that he has chosen U.S. United Nations Ambassador Mike Waltz to serve as his new press secretary. &#8220;I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At...",
+   "source": "Daily Signal",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T16:09:33+00:00",
+   "collected": "2026-12-05T18:05:28.620220+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "President Donald Trump announced that he has chosen U.S. United Nations Ambassador Mike Waltz to serve as his new press secretary. “I am pleased to announce that Michael Waltz, our distinguished Unite",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart",
+    "Foundation for Defense of Democracies",
+    "Spiked"
+   ]
+  },
+  {
+   "id": "ae543fac11f7decc",
+   "title": "Kuzey Kıbrıs’ta sandığa saatler kala: CTP ve TDP’nin hükümet planları neler?",
+   "link": "https://medyascope.tv/2026/12/05/kuzey-kibris-ta-sandiga-saatler-kala-ctp-ve-tdpnin-hukumet-planlari-neler/",
+   "summary_raw": "<p>Kuzey Kıbrıs'ta seçimlere saatler kala CTP ve TDP kaynaklarıyla iktidar ihtimallerini, ekonomik sorunları ve Ankara ile ilişkileri konuştuk.</p>\n<p><a href=\"https://medyascope.tv/2026/12/05/kuzey-kibris-ta-sandiga-saatler-kala-ctp-ve-tdpnin-hukumet-planlari-neler/\">Kuzey Kıbrıs&#8217;ta sandığa saatler kala: CTP ve TDP&#8217;nin hükümet planları neler?</a> <a href=\"https://medyascope.tv\">Medyascope</a></p>",
+   "source": "Medyascope (τουρκική αντιπολίτευση)",
+   "side": "turkish_opposition",
+   "lang": "tr",
+   "published": "2026-12-05T15:55:00+00:00",
+   "collected": "2026-12-05T18:05:06.076950+00:00",
+   "keywords_hit": [
+    "kıbrıs"
+   ],
+   "category": "Κυπριακό",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Kuzey Kıbrıs'ta seçimlere saatler kala CTP ve TDP kaynaklarıyla iktidar ihtimallerini, ekonomik sorunları ve Ankara ile ilişkileri konuştuk. Kuzey Kıbrıs’ta sandığa saatler kala: CTP ve TDP’nin hüküme",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Κύπρος",
+     "lat": 34.9,
+     "lon": 33.2
+    },
+    {
+     "name": "Άγκυρα",
+     "lat": 39.93,
+     "lon": 32.86
+    }
+   ]
+  },
+  {
+   "id": "662a79102725e835",
+   "title": "US F-16 Pilot Rescued Near Oman Coast",
+   "link": "https://www.osint613.com/post/us-f-16-pilot-rescued-near-oman-coast-29878",
+   "summary_raw": "CENTCOM forces successfully rescued a U.S. Air Force F-16 pilot Dec. 4 following an emergency ejection near the coast of Oman. The exact cause of the incident is under investigation. The pilot remains in good condition.\n\n-CENTCOM.",
+   "source": "OSINT613",
+   "side": "osint_middle_east",
+   "lang": "en",
+   "published": "2026-12-05T15:37:07+00:00",
+   "collected": "2026-12-05T18:05:28.764478+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "CENTCOM forces successfully rescued a U.S. Air Force F-16 pilot Dec. 4 following an emergency ejection near the coast of Oman. The exact cause of the incident is under investigation. The pilot remains",
+   "angle": null,
+   "corroborated_by": [
+    "The War Zone",
+    "in-cyprus (Philenews)"
+   ]
+  },
+  {
+   "id": "f67f4aef38b774f0",
+   "title": "Εργοστασιακές ρυθμίσεις",
+   "link": "https://www.efsyn.gr/stiles/1524161/ergostasiakes-rythmiseis/",
+   "summary_raw": "Σιγά σιγά, στο Βερολίνο κατανοούν ότι το ναυάγιο της ειδικής σχέσης με τη Ρωσία είναι δρόμος χωρίς επιστροφή",
+   "source": "Εφημερίδα των Συντακτών",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-05T15:26:47+00:00",
+   "collected": "2026-12-05T18:05:25.152670+00:00",
+   "keywords_hit": [
+    "ναυάγι"
+   ],
+   "category": "Διπλωματία",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Σιγά σιγά, στο Βερολίνο κατανοούν ότι το ναυάγιο της ειδικής σχέσης με τη Ρωσία είναι δρόμος χωρίς επιστροφή",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Βερολίνο",
+     "lat": 52.52,
+     "lon": 13.4
+    }
+   ]
+  },
+  {
+   "id": "3859ddd6c92a0886",
+   "title": "Γκουτέρες: Πώς θα τερματιστεί ο πόλεμος στο Ιράν – Το δικαίωμα της Τεχεράνης για εμπλουτισμό ουρανίου",
+   "link": "https://www.efsyn.gr/kosmos/1524408/gkoyteres-pos-tha-termatistei-o-polemos-sto-iran-to-dikaioma-tis-teheranis-gia-employtismoy-oyranioy/",
+   "summary_raw": "Ο Γ.Γ. του ΟΗΕ προέβη σε μια σπάνια -για διεθνείς διπλωμάτες- δήλωση ότι το Ιράν διατηρεί το δικαίωμα εμπλουτισμού ουρανίου, βάσει της Συνθήκης Μη Διάδοσης Πυρηνικών Όπλων.",
+   "source": "Εφημερίδα των Συντακτών",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-05T15:13:51+00:00",
+   "collected": "2026-12-05T18:05:25.152837+00:00",
+   "keywords_hit": [
+    "πυρηνικ"
+   ],
+   "category": "Διπλωματία",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Ο Γ.Γ. του ΟΗΕ προέβη σε μια σπάνια -για διεθνείς διπλωμάτες- δήλωση ότι το Ιράν διατηρεί το δικαίωμα εμπλουτισμού ουρανίου, βάσει της Συνθήκης Μη Διάδοσης Πυρηνικών Όπλων.",
+   "angle": null
+  },
+  {
+   "id": "299241fd9e5731a8",
+   "title": "Libya’s Oil Production Exceeds 41 Million Barrels in November",
+   "link": "https://libyareview.com/70176/libyas-oil-production-exceeds-41-million-barrels-in-november/",
+   "summary_raw": "<p>Libya produced more than 41.33 million barrels of crude oil in November 2026, generating over $3.48 billion in revenues transferred to the sovereign account at the Libyan Foreign Bank, according to the National Oil Corporation (NOC). The figures, released on 4 December, also detailed crude oil exports, production shares, refinery supplies, natural gas operations and [&#8230;]</p>\n<p>The post <a href=\"https://libyareview.com/70176/libyas-oil-production-exceeds-41-million-barrels-in-november/\">Libya&#8217;s Oil Production Exceeds 41 Million Barrels in November</a> appeared first on <a href=\"https://libyareview.com\">LibyaReview</a>.</p>",
+   "source": "Libya Review",
+   "side": "north_africa",
+   "lang": "en",
+   "published": "2026-12-05T15:10:58+00:00",
+   "collected": "2026-12-05T18:04:56.691563+00:00",
+   "keywords_hit": [
+    "libya",
+    "natural gas"
+   ],
+   "category": "Ενέργεια",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Libya produced more than 41.33 million barrels of crude oil in November 2026, generating over $3.48 billion in revenues transferred to the sovereign account at the Libyan Foreign Bank, according to th",
+   "angle": null
+  },
+  {
+   "id": "7646135679acf112",
+   "title": "Έβρος-ΟΠΕΚΕΠΕ: Φυλάκιση έως 2 χρόνια με αναστολή σε 18 αγρότες, για επιδοτήσεις με “πλαστά” καρτελάκια βάμβακος",
+   "link": "https://www.evros-news.gr/2026/12/05/evros-opekepe-fylakisi-eos-2-chronia-me-anastoli-se-18-agrotes-gia-epidotiseis-me-plasta-kartelakia-vamvakos/",
+   "summary_raw": "Ποινές φυλάκισης από 18 μήνες έως και 24 μήνες με αναστολή σε 18 αγρότες για επιδοτήσεις που εισέπραξαν από τον ΟΠΕΚΕΠΕ με &#8220;πλαστά&#8221; καρτελάκια βάμβακος, [&#8230;]",
+   "source": "Evros News",
+   "side": "thrace_greek",
+   "lang": "el",
+   "published": "2026-12-05T15:02:32+00:00",
+   "collected": "2026-12-05T18:04:48.976889+00:00",
+   "keywords_hit": [
+    "έβρος"
+   ],
+   "category": "Θράκη",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Ποινές φυλάκισης από 18 μήνες έως και 24 μήνες με αναστολή σε 18 αγρότες για επιδοτήσεις που εισέπραξαν από τον ΟΠΕΚΕΠΕ με “πλαστά” καρτελάκια βάμβακος, […]",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Έβρος",
+     "lat": 41.12,
+     "lon": 26.35
+    }
+   ]
+  },
+  {
+   "id": "0face3eb94af730d",
+   "title": "BAYKAR K2’den İlk Kez Atılan MKE AZAK E6’dan Tam İsabet",
+   "link": "https://www.savunmasanayist.com/baykar-k2den-ilk-kez-atilan-mke-azak-e6dan-tam-isabet/",
+   "summary_raw": "<p>BAYKAR K2 Kamikaze İHA, MKE üretimi AZAK E6 Mühimmatı ile atış gerçekleştirdi. AZAK E6’nın ilk canlı atış testinde hedef başarıyla vuruldu. Saros Körfezi üzerinde yapılan atış testinin ardından Bayraktar K2 Kamikaze İHA üsse dönerek yeniden kullanım kabiliyetini sahada kanıtlamış oldu. Sürü halinde hareket edebilen K2’nin mühimmat bırakabildiğini belgeleyen bu test, platforma tek bir uçuşta hem &#8230;</p>\n<p>The post <a href=\"https://www.savunmasanayist.com/baykar-k2den-ilk-kez-atilan-mke-azak-e6dan-tam-isabet/\" rel=\"nofollow\">BAYKAR K2&#8217;den İlk Kez Atılan MKE AZAK E6&#8217;dan Tam İsabet</a> first appeared on <a href=\"https://www.savunmasanayist.com\" rel=\"nofollow\">SavunmaSanayiST</a>.</p>",
+   "source": "SavunmaSanayiST",
+   "side": "turkish_defense",
+   "lang": "tr",
+   "published": "2026-12-05T14:41:47+00:00",
+   "collected": "2026-12-05T18:05:00.764433+00:00",
+   "keywords_hit": [
+    "bayraktar"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 2,
+   "turkish_narrative": true,
+   "summary_el": "BAYKAR K2 Kamikaze İHA, MKE üretimi AZAK E6 Mühimmatı ile atış gerçekleştirdi. AZAK E6’nın ilk canlı atış testinde hedef başarıyla vuruldu. Saros Körfezi üzerinde yapılan atış testinin ardından Bayrak",
+   "angle": null
+  },
+  {
+   "id": "9885121550ba20a0",
+   "title": "Iran War Day 281: U.S. F-16 Goes Down Near Hormuz - The American Conservative",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVczUmwtVlk0b0g1U2xPVWpSdTQ5aEdyc0dZZWxhQ0FzRmlON2F0dDhzSXhyY1hWRHZxMXRfdGhUcVR5SjJYRHY2RnlqSldpRGg2QWpib2FEd3ZDZEphakUxNFdCb2pIalRyWm5Wdl9oMXdCUWlBclJON3FBUGVoX2RmcVI0UDViSFZwTU5BZWwzQQ?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxPRVczUmwtVlk0b0g1U2xPVWpSdTQ5aEdyc0dZZWxhQ0FzRmlON2F0dDhzSXhyY1hWRHZxMXRfdGhUcVR5SjJYRHY2RnlqSldpRGg2QWpib2FEd3ZDZEphakUxNFdCb2pIalRyWm5Wdl9oMXdCUWlBclJON3FBUGVoX2RmcVI0UDViSFZwTU5BZWwzQQ?oc=5\" target=\"_blank\">Iran War Day 281: U.S. F-16 Goes Down Near Hormuz</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The American Conservative</font>",
+   "source": "The American Conservative",
+   "side": "conservative_class",
+   "lang": "en",
+   "published": "2026-12-05T14:25:00+00:00",
+   "collected": "2026-12-05T18:05:50.501313+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Iran War Day 281: U.S. F-16 Goes Down Near Hormuz The American Conservative",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal",
+    "Hungarian Conservative"
+   ]
+  },
+  {
+   "id": "f8e72285251eb367",
+   "title": "Turning Point USA Announces Major Expansion to Serve as National Destination for Conservatives: 'This Was Charlie's Plan'",
+   "link": "https://www.breitbart.com/politics/2026/12/05/turning-point-usa-announces-major-expansion-national-destination-conservatives/",
+   "summary_raw": "<p>Turning Point USA announced a major expansion to its headquarters on Saturday, describing the legacy project as a national destination where conservatives can \"experience the movement firsthand.\"</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/12/05/turning-point-usa-announces-major-expansion-national-destination-conservatives/\" rel=\"nofollow\">Turning Point USA Announces Major Expansion to Serve as National Destination for Conservatives: &#8216;This Was Charlie&#8217;s Plan&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T14:00:15+00:00",
+   "collected": "2026-12-05T18:05:28.435267+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Turning Point USA announced a major expansion to its headquarters on Saturday, describing the legacy project as a national destination where conservatives can \"experience the movement firsthand.\" The ",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "55d89dc93a7951ae",
+   "title": "How to Win Back Young People From Socialism",
+   "link": "https://www.dailysignal.com/2026/12/05/win-back-young-socialism/",
+   "summary_raw": "Summary Many conservative commentators agree that support for socialism in the United States, particularly among young people, has reached a crisis point. What follows are four suggestions for winning back these lost souls.&#160; First, conservatives should seek to rebuild trust with voters who have become disillusioned with what they see as free-market capitalism. That arguably...",
+   "source": "Daily Signal",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T14:00:00+00:00",
+   "collected": "2026-12-05T18:05:28.620546+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Summary Many conservative commentators agree that support for socialism in the United States, particularly among young people, has reached a crisis point. What follows are four suggestions for winning",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
+   ]
+  },
+  {
+   "id": "cfce225fd1ae0e28",
+   "title": "Μεταναστευτικό: Δύο ακόμα ανήλικοι συνελήφθησαν για \"καραβιές\" στην Κρήτη - Cretalive",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHR6N28waTdicVBJb3R2WVkyQkctOTlOcHRIWDR6WEFzTVowYnJrRm1RV0NZV2pZUE5KU3dud0VrNFE3WXR1QmgxRjNzY0tCQlhlSURsVWRYbVFHVXA5RFk5RWNNN0htYTZWRzM2bkZMYVQyT3BHTWZUeWZKdXlVdlBrMkxxc1YtdFU4MDQ5OWZLcUN3Y1l1MjFLVFhKeHdqd3UtMw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHR6N28waTdicVBJb3R2WVkyQkctOTlOcHRIWDR6WEFzTVowYnJrRm1RV0NZV2pZUE5KU3dud0VrNFE3WXR1QmgxRjNzY0tCQlhlSURsVWRYbVFHVXA5RFk5RWNNN0htYTZWRzM2bkZMYVQyT3BHTWZUeWZKdXlVdlBrMkxxc1YtdFU4MDQ5OWZLcUN3Y1l1MjFLVFhKeHdqd3UtMw?oc=5\" target=\"_blank\">Μεταναστευτικό: Δύο ακόμα ανήλικοι συνελήφθησαν για \"καραβιές\" στην Κρήτη</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cretalive</font>",
+   "source": "Cretalive",
+   "side": "migration_local",
+   "lang": "el",
+   "published": "2026-12-05T13:46:36+00:00",
+   "collected": "2026-12-05T18:05:17.481619+00:00",
+   "keywords_hit": [
+    "μεταναστ"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Μεταναστευτικό: Δύο ακόμα ανήλικοι συνελήφθησαν για \"καραβιές\" στην Κρήτη Cretalive",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Κρήτη",
+     "lat": 35.24,
+     "lon": 24.81
+    }
+   ]
+  },
+  {
+   "id": "33eac8691c70f45b",
+   "title": "UK MI6 Spy Chief Urges Collective Action over AI 'Peril'",
+   "link": "https://www.breitbart.com/europe/2026/12/05/uk-mi6-spy-chief-urges-collective-action-over-ai-peril/",
+   "summary_raw": "<p>The head of Britain's MI6 intelligence service warned Saturday of the danger posed by AI, urging countries, businesses and individuals all to prepare for a new era of cyber disruption.</p>\n<p>The post <a href=\"https://www.breitbart.com/europe/2026/12/05/uk-mi6-spy-chief-urges-collective-action-over-ai-peril/\" rel=\"nofollow\">UK MI6 Spy Chief Urges Collective Action over AI &#8216;Peril&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T13:30:16+00:00",
+   "collected": "2026-12-05T18:05:28.433369+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "The head of Britain's MI6 intelligence service warned Saturday of the danger posed by AI, urging countries, businesses and individuals all to prepare for a new era of cyber disruption. The post UK MI6",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "5c3f6fc08e93ef5a",
+   "title": "Turkish foreign minister meets Qatari emir, attends R4 talks in Doha",
+   "link": "https://www.aa.com.tr/en/politics/turkish-foreign-minister-meets-qatari-emir-attends-r4-talks-in-doha/4148906",
+   "summary_raw": "Sheikh Tamim bin Hamad Al Thani receives Hakan Fidan on sidelines of 24th Doha Forum - R4 talks bring together foreign ministers of Türkiye, Egypt, Pakistan and Saudi Arabia",
+   "source": "Anadolu Agency (EN)",
+   "side": "turkish_state",
+   "lang": "en",
+   "published": "2026-12-05T13:11:10+00:00",
+   "collected": "2026-12-05T18:04:38.978133+00:00",
+   "keywords_hit": [
+    "fidan"
+   ],
+   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Sheikh Tamim bin Hamad Al Thani receives Hakan Fidan on sidelines of 24th Doha Forum - R4 talks bring together foreign ministers of Türkiye, Egypt, Pakistan and Saudi Arabia",
+   "angle": null
+  },
+  {
+   "id": "71f861ef94618467",
+   "title": "Why Crete Still Has No Permanent Migrant Facility as Libya Crossings Mount",
+   "link": "https://greekcitytimes.com/2026/12/06/why-crete-still-has-no-permanent-migrant-facility-as-libya-crossings-mount/",
+   "summary_raw": "<p><img alt=\"Group of migrants boarding a small boat at a harbour, assisted by crew in blue uniforms, on a calm blue sea with a concrete quay nearby.\" class=\"attachment-full size-full wp-post-image\" height=\"855\" src=\"https://greekcitytimes.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-23.06.49_upscale-1.jpg\" style=\"float: right; margin: 0 0 10px 10px;\" width=\"1200\" />Crete had registered 24,655 migrant arrivals by the end of November 2026, yet has no permanent facility. Here is why, and why locals are resisting.</p>\n<p>The post <a href=\"https://greekcitytimes.com/2026/12/06/why-crete-still-has-no-permanent-migrant-facility-as-libya-crossings-mount/\">Why Crete Still Has No Permanent Migrant Facility as Libya Crossings Mount</a> appeared first on <a href=\"https://greekcitytimes.com\">Greek City Times</a>.</p>",
+   "source": "Greek City Times",
+   "side": "greek_diaspora",
+   "lang": "en",
+   "published": "2026-12-05T13:07:21+00:00",
+   "collected": "2026-12-05T18:05:00.384890+00:00",
+   "keywords_hit": [
+    "migrant",
+    "libya"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Crete had registered 24,655 migrant arrivals by the end of November 2026, yet has no permanent facility. Here is why, and why locals are resisting. The post Why Crete Still Has No Permanent Migrant Fa",
+   "angle": null,
+   "corroborated_by": [
+    "Libya Review"
+   ],
+   "locations": [
+    {
+     "name": "Κρήτη",
+     "lat": 35.24,
+     "lon": 24.81
+    }
+   ]
+  },
+  {
+   "id": "5de8263c5ae896d2",
+   "title": "Spain Shows Europe’s Right Move",
+   "link": "https://www.dailysignal.com/2026/12/05/spain-europes-right-move/",
+   "summary_raw": "To judge from how all too many American and British media outlets are covering Sunday&#8217;s elections in Spain, you&#8217;d think Francisco Franco was on the ballot.&#160; But no, the generalissimo who ruled Spain from 1939 to 1975 is still dead, and the right-leaning parties that won on Sunday are conservative and populist, not anti-democratic.&#160; On...",
+   "source": "Daily Signal",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T12:00:00+00:00",
+   "collected": "2026-12-05T18:05:28.621231+00:00",
+   "keywords_hit": [
+    "populist"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "To judge from how all too many American and British media outlets are covering Sunday’s elections in Spain, you’d think Francisco Franco was on the ballot. But no, the generalissimo who ruled Spain fr",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart",
+    "The American Conservative"
+   ]
+  },
+  {
+   "id": "7cea31d5cddebf3b",
+   "title": "Seismic surveys start in the Ionian Sea",
+   "link": "https://www.ekathimerini.com/politics/foreign-policy/1323590/seismic-surveys-start-in-the-ionian-sea/",
+   "summary_raw": "The Ramform Tethys research vessel began seismic surveys on Friday in Block A2 in the southern Ionian Sea on behalf of a consortium of Chevron and Helleniq Energy, the Energy Ministry said.",
+   "source": "Kathimerini (EN)",
+   "side": "greek_media",
+   "lang": "en",
+   "published": "2026-12-05T11:43:33+00:00",
+   "collected": "2026-12-05T18:04:41.080548+00:00",
+   "keywords_hit": [
+    "chevron"
+   ],
+   "category": "Ενέργεια",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "The Ramform Tethys research vessel began seismic surveys on Friday in Block A2 in the southern Ionian Sea on behalf of a consortium of Chevron and Helleniq Energy, the Energy Ministry said.",
+   "angle": null
+  },
+  {
+   "id": "ec4f897796b80557",
+   "title": "Protests Grow in Greece as Migrant Arrivals From Libya Surge",
+   "link": "https://libyareview.com/70167/protests-grow-in-greece-as-migrant-arrivals-from-libya-surge/",
+   "summary_raw": "<p>Protests have intensified on the Greek island of Crete as more than 2,500 migrants arrived by sea from Libya in recent days, bringing the number currently on the island to approximately 3,200. The influx has placed growing pressure on local infrastructure, with coastguard and emergency services operating at full capacity. Greek Migration and Asylum Minister [&#8230;]</p>\n<p>The post <a href=\"https://libyareview.com/70167/protests-grow-in-greece-as-migrant-arrivals-from-libya-surge/\">Protests Grow in Greece as Migrant Arrivals From Libya Surge</a> appeared first on <a href=\"https://libyareview.com\">LibyaReview</a>.</p>",
+   "source": "Libya Review",
+   "side": "north_africa",
+   "lang": "en",
+   "published": "2026-12-05T11:17:10+00:00",
+   "collected": "2026-12-05T18:04:56.692085+00:00",
+   "keywords_hit": [
+    "migrant",
+    "libya",
+    "asylum",
+    "greece",
+    "greek",
+    "crete"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Protests have intensified on the Greek island of Crete as more than 2,500 migrants arrived by sea from Libya in recent days, bringing the number currently on the island to approximately 3,200. The inf",
+   "angle": null,
+   "corroborated_by": [
+    "Greek City Times"
+   ],
+   "locations": [
+    {
+     "name": "Κρήτη",
+     "lat": 35.24,
+     "lon": 24.81
+    },
+    {
+     "name": "Ελλάδα",
+     "lat": 39.0,
+     "lon": 22.0
+    }
+   ]
+  },
+  {
+   "id": "18926a18d3bc0707",
+   "title": "'Harry Potter' Crew Hangs Transgender Pride Flag in Warner Production Office",
+   "link": "https://www.breitbart.com/entertainment/2026/12/05/harry-potter-crew-hangs-transgender-pride-flag-in-warner-production-office/",
+   "summary_raw": "<p>Members of the crew working on HBO's Harry Potter series reportedly hung a transgender pride flag in a Warner Bros. Studios production office.</p>\n<p>The post <a href=\"https://www.breitbart.com/entertainment/2026/12/05/harry-potter-crew-hangs-transgender-pride-flag-in-warner-production-office/\" rel=\"nofollow\">&#8216;Harry Potter&#8217; Crew Hangs Transgender Pride Flag in Warner Production Office</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T11:14:58+00:00",
+   "collected": "2026-12-05T18:05:28.432598+00:00",
+   "keywords_hit": [
+    "transgender"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Members of the crew working on HBO's Harry Potter series reportedly hung a transgender pride flag in a Warner Bros. Studios production office. The post ‘Harry Potter’ Crew Hangs Transgender Pride Flag",
+   "angle": null,
+   "corroborated_by": [
+    "UnHerd"
+   ]
+  },
+  {
+   "id": "9d54d69a046c77a3",
+   "title": "Saddam Haftar Calls For Stronger Military Cooperation With Italy",
+   "link": "https://libyareview.com/70164/saddam-haftar-calls-for-stronger-military-cooperation-with-italy/",
+   "summary_raw": "<p>Libyan Army Deputy Commander-in-Chief, Lieutenant General Saddam Haftar, said his official visit to Italy focused on expanding military, defence and security cooperation, while calling for international action to protect Libya from attacks linked to foreign conflicts. In a Facebook statement, Haftar said discussions covered military training, personnel development, exchanges of expertise, technical and technological cooperation, [&#8230;]</p>\n<p>The post <a href=\"https://libyareview.com/70164/saddam-haftar-calls-for-stronger-military-cooperation-with-italy/\">Saddam Haftar Calls For Stronger Military Cooperation With Italy</a> appeared first on <a href=\"https://libyareview.com\">LibyaReview</a>.</p>",
+   "source": "Libya Review",
+   "side": "north_africa",
+   "lang": "en",
+   "published": "2026-12-05T10:15:09+00:00",
+   "collected": "2026-12-05T18:04:56.692352+00:00",
+   "keywords_hit": [
+    "libya",
+    "haftar"
+   ],
+   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Libyan Army Deputy Commander-in-Chief, Lieutenant General Saddam Haftar, said his official visit to Italy focused on expanding military, defence and security cooperation, while calling for internation",
+   "angle": null
+  },
+  {
+   "id": "19b25e7a2003f0f2",
+   "title": "Many Syrian refugees give up hope of returning home - InfoMigrants",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXBGN2I1am56d05QOUFNVVk1cnY1d3ptTTl3eFBiZHBCeHc1d2RET3hFZ0wzcmRLejZEXzAxcmU4d0syZWNaOHN2X0U1MDhpWV9nMlhWNlAwRUUzUXNmUzJWU01Mb3BvdEQzNzZCYjdlU0RRTENQLXBLdzBJTFZ2YU1WXzFJRGdmVDVfUHVwSlpGc1hDQnkzWS1n?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXBGN2I1am56d05QOUFNVVk1cnY1d3ptTTl3eFBiZHBCeHc1d2RET3hFZ0wzcmRLejZEXzAxcmU4d0syZWNaOHN2X0U1MDhpWV9nMlhWNlAwRUUzUXNmUzJWU01Mb3BvdEQzNzZCYjdlU0RRTENQLXBLdzBJTFZ2YU1WXzFJRGdmVDVfUHVwSlpGc1hDQnkzWS1n?oc=5\" target=\"_blank\">Many Syrian refugees give up hope of returning home</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoMigrants</font>",
+   "source": "InfoMigrants",
+   "side": "migration",
+   "lang": "en",
+   "published": "2026-12-05T09:31:17+00:00",
+   "collected": "2026-12-05T18:04:53.907145+00:00",
+   "keywords_hit": [
+    "migrant",
+    "refugee"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Many Syrian refugees give up hope of returning home InfoMigrants",
+   "angle": null
+  },
   {
    "id": "8ffab28dfefd0d38",
    "title": "İskeçe Çınar Camii davasında gece yarısı kararı: 4 Batı Trakya Türküne 17’şer ay hapis cezası!",
@@ -28,6 +915,56 @@
      "name": "Θράκη",
      "lat": 41.1,
      "lon": 25.5
+    }
+   ]
+  },
+  {
+   "id": "239fcf26f91c7a05",
+   "title": "The London that made Michael Caine no longer exists",
+   "link": "https://www.spiked-online.com/2026/12/05/the-london-that-made-michael-caine-no-longer-exists/",
+   "summary_raw": "<p>The post <a href=\"https://www.spiked-online.com/2026/12/05/the-london-that-made-michael-caine-no-longer-exists/\">The London that made Michael Caine no longer exists</a> appeared first on <a href=\"https://www.spiked-online.com\">spiked</a>.</p>",
+   "source": "Spiked",
+   "side": "conservative_uk",
+   "lang": "en",
+   "published": "2026-12-05T08:55:07+00:00",
+   "collected": "2026-12-05T18:05:28.089449+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "The post The London that made Michael Caine no longer exists appeared first on spiked .",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "64e655a6eb33c300",
+   "title": "Iran claims it shot down US F-16 fighter jet near Strait of Hormuz",
+   "link": "https://en.philenews.com/international/iran-claims-us-f16-fighter-jet-shot-down-strait-hormuz/",
+   "summary_raw": "Iranian military air defences shot down a US F-16 fighter jet that went down near the Strait of Hormuz on Friday, Iran&#8217;s semi-official Mehr news agency reported on Saturday. According to Mehr, the aircraft was targeted by Iran&#8217;s 15 Khordad surface-to-air missile system, which was unveiled in June 2019. The US military had earlier said [&#8230;]",
+   "source": "in-cyprus (Philenews)",
+   "side": "cypriot_media",
+   "lang": "en",
+   "published": "2026-12-05T08:36:52+00:00",
+   "collected": "2026-12-05T18:04:49.884435+00:00",
+   "keywords_hit": [
+    "f-16"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Iranian military air defences shot down a US F-16 fighter jet that went down near the Strait of Hormuz on Friday, Iran’s semi-official Mehr news agency reported on Saturday. According to Mehr, the air",
+   "angle": null,
+   "corroborated_by": [
+    "OSINT613",
+    "The War Zone"
+   ],
+   "locations": [
+    {
+     "name": "Ορμούζ",
+     "lat": 26.57,
+     "lon": 56.25
     }
    ]
   },
@@ -170,6 +1107,28 @@
      "lat": 37.98,
      "lon": 23.73
     }
+   ]
+  },
+  {
+   "id": "1d73e3e2e605b640",
+   "title": "Vance, the Hillbilly Obama | Ruminant - The Dispatch",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzgzS1R2dTEtVG9TTUtSTjFXb2dfRG5vYnExcW5wcUxHUFN6dFZoVU41TUR6Vk81RkRjNFJBMjFVRFBSZFhsMUN0LUp4TWlNVldGY0R4anc0VHQtYjBjOE5BM3dPVXFCa0FTUERKSHZ3ZWpCdk1LMzhTZG9mb2dQdQ?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxQSzgzS1R2dTEtVG9TTUtSTjFXb2dfRG5vYnExcW5wcUxHUFN6dFZoVU41TUR6Vk81RkRjNFJBMjFVRFBSZFhsMUN0LUp4TWlNVldGY0R4anc0VHQtYjBjOE5BM3dPVXFCa0FTUERKSHZ3ZWpCdk1LMzhTZG9mb2dQdQ?oc=5\" target=\"_blank\">Vance, the Hillbilly Obama | Ruminant</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Dispatch</font>",
+   "source": "The Dispatch",
+   "side": "conservative_tt",
+   "lang": "en",
+   "published": "2026-12-05T08:00:00+00:00",
+   "collected": "2026-12-05T18:05:38.372879+00:00",
+   "keywords_hit": [
+    "vance"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Vance, the Hillbilly Obama | Ruminant The Dispatch",
+   "angle": null,
+   "corroborated_by": [
+    "The American Conservative"
    ]
   },
   {
@@ -435,6 +1394,32 @@
    "angle": null
   },
   {
+   "id": "c4c30269048b7959",
+   "title": "Ως τροχαίο επιχείρησαν να παρουσιάσουν απόπειρα ανθρωποκτονίας στην Καβάλα - Παρατηρητής της Θράκης",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNUpocHpiZ1BVYzR2YnN2c0pXdjN5WjJMVlc0UW02RTVXdGlOSjU5eTlsREhhQnlWVXI5eHRLcFhEOHZ5Y3gtQVFXcjJjUVVUd216cktSa2pIS0xmOXF5R3pVeml1NERfcTZVUlV6OC1lMXU2OWJCRnQxdGZEMVBtWHB5VVVEbDVaMkVIMHg0YXc1TmlESzJXYTl5ajBfcGx3Qkt4M0hXVVhwRnlXeDN1eVdSc0RxMUczWkpN?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNUpocHpiZ1BVYzR2YnN2c0pXdjN5WjJMVlc0UW02RTVXdGlOSjU5eTlsREhhQnlWVXI5eHRLcFhEOHZ5Y3gtQVFXcjJjUVVUd216cktSa2pIS0xmOXF5R3pVeml1NERfcTZVUlV6OC1lMXU2OWJCRnQxdGZEMVBtWHB5VVVEbDVaMkVIMHg0YXc1TmlESzJXYTl5ajBfcGx3Qkt4M0hXVVhwRnlXeDN1eVdSc0RxMUczWkpN?oc=5\" target=\"_blank\">Ως τροχαίο επιχείρησαν να παρουσιάσουν απόπειρα ανθρωποκτονίας στην Καβάλα</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Παρατηρητής της Θράκης</font>",
+   "source": "Παρατηρητής της Θράκης",
+   "side": "thrace_greek",
+   "lang": "el",
+   "published": "2026-12-05T05:52:00+00:00",
+   "collected": "2026-12-05T18:04:45.779089+00:00",
+   "keywords_hit": [
+    "θράκη"
+   ],
+   "category": "Θράκη",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Ως τροχαίο επιχείρησαν να παρουσιάσουν απόπειρα ανθρωποκτονίας στην Καβάλα Παρατηρητής της Θράκης",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Θράκη",
+     "lat": 41.1,
+     "lon": 25.5
+    }
+   ]
+  },
+  {
    "id": "d590fdda305e248b",
    "title": "Εντός και Εκτός: Νότιος Ατλαντικός όπως… Αιγαίο",
    "link": "https://www.kathimerini.gr/politics/564633907/entos-kai-ektos-notios-atlantikos-opos-aigaio/",
@@ -545,6 +1530,30 @@
    ]
   },
   {
+   "id": "91dca74511ba44ee",
+   "title": "Trump Heralds ‘Trump Revolution’ at Reagan Forum: ‘America Is Not a Nation in Decline Any Longer’",
+   "link": "https://www.breitbart.com/politics/2026/12/04/trump-heralds-trump-revolution-reagan-forum-america/",
+   "summary_raw": "<p>President Donald Trump drew parallels between his presidency and that of Ronald Reagan during his Friday keynote address at the 2026 Reagan National Defense Forum at the Ronald Reagan Presidential Library in Simi Valley, California.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/12/04/trump-heralds-trump-revolution-reagan-forum-america/\" rel=\"nofollow\">Trump Heralds ‘Trump Revolution’ at Reagan Forum: ‘America Is Not a Nation in Decline Any Longer’</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T04:39:54+00:00",
+   "collected": "2026-12-05T18:05:28.430072+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "President Donald Trump drew parallels between his presidency and that of Ronald Reagan during his Friday keynote address at the 2026 Reagan National Defense Forum at the Ronald Reagan Presidential Lib",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal",
+    "Foundation for Defense of Democracies",
+    "Hungarian Conservative"
+   ]
+  },
+  {
    "id": "4abef145fc9dc0fe",
    "title": "Man in hospital after being shot by ICE officer in Texas",
    "link": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss",
@@ -581,6 +1590,47 @@
    "angle": null
   },
   {
+   "id": "59924f93498191f7",
+   "title": "RFK Jr. on Measles: 'It Happened Because of the Mismanagement of COVID'",
+   "link": "https://www.breitbart.com/politics/2026/12/04/rfk-jr-on-measles-it-happened-because-of-the-mismanagement-of-covid/",
+   "summary_raw": "<p>Health and Human Services (HHS) Secretary Robert F. Kennedy Jr. said Wednesday that most of the drop in vaccination rates behind the nation's measles outbreak happened under former President Joe Biden, blaming the mismanagement of COVID-19.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/12/04/rfk-jr-on-measles-it-happened-because-of-the-mismanagement-of-covid/\" rel=\"nofollow\">RFK Jr. on Measles: &#8216;It Happened Because of the Mismanagement of COVID&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T03:43:08+00:00",
+   "collected": "2026-12-05T18:05:28.436224+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Health and Human Services (HHS) Secretary Robert F. Kennedy Jr. said Wednesday that most of the drop in vaccination rates behind the nation's measles outbreak happened under former President Joe Biden",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "afdacea22a96a749",
+   "title": "Axelrod: Nvidia Becoming a Wildfire That Could Engulf the Entire Administration",
+   "link": "https://www.breitbart.com/clips/2026/12/04/axelrod-nvidia-becoming-a-wildfire-that-could-engulf-the-entire-administration/",
+   "summary_raw": "<p>On Friday&#8217;s broadcast of CNN&#8217;s &#8220;Anderson Cooper 360,&#8221; Chief Political Analyst David Axelrod said the Nvidia controversy could become a wildfire that engulfs the entire administration. Cooper said, &#8220;The consensus was already that Jensen Huang and Nvidia had a bad</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2026/12/04/axelrod-nvidia-becoming-a-wildfire-that-could-engulf-the-entire-administration/\" rel=\"nofollow\">Axelrod: Nvidia Becoming a Wildfire That Could Engulf the Entire Administration</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T03:13:59+00:00",
+   "collected": "2026-12-05T18:05:28.437637+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "On Friday’s broadcast of CNN’s “Anderson Cooper 360,” Chief Political Analyst David Axelrod said the Nvidia controversy could become a wildfire that engulfs the entire administration. Cooper said, “Th",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal",
+    "Hungarian Conservative"
+   ]
+  },
+  {
    "id": "95111540766f0699",
    "title": "Trump on Immigration: Maybe We Can Make a Deal With Dems 'Toward the Middle'",
    "link": "https://www.breitbart.com/clips/2026/12/04/trump-on-immigration-maybe-we-can-make-a-deal-with-dems-toward-the-middle/",
@@ -601,6 +1651,26 @@
    "corroborated_by": [
     "Daily Signal",
     "The Dispatch"
+   ]
+  },
+  {
+   "id": "5fd29fdc72ee3f5a",
+   "title": "Jensen Huang Faces Classified House Intel Hearing Closed to the Public",
+   "link": "https://www.breitbart.com/tech/2026/12/04/jensen-huang-classified-house-intel-hearing/",
+   "summary_raw": "<p>CEO of Nvidia, Jensen Huang, will go before the House Permanent Select Committee on Intelligence behind closed doors Thursday for a classified hearing shut to the public, Chairman Rick Crawford (R-AR) said Friday.</p>\n<p>The post <a href=\"https://www.breitbart.com/tech/2026/12/04/jensen-huang-classified-house-intel-hearing/\" rel=\"nofollow\">Jensen Huang Faces Classified House Intel Hearing Closed to the Public</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-05T02:39:41+00:00",
+   "collected": "2026-12-05T18:05:28.437186+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "CEO of Nvidia, Jensen Huang, will go before the House Permanent Select Committee on Intelligence behind closed doors Thursday for a classified hearing shut to the public, Chairman Rick Crawford (R-AR)",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
    ]
   },
   {
@@ -1024,6 +2094,26 @@
    ]
   },
   {
+   "id": "4fcbd858ccda1672",
+   "title": "Do we need a man-hating ‘Pride and Prejudice’?",
+   "link": "https://unherd.com/2026/12/do-we-need-a-man-hating-pride-and-prejudice/?edition=us",
+   "summary_raw": "Millennials can’t help damaging culture",
+   "source": "UnHerd",
+   "side": "conservative_uk",
+   "lang": "en",
+   "published": "2026-12-05T00:00:15+00:00",
+   "collected": "2026-12-05T18:05:27.633772+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Millennials can’t help damaging culture",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
+   ]
+  },
+  {
    "id": "a8dfc749e0fa5563",
    "title": "US F-16 goes down near Iran, pilot rescued by drone boat",
    "link": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/",
@@ -1041,6 +2131,28 @@
    "turkish_narrative": false,
    "summary_el": "The aircraft was reportedly taking part in a mission near the contested waterway when it went down.",
    "angle": null
+  },
+  {
+   "id": "02d931474ad81e53",
+   "title": "Exclusive — Rep. Derrick Van Orden on USAID Targeting Breitbart News: ‘These People Should Go to Prison’",
+   "link": "https://www.breitbart.com/politics/2026/12/04/exclusive-rep-derrick-van-orden-on-usaid-targeting-breitbart-news-these-people-should-go-to-prison/",
+   "summary_raw": "<p>Rep. Derrick Van Orden (R-WI) called for those behind Biden-era efforts to suppress Breitbart News and other conservative media outlets to face prison time, condemning the use of taxpayer dollars to undermine Americans’ First Amendment rights.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/12/04/exclusive-rep-derrick-van-orden-on-usaid-targeting-breitbart-news-these-people-should-go-to-prison/\" rel=\"nofollow\">Exclusive — Rep. Derrick Van Orden on USAID Targeting Breitbart News: ‘These People Should Go to Prison’</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-04T23:53:41+00:00",
+   "collected": "2026-12-05T18:05:28.435808+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Rep. Derrick Van Orden (R-WI) called for those behind Biden-era efforts to suppress Breitbart News and other conservative media outlets to face prison time, condemning the use of taxpayer dollars to u",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal",
+    "The American Conservative",
+    "UnHerd"
+   ]
   },
   {
    "id": "f81c82b03ffd76e5",
@@ -1799,6 +2911,26 @@
    ]
   },
   {
+   "id": "8cf3b414b9a748dc",
+   "title": "Rep. Dingell: Both 'Republicans and Democrats on the Hill Are Outraged' Over Nvidia",
+   "link": "https://www.breitbart.com/clips/2026/12/04/rep-dingell-both-republicans-and-democrats-on-the-hill-are-outraged-over-nvidia/",
+   "summary_raw": "<p>Friday on CNN&#8217;s &#8220;News Central,&#8221; Rep. Debbie Dingell (D-MI) said both &#8220;Republicans and Democrats on the Hill are outraged&#8221; over the Nvidia controversy. Anchor Kate Bolduan said, &#8220;From what the president said just now to reporters when he said it&#8217;s</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2026/12/04/rep-dingell-both-republicans-and-democrats-on-the-hill-are-outraged-over-nvidia/\" rel=\"nofollow\">Rep. Dingell: Both &#8216;Republicans and Democrats on the Hill Are Outraged&#8217; Over Nvidia</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-04T21:07:10+00:00",
+   "collected": "2026-12-05T18:05:28.438089+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Friday on CNN’s “News Central,” Rep. Debbie Dingell (D-MI) said both “Republicans and Democrats on the Hill are outraged” over the Nvidia controversy. Anchor Kate Bolduan said, “From what the presiden",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
    "id": "dacf5220abb7905e",
    "title": "Τυνησία: Τουλάχιστον 23 μετανάστες πνίγηκαν μετά τη βύθιση πλοιαρίου στο οποίο επέβαιναν",
    "link": "https://www.pentapostagma.gr/kosmos/7401727_tynisia-toylahiston-23-metanastes-pnigikan-meta-ti-bythisi-ploiarioy-sto-opoio",
@@ -1842,6 +2974,28 @@
    "angle": null,
    "corroborated_by": [
     "Breitbart"
+   ]
+  },
+  {
+   "id": "867ea9bb3c939bf4",
+   "title": "North Korea’s First Nuclear Submarine In Final Stage Of Construction: South Korean Intel",
+   "link": "https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
+   "summary_raw": "<p>Building the submarine is a big accomplishment and likely required help, but making it a credible part of a nuclear deterrent is another matter.</p>\n<p>The post <a href=\"https://www.twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel\">North Korea’s First Nuclear Submarine In Final Stage Of Construction: South Korean Intel</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
+   "source": "The War Zone",
+   "side": "defense_intl",
+   "lang": "en",
+   "published": "2026-12-04T20:29:12+00:00",
+   "collected": "2026-12-05T18:04:52.692599+00:00",
+   "keywords_hit": [
+    "nuclear"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Building the submarine is a big accomplishment and likely required help, but making it a credible part of a nuclear deterrent is another matter. The post North Korea’s First Nuclear Submarine In Final",
+   "angle": null,
+   "corroborated_by": [
+    "Telegram @OSINTLive"
    ]
   },
   {
@@ -1907,6 +3061,26 @@
    "severity": 4,
    "turkish_narrative": false,
    "summary_el": "President Donald Trump's low-migration economy seems to be generating higher wages for Americans, an article in the New York Times says. The post NY Times: Having Fewer Migrants Leads to Higher Wages ",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "1ed4245256ee716a",
+   "title": "China Defends Jensen Huang in Rant Against ‘Absurd’ Congressional Hearing",
+   "link": "https://www.breitbart.com/tech/2026/12/04/china-defends-jensen-huang-in-rant-against-absurd-congressional-hearing/",
+   "summary_raw": "<p>China’s state-run Global Times on Friday published a heated rant against Congress for hassling Nvidia CEO Jensen Huang with twelve hours of “absurd questions” and subjecting him to a “political witch hunt.”</p>\n<p>The post <a href=\"https://www.breitbart.com/tech/2026/12/04/china-defends-jensen-huang-in-rant-against-absurd-congressional-hearing/\" rel=\"nofollow\">China Defends Jensen Huang in Rant Against ‘Absurd’ Congressional Hearing</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-04T20:12:01+00:00",
+   "collected": "2026-12-05T18:05:28.441655+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "China’s state-run Global Times on Friday published a heated rant against Congress for hassling Nvidia CEO Jensen Huang with twelve hours of “absurd questions” and subjecting him to a “political witch ",
    "angle": null,
    "corroborated_by": [
     "Daily Signal"
@@ -2129,6 +3303,54 @@
    ]
   },
   {
+   "id": "d6b738adae8fc99d",
+   "title": "John Bolton, Ex-Trump Advisor, Sentenced to Six Months in Prison - The American Conservative",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPclZhcmQ0RWdWQmNKTnM4MUlKazQ1ajZsNlZ6Zng0R1R6MERzZWs0azBRd21pWjFvbFpJYWp0V2RrTmdRXzN3TTItOTRsN1pva2hVVFlmUkg3NmVhSlotRmg3R2tkcDZjLWtQSExUb2x1OG5HTXBuX3JKWXhlOC1HVTAyX1FLX3g5T2hWblRDZG1CWkFpS081QlRuMzZ4b3VGcTVVV0Z3?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPclZhcmQ0RWdWQmNKTnM4MUlKazQ1ajZsNlZ6Zng0R1R6MERzZWs0azBRd21pWjFvbFpJYWp0V2RrTmdRXzN3TTItOTRsN1pva2hVVFlmUkg3NmVhSlotRmg3R2tkcDZjLWtQSExUb2x1OG5HTXBuX3JKWXhlOC1HVTAyX1FLX3g5T2hWblRDZG1CWkFpS081QlRuMzZ4b3VGcTVVV0Z3?oc=5\" target=\"_blank\">John Bolton, Ex-Trump Advisor, Sentenced to Six Months in Prison</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The American Conservative</font>",
+   "source": "The American Conservative",
+   "side": "conservative_class",
+   "lang": "en",
+   "published": "2026-12-04T18:54:00+00:00",
+   "collected": "2026-12-05T18:05:50.500325+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "John Bolton, Ex-Trump Advisor, Sentenced to Six Months in Prison The American Conservative",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart",
+    "Daily Signal",
+    "Hungarian Conservative"
+   ]
+  },
+  {
+   "id": "47f75dd81706fef6",
+   "title": "TAC Right Now: Vance Soft-Launches 2028 Campaign - The American Conservative",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGx6UmNSV2VYdTU2S1ZsZ2tPdFFsX2w1QlFKR241NXVpaExzdkJQczJvUlhQNWRWdEdrbWRXN1YzcE92RERCOGRrRS10LUlTbEVEQjRoRkxpZE8xQ2tySktHQ19ycWZ6ajVybEJBY3hHbW9sTHJLdGhvWUl6aUVTbTI4ajM2dWU0YjhYSzgxQUJPZw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGx6UmNSV2VYdTU2S1ZsZ2tPdFFsX2w1QlFKR241NXVpaExzdkJQczJvUlhQNWRWdEdrbWRXN1YzcE92RERCOGRrRS10LUlTbEVEQjRoRkxpZE8xQ2tySktHQ19ycWZ6ajVybEJBY3hHbW9sTHJLdGhvWUl6aUVTbTI4ajM2dWU0YjhYSzgxQUJPZw?oc=5\" target=\"_blank\">TAC Right Now: Vance Soft-Launches 2028 Campaign</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The American Conservative</font>",
+   "source": "The American Conservative",
+   "side": "conservative_class",
+   "lang": "en",
+   "published": "2026-12-04T18:50:00+00:00",
+   "collected": "2026-12-05T18:05:50.501744+00:00",
+   "keywords_hit": [
+    "vance"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "TAC Right Now: Vance Soft-Launches 2028 Campaign The American Conservative",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal",
+    "Hungarian Conservative",
+    "The Dispatch"
+   ]
+  },
+  {
    "id": "863da73c72b4dd50",
    "title": "Kuzey Kıbrıs’ta seçim: UBP’nin kalesi İskele CTP’ye geçebilir mi?",
    "link": "https://medyascope.tv/2026/12/04/kuzey-kibrista-secim-ubpnin-kalesi-iskele-ctpye-gecebilir-mi/",
@@ -2155,6 +3377,25 @@
    ]
   },
   {
+   "id": "3775d2f23494af60",
+   "title": "Kremlin says everything is ‘under control’ after 5 die at major Russian nuclear facility",
+   "link": "https://www.politico.eu/article/emergency-at-russian-biggest-nuclear-facility-kills-5/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "summary_raw": "Authorities said the incident took place at a non-nuclear production site within the atomic research center.",
+   "source": "Politico Europe",
+   "side": "europe",
+   "lang": "en",
+   "published": "2026-12-04T18:13:57+00:00",
+   "collected": "2026-12-05T18:04:58.372132+00:00",
+   "keywords_hit": [
+    "nuclear"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Authorities said the incident took place at a non-nuclear production site within the atomic research center.",
+   "angle": null
+  },
+  {
    "id": "7aef455ec463292a",
    "title": "Και οι οικοδόμοι του Ρεθύμνου στο πλευρό προσφύγων και μεταναστών – Κάλεσμα για την κινητοποίηση στην Ιεράπετρα - NeaKriti",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORUVYZU5odkdsRndWbkZwM1FZbnNDMHgyWTUxakx2YzhrSU5tWURWOTFQUXdRQ29UUUpVX1BTY2VKb1R4eGtPX2FGVHUtWHo2SFgyaXM4bHY0TklCeXRFTGl5d256Tmx3a3FoSUN1eFk2dl9WeHJGZXk1NjdLaDhxRjEzcEM1SmM4alBqX1d6UV9qbTc1TFpyYU9RMzVXS0ZqTUNGWjVxQUpWMlNDU01JZHRkZ3phSkI3QWFIck5B0gHDAUFVX3lxTE52TG1SZFRHMUNkLUlFZEJyX2RkbnJiYUtyNlBfU0ZLVnhQVkt3UzJXMVdYczdxWmVsTUczbHpoeUZrUnMxXzNxX3pqMDhnejJDMk5GVVdLRklPWWVFdWZXcWt0R2c5Um8wUS13R1NROUp1elNUSW03amJ2VEl2THFUMlFkcGc0VnFnRExrSy0waEJPb2VCRXZXRm1QSU9PTlBpMWZlczlIVDdLVS00QTNBNmx2UHl5MEVEeHp2dV9seHQ0VQ?oc=5",
@@ -2171,6 +3412,25 @@
    "severity": 3,
    "turkish_narrative": false,
    "summary_el": "Και οι οικοδόμοι του Ρεθύμνου στο πλευρό προσφύγων και μεταναστών – Κάλεσμα για την κινητοποίηση στην Ιεράπετρα NeaKriti",
+   "angle": null
+  },
+  {
+   "id": "bf47adef6513fc85",
+   "title": "EU considers forcing Big Oil to store carbon as a condition to keep selling fossil fuels",
+   "link": "https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "summary_raw": "Rules could help channel money to a technology seen as vital for tackling climate change.",
+   "source": "Politico Europe",
+   "side": "europe",
+   "lang": "en",
+   "published": "2026-12-04T18:06:57+00:00",
+   "collected": "2026-12-05T18:04:58.372355+00:00",
+   "keywords_hit": [
+    "climate"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Rules could help channel money to a technology seen as vital for tackling climate change.",
    "angle": null
   },
   {
@@ -4148,6 +5408,29 @@
    "angle": null
   },
   {
+   "id": "0e1cfcacb05303a8",
+   "title": "Trump touts Iran war success at Reagan Defense Forum - The Foundation for Defense of Democracies",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZUNNX3ZlQ3pTQnY5ekFxREFuQWdsMjFMZDB3SlBLbF9hY0dNbUI5YVZieFhGcDdqUW9HZ0hsLVF6eng2bUd0NUwyVWx0MExGaElsX1NQTEVlc213ZDlEWnJFQ2N0bkp0a19keElsVVY0Mk1BSDBOZmRKLU94OXk1YlpaVFROMklieC1GTGl3?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQZUNNX3ZlQ3pTQnY5ekFxREFuQWdsMjFMZDB3SlBLbF9hY0dNbUI5YVZieFhGcDdqUW9HZ0hsLVF6eng2bUd0NUwyVWx0MExGaElsX1NQTEVlc213ZDlEWnJFQ2N0bkp0a19keElsVVY0Mk1BSDBOZmRKLU94OXk1YlpaVFROMklieC1GTGl3?oc=5\" target=\"_blank\">Trump touts Iran war success at Reagan Defense Forum</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Foundation for Defense of Democracies</font>",
+   "source": "Foundation for Defense of Democracies",
+   "side": "conservative_tt",
+   "lang": "en",
+   "published": "2026-12-04T08:00:00+00:00",
+   "collected": "2026-12-05T18:05:31.637646+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Trump touts Iran war success at Reagan Defense Forum The Foundation for Defense of Democracies",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart",
+    "Daily Signal"
+   ]
+  },
+  {
    "id": "fb40b2816a7af7c3",
    "title": "Συνάντηση του ΥΜΑΘ Κ. Γκιουλέκα με τον επικεφαλής του AHI Νικ Λαρυγγάκη",
    "link": "https://www.ertnews.gr/omogeneia/synantisi-tou-ymath-k-gkiouleka-me-ton-epikefalis-tou-ahi-nik-laryggaki/",
@@ -4508,6 +5791,25 @@
     "Brussels Signal",
     "The American Conservative"
    ]
+  },
+  {
+   "id": "16d526394aecb05d",
+   "title": "What’s Really Drawing Gen-Z Men to Catholicism? - First Things",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAyOWdtUFBGdVpNTGc3WXJMU0JGMTRnaHZER0FZQnB4QTFNYUkxZklUeERCVDBxUzVjcElhVWdSX0R0cGZoX0wtcjhNR2hRaTdTczhfbnJ2TER5bjRlVU1mMHd1NlEteExoTkY4THdyUklFVEJ4N2NMRGhR?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFAyOWdtUFBGdVpNTGc3WXJMU0JGMTRnaHZER0FZQnB4QTFNYUkxZklUeERCVDBxUzVjcElhVWdSX0R0cGZoX0wtcjhNR2hRaTdTczhfbnJ2TER5bjRlVU1mMHd1NlEteExoTkY4THdyUklFVEJ4N2NMRGhR?oc=5\" target=\"_blank\">What’s Really Drawing Gen-Z Men to Catholicism?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">First Things</font>",
+   "source": "First Things",
+   "side": "conservative_class",
+   "lang": "en",
+   "published": "2026-12-04T06:01:46+00:00",
+   "collected": "2026-12-05T18:05:50.020820+00:00",
+   "keywords_hit": [
+    "catholic"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "What’s Really Drawing Gen-Z Men to Catholicism? First Things",
+   "angle": null
   },
   {
    "id": "bf36321243e70a6e",
@@ -6607,6 +7909,23 @@
     "The American Conservative",
     "The Dispatch"
    ]
+  },
+  {
+   "id": "cfa68f9c9df398b2",
+   "title": "Miles scales back use of EVs in Hamburg carsharing fleet",
+   "link": "https://www.electrive.com/2026/12/03/miles-scales-back-use-of-evs-in-hamburg-carsharing-fleet/",
+   "summary_raw": "<div><img alt=\"Volkswagen id3 miles min\" class=\"attachment-medium size-medium wp-post-image\" height=\"200\" src=\"https://www.electrive.com/media/2023/05/volkswagen-id3-miles-2023-01-min-400x200.jpg\" style=\"margin-bottom: 15px;\" title=\"volkswagen id3 miles 2023 01 min\" width=\"400\" /></div>Berlin-based carsharing provider Miles Mobility is largely withdrawing its EVs from Hamburg's roads and reverting to internal combustion engine cars for the time being. The company cites economic challenges in market and procurement conditions, as well as weaker demand for electric cars in daily use.",
+   "source": "Electrive (EU ηλεκτροκίνηση)",
+   "side": "green_emobility",
+   "lang": "en",
+   "published": "2026-12-03T15:00:00+00:00",
+   "collected": "2026-12-05T18:05:09.742663+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Berlin-based carsharing provider Miles Mobility is largely withdrawing its EVs from Hamburg's roads and reverting to internal combustion engine cars for the time being. The company cites economic chal",
+   "angle": null
   },
   {
    "id": "7346c20d5c15cc95",
@@ -8967,6 +10286,26 @@
    ]
   },
   {
+   "id": "bef539d857139d9d",
+   "title": "Spain’s Establishment Conservatives Feel Pressure to Distance Country from Cuba",
+   "link": "https://www.breitbart.com/europe/2026/12/02/spains-establishment-conservatives-feel-pressure-to-distance-country-from-cuba/",
+   "summary_raw": "<p>The Cuban Observatory of Human Rights (OCDH) urged the incoming Spanish government, expected to be led by the center-right People's Party (PP), to take a tougher stance against the communist Castro regime in Cuba.</p>\n<p>The post <a href=\"https://www.breitbart.com/europe/2026/12/02/spains-establishment-conservatives-feel-pressure-to-distance-country-from-cuba/\" rel=\"nofollow\">Spain’s Establishment Conservatives Feel Pressure to Distance Country from Cuba</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-02T19:28:22+00:00",
+   "collected": "2026-12-05T18:05:28.438565+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "The Cuban Observatory of Human Rights (OCDH) urged the incoming Spanish government, expected to be led by the center-right People's Party (PP), to take a tougher stance against the communist Castro re",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
    "id": "0206ba5614edefa8",
    "title": "Should Trump Back Another Round of Israeli Strikes on Iran? - Hudson Institute",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQlU2aWZCMWNjM1ozT0J5T2ZWUWJnWjlOYkwtN2tQbkxsSGdONXctMVBuQjNWTnpYeUc1bnZwQWRBOXpPbzNQZkpDbGw2WmJNTE5OelB2OTc3YXNWbmVXblMwd1pOZW5qVDVrNGlNd2x0Ui1YT05EYjljY2lvV1pMcUh3WUhiZTUwc1p3bE44RTdpUTlCSmVKRWlBQThjRDNVNXFkVHZ5OUZzamJ3aWhJeFd2eTU?oc=5",
@@ -9847,6 +11186,29 @@
      "lat": 39.93,
      "lon": 32.86
     }
+   ]
+  },
+  {
+   "id": "ce17a73d35ce6e36",
+   "title": "Marine Le Pen Is About to Have a David Lisnard Problem as France’s Presidential Race Begins to Look a Lot Like 2017 - Hungarian Conservative",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDJSVmFuakN3Si1ydVJqZ1ozT1M5UGpSSjBQMnFkYnd0elpYNHBRN3JabWNCSWRnS29adGVoYVF3TWlGWU9oanE4UllLUnQ4ZU94VkpOMi1JRGM0UmNsMi1FbVBJQU0tdy1nUFJkN25LU25FUTlORDc0WGdRa1hWSXUxV0tRVktYUm01VE5tX3Y4a1p4ZGZ1VERONGxuRjFRSmJnejNya1lvSHQ2QS1jTXpR?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDJSVmFuakN3Si1ydVJqZ1ozT1M5UGpSSjBQMnFkYnd0elpYNHBRN3JabWNCSWRnS29adGVoYVF3TWlGWU9oanE4UllLUnQ4ZU94VkpOMi1JRGM0UmNsMi1FbVBJQU0tdy1nUFJkN25LU25FUTlORDc0WGdRa1hWSXUxV0tRVktYUm01VE5tX3Y4a1p4ZGZ1VERONGxuRjFRSmJnejNya1lvSHQ2QS1jTXpR?oc=5\" target=\"_blank\">Marine Le Pen Is About to Have a David Lisnard Problem as France’s Presidential Race Begins to Look a Lot Like 2017</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hungarian Conservative</font>",
+   "source": "Hungarian Conservative",
+   "side": "conservative_natcon",
+   "lang": "en",
+   "published": "2026-12-02T13:48:33+00:00",
+   "collected": "2026-12-05T18:05:58.492065+00:00",
+   "keywords_hit": [
+    "marine le pen"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Marine Le Pen Is About to Have a David Lisnard Problem as France’s Presidential Race Begins to Look a Lot Like 2017 Hungarian Conservative",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart",
+    "The American Conservative"
    ]
   },
   {
@@ -22264,6 +23626,26 @@
    ]
   },
   {
+   "id": "34139cfdddaf37d8",
+   "title": "Should we listen to disgraced public figures?",
+   "link": "https://unherd.com/2026/11/should-we-listen-to-huw-edwards/?edition=us",
+   "summary_raw": "Explanation is not exoneration",
+   "source": "UnHerd",
+   "side": "conservative_uk",
+   "lang": "en",
+   "published": "2026-11-30T00:02:21+00:00",
+   "collected": "2026-12-05T18:05:27.634944+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Explanation is not exoneration",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
+   ]
+  },
+  {
    "id": "3a2bd0a0dd7184f8",
    "title": "Jennings: Vance and Rubio Should Resign If They're Running in 2028",
    "link": "https://www.breitbart.com/clips/2026/11/29/jennings-vance-and-rubio-should-resign-if-theyre-running-in-2028/",
@@ -26160,2109 +27542,6 @@
      "lon": 24.1
     }
    ]
-  },
-  {
-   "id": "2512ea1901903690",
-   "title": "Over 1,100 Migrants Reach Greek Islands Crete and Gavdos in Two Days",
-   "link": "https://www.breitbart.com/europe/2026/11/28/over-1100-migrants-reach-greek-islands-crete-and-gavdos-in-two-days/",
-   "summary_raw": "<p>More than 1,100 migrants traveling in boats from North Africa have reached the Greek islands of Crete and Gavdos over the past two days, according to coast guard figures.</p>\n<p>The post <a href=\"https://www.breitbart.com/europe/2026/11/28/over-1100-migrants-reach-greek-islands-crete-and-gavdos-in-two-days/\" rel=\"nofollow\">Over 1,100 Migrants Reach Greek Islands Crete and Gavdos in Two Days</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-28T17:54:37+00:00",
-   "collected": "2026-11-28T20:16:02.935004+00:00",
-   "keywords_hit": [
-    "migrant",
-    "gavdos",
-    "coast guard",
-    "greek",
-    "crete"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "More than 1,100 migrants traveling in boats from North Africa have reached the Greek islands of Crete and Gavdos over the past two days, according to coast guard figures. The post Over 1,100 Migrants ",
-   "angle": null,
-   "corroborated_by": [
-    "Kathimerini (EN)"
-   ],
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    },
-    {
-     "name": "Γαύδος",
-     "lat": 34.83,
-     "lon": 24.1
-    }
-   ]
-  },
-  {
-   "id": "fab6086468f51e80",
-   "title": "Συνάντηση Τασούλα – Ερντογάν: Αιχμές του Τούρκου προέδρου για το θέμα της μειονότητας",
-   "link": "https://www.efsyn.gr/politiki/1519718/synantisi-tasoyla-erntogan-prosilosi-ston-dialogo-kai-tin-eiriniki-epilysi-ton-diaforon/",
-   "summary_raw": "Η συνάντηση πραγματοποιήθηκε στο πλαίσιο της τριήμερης προσκυνηματικής επίσκεψης του κ. Τασούλα στην Κωνσταντινούπολη.",
-   "source": "Εφημερίδα των Συντακτών",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T17:49:02+00:00",
-   "collected": "2026-11-28T20:15:59.424760+00:00",
-   "keywords_hit": [
-    "μειονότητα",
-    "ερντογάν"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 5,
-   "turkish_narrative": true,
-   "summary_el": "Η συνάντηση πραγματοποιήθηκε στο πλαίσιο της τριήμερης προσκυνηματικής επίσκεψης του κ. Τασούλα στην Κωνσταντινούπολη.",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "ΕΡΤ News",
-    "Καθημερινή",
-    "Πρώτο Θέμα"
-   ],
-   "locations": [
-    {
-     "name": "Κωνσταντινούπολη",
-     "lat": 41.01,
-     "lon": 28.98
-    }
-   ]
-  },
-  {
-   "id": "d0828af692e359ad",
-   "title": "Mehmet Özdağ yazdı | Antalya’da kaybedilen zirve, Ankara’da kaybedilen 19 yıl",
-   "link": "https://medyascope.tv/2026/11/28/antalyada-kaybedilen-zirve-ankarada-kaybedilen-19-yil/",
-   "summary_raw": "<p>Yazı, COP31’e harcanan 35 milyar lirayı Türkiye’de enerji kimliği olmayan binalar ve yetersiz verimlilik politikalarıyla karşılaştırıyor.</p>\n<p><a href=\"https://medyascope.tv/2026/11/28/antalyada-kaybedilen-zirve-ankarada-kaybedilen-19-yil/\">Mehmet Özdağ yazdı | Antalya’da kaybedilen zirve, Ankara’da kaybedilen 19 yıl</a> <a href=\"https://medyascope.tv\">Medyascope</a></p>",
-   "source": "Medyascope (τουρκική αντιπολίτευση)",
-   "side": "turkish_opposition",
-   "lang": "tr",
-   "published": "2026-11-28T17:46:48+00:00",
-   "collected": "2026-11-29T01:20:31.457964+00:00",
-   "keywords_hit": [
-    "cop31"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Yazı, COP31’e harcanan 35 milyar lirayı Türkiye’de enerji kimliği olmayan binalar ve yetersiz verimlilik politikalarıyla karşılaştırıyor. Mehmet Özdağ yazdı | Antalya’da kaybedilen zirve, Ankara’da ka",
-   "angle": null
-  },
-  {
-   "id": "1aa38e0dcae11035",
-   "title": "UK: Female Police Told to 'Dress Modestly' and Avoid Talking to Men in Muslim Communities",
-   "link": "https://www.breitbart.com/europe/2026/11/28/uk-female-police-told-to-dress-modestly-and-avoid-talking-to-men-in-muslim-communities/",
-   "summary_raw": "<p>Female police officers in Britain have been told to \"dress modestly\" and avoid speaking to members of the opposite sex while dealing with Muslim communities in guidance that has been held up as further evidence of two-tier policing in the UK.</p>\n<p>The post <a href=\"https://www.breitbart.com/europe/2026/11/28/uk-female-police-told-to-dress-modestly-and-avoid-talking-to-men-in-muslim-communities/\" rel=\"nofollow\">UK: Female Police Told to &#8216;Dress Modestly&#8217; and Avoid Talking to Men in Muslim Communities</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-28T17:45:11+00:00",
-   "collected": "2026-11-28T20:16:02.934729+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Female police officers in Britain have been told to \"dress modestly\" and avoid speaking to members of the opposite sex while dealing with Muslim communities in guidance that has been held up as furthe",
-   "angle": null,
-   "corroborated_by": [
-    "UnHerd"
-   ]
-  },
-  {
-   "id": "6b4e2650f474c928",
-   "title": "EU set to delay plug-in hybrid emissions rating update until 2030 - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWlVKTkJrRVR4S194MVVYeUFLNGs1WDIwTVlXVHRNTkYyTFVHcXY0VThlTnlMWkJWX2E1NzVYTVhMbEdIU055UlZoLThZOUgxSnZpVDU0T3BsSkp6YXh5ZHV2V3BFdUtXQ1U0MVZSOFdCaGZBUnVZZ3FyUDlkWmdpQlBwWEY1aGdwdFAzWkVfS21RYjFrT2RNSGFzM0xRN190d0FBQU5mSzhyQmIzTHVTWTlIb2l4NmUzeVk1V1A4MHNXVkp5QTA0?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxOWlVKTkJrRVR4S194MVVYeUFLNGs1WDIwTVlXVHRNTkYyTFVHcXY0VThlTnlMWkJWX2E1NzVYTVhMbEdIU055UlZoLThZOUgxSnZpVDU0T3BsSkp6YXh5ZHV2V3BFdUtXQ1U0MVZSOFdCaGZBUnVZZ3FyUDlkWmdpQlBwWEY1aGdwdFAzWkVfS21RYjFrT2RNSGFzM0xRN190d0FBQU5mSzhyQmIzTHVTWTlIb2l4NmUzeVk1V1A4MHNXVkp5QTA0?oc=5\" target=\"_blank\">EU set to delay plug-in hybrid emissions rating update until 2030</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-   "source": "Reuters Sustainability",
-   "side": "green_intl",
-   "lang": "en",
-   "published": "2026-11-28T17:41:00+00:00",
-   "collected": "2026-11-29T01:20:33.747393+00:00",
-   "keywords_hit": [],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "EU set to delay plug-in hybrid emissions rating update until 2030 Reuters",
-   "angle": null
-  },
-  {
-   "id": "86817dfb4df6f33e",
-   "title": "ΣΥΡΙΖΑ για ανακοίνωση Γεραπετρίτη: «Πότε εντάχθηκαν τα “σπιτάκια ανακύκλωσης” στην ελληνική εξωτερική πολιτική;»",
-   "link": "https://www.efsyn.gr/politiki/1519712/syriza-gia-anakoinosi-gerapetriti-pote-entahthikan-ta-spitakia-anakyklosis-stin-elliniki-exoteriki-politiki/",
-   "summary_raw": "«Ο κ. Γεραπετρίτης συγχέει την προσωπική του υπεράσπιση με την εκπροσώπηση της χώρας», τονίζει ο ΣΥΡΙΖΑ.",
-   "source": "Εφημερίδα των Συντακτών",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T17:34:06+00:00",
-   "collected": "2026-11-28T20:15:59.424858+00:00",
-   "keywords_hit": [
-    "γεραπετρίτης"
-   ],
-   "category": "Διπλωματία",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "«Ο κ. Γεραπετρίτης συγχέει την προσωπική του υπεράσπιση με την εκπροσώπηση της χώρας», τονίζει ο ΣΥΡΙΖΑ.",
-   "angle": null
-  },
-  {
-   "id": "758504c88a44c43b",
-   "title": "Greece retrieves two dead migrants, rescues 41 near Crete - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWdvQy0tbTFzc1NpOThzZHp6T1lkRE9QM0J6QjRHMEx4MkY2cTBJMHowNG9NQlpURE1uRlp3dEo1QVpHLUxWdHhrQkNmTUEwSnI4dEl0YktpOG8zNEJ2OWZScFlNeUNTNlUtTTRTdFRjSkdCYVZhVGNORkZzS21XSHZYUHEwNWc1aXNZY2ZFb2c5QVNwdlhNS2ZNREtJYU0?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWdvQy0tbTFzc1NpOThzZHp6T1lkRE9QM0J6QjRHMEx4MkY2cTBJMHowNG9NQlpURE1uRlp3dEo1QVpHLUxWdHhrQkNmTUEwSnI4dEl0YktpOG8zNEJ2OWZScFlNeUNTNlUtTTRTdFRjSkdCYVZhVGNORkZzS21XSHZYUHEwNWc1aXNZY2ZFb2c5QVNwdlhNS2ZNREtJYU0?oc=5\" target=\"_blank\">Greece retrieves two dead migrants, rescues 41 near Crete</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-   "source": "Reuters World",
-   "side": "international",
-   "lang": "en",
-   "published": "2026-11-28T17:16:28+00:00",
-   "collected": "2026-11-29T01:20:15.366235+00:00",
-   "keywords_hit": [
-    "migrant",
-    "greece",
-    "crete"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Greece retrieves two dead migrants, rescues 41 near Crete Reuters",
-   "angle": null,
-   "corroborated_by": [
-    "Al Jazeera English",
-    "Greek City Times"
-   ],
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    },
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    }
-   ]
-  },
-  {
-   "id": "5fc4b2f7088195ba",
-   "title": "Swiss coalition calls for halt to deportations to Turkey, citing risk of persecution - Turkish Minute",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNjA1THlKRDBnN011a3NJcTlLQ3VTeVdWQ0cxMXZiSXNNQ3dQRmU5QlQxbzlrSmRuanhPaWVMT1o4X2tjcXZIUnJNbjJZRFRjSE85UFRweGF3S0hNdXNPWkR4UFR5WGxPOUJ2VlBZTDdaU0tFMmNUdGJfdVRWTXVGSkRFU2Ftb2ZFVno0dE45R2E1R3IycUFQRXdObE11N3FFU0dtQTN5bVdyYTg2ZVpYVnczbjM0NjNSOVE3QTVqdmEzOEnSAcgBQVVfeXFMTXZCM21rZEtYbHFMUVZBTTdla01ROWd5cUdDWXJvYlV6QW45RmxrMnpCZWVoRjRnNjRrMnlqNEdTeFlhMTFISWk3OEVJX0s4TTctTVkzRnpxZWsxaGg1c3FYWjRIeHFNTnpERVhIZzloemdmUFBNSFY4UUg4LTQyUjdLcm1PZzNaN3R1YjVUWEhMZFhzR3NFNGgtQS1aVE9sYlBodDBZS2YyWEcyVWdNcFlJdjZuc2tVcnpYTTUyMlJTMFNDVW8tLTg?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNjA1THlKRDBnN011a3NJcTlLQ3VTeVdWQ0cxMXZiSXNNQ3dQRmU5QlQxbzlrSmRuanhPaWVMT1o4X2tjcXZIUnJNbjJZRFRjSE85UFRweGF3S0hNdXNPWkR4UFR5WGxPOUJ2VlBZTDdaU0tFMmNUdGJfdVRWTXVGSkRFU2Ftb2ZFVno0dE45R2E1R3IycUFQRXdObE11N3FFU0dtQTN5bVdyYTg2ZVpYVnczbjM0NjNSOVE3QTVqdmEzOEnSAcgBQVVfeXFMTXZCM21rZEtYbHFMUVZBTTdla01ROWd5cUdDWXJvYlV6QW45RmxrMnpCZWVoRjRnNjRrMnlqNEdTeFlhMTFISWk3OEVJX0s4TTctTVkzRnpxZWsxaGg1c3FYWjRIeHFNTnpERVhIZzloemdmUFBNSFY4UUg4LTQyUjdLcm1PZzNaN3R1YjVUWEhMZFhzR3NFNGgtQS1aVE9sYlBodDBZS2YyWEcyVWdNcFlJdjZuc2tVcnpYTTUyMlJTMFNDVW8tLTg?oc=5\" target=\"_blank\">Swiss coalition calls for halt to deportations to Turkey, citing risk of persecution</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Turkish Minute</font>",
-   "source": "Turkish Minute",
-   "side": "turkish_opposition",
-   "lang": "en",
-   "published": "2026-11-28T17:14:23+00:00",
-   "collected": "2026-12-02T12:36:34.447887+00:00",
-   "keywords_hit": [
-    "deportation"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Swiss coalition calls for halt to deportations to Turkey, citing risk of persecution Turkish Minute",
-   "angle": null
-  },
-  {
-   "id": "ba8c7fd381c827d4",
-   "title": "Επίσκεψη Τασούλα στην Τουρκία: Ο διάλογος με τον Ερντογάν και η θερμή υποδοχή στο Φανάρι",
-   "link": "https://www.kathimerini.gr/politics/564620773/episkepsi-tasoyla-stin-toyrkia-o-dialogos-me-ton-erntogan-kai-i-thermi-ypodochi-sto-fanari/",
-   "summary_raw": "Μαθητές των ελληνικών σχολείων της Κωνσταντινούπολης υποδέχθηκαν τον Πρόεδρο της Δημοκρατίας, ο οποίος στη συνέχεια συναντήθηκε με τον Οικουμενικό Πατριάρχη Βαρθολομαίο και τον Πατριάρχη Αλεξανδρείας Θεόδωρο.",
-   "source": "Καθημερινή",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T17:07:50+00:00",
-   "collected": "2026-11-28T20:15:48.054791+00:00",
-   "keywords_hit": [
-    "ερντογάν"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Μαθητές των ελληνικών σχολείων της Κωνσταντινούπολης υποδέχθηκαν τον Πρόεδρο της Δημοκρατίας, ο οποίος στη συνέχεια συναντήθηκε με τον Οικουμενικό Πατριάρχη Βαρθολομαίο και τον Πατριάρχη Αλεξανδρείας ",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "Εφημερίδα των Συντακτών",
-    "Πρώτο Θέμα"
-   ],
-   "locations": [
-    {
-     "name": "Κωνσταντινούπολη",
-     "lat": 41.01,
-     "lon": 28.98
-    }
-   ]
-  },
-  {
-   "id": "7933f0757534c540",
-   "title": "Αυστηρό μήνυμα Μελόνι σε Ζελένσκι μετά τις επιθέσεις σε ρωσικά πλοία στη Βεγγάζη – Επίδειξη ισχύος της Μόσχας με παρουσίαση πυρηνοκίνητου υποβρυχίου",
-   "link": "https://www.ertnews.gr/eidiseis/aystiro-minyma-meloni-se-zelenski-meta-tis-epitheseis-se-rosika-ploia-sti-veggazi-epideiksi-isxyos-tis-mosxas-me-parousiasi-pyrinokinitou-ypovryxiou/",
-   "summary_raw": "<img alt=\"stigmiotypo-othonis-2026-11-28-185717\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"805\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/11/stigmiotypo-othonis-2026-11-28-185717-e1795885086606.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1430\" /><p>Χρειάστηκαν πέντε μέρες από την ουκρανική επίθεση στη Βεγγάζη, μια διπλωματική κρίση στη σχέση με τη Ρώμη και διαδοχικές διαψεύσεις των Ιταλών ότι γνώριζαν, για να τηλεφωνήσει ο Βολοντίμιρ Ζελένσκι στην Τζόρτζια Μελόνι και να πάρει πίσω τη&#160;δήλωση που έκανε στο BBC την Πέμπτη. «Οι δυνάμεις μας δεν επιτίθενται ποτέ, εννοώ, χωρίς κάποιου είδους συντονισμό ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/aystiro-minyma-meloni-se-zelenski-meta-tis-epitheseis-se-rosika-ploia-sti-veggazi-epideiksi-isxyos-tis-mosxas-me-parousiasi-pyrinokinitou-ypovryxiou/\" title=\"Αυστηρό μήνυμα Μελόνι σε Ζελένσκι μετά τις επιθέσεις σε ρωσικά πλοία στη Βεγγάζη &#8211; Επίδειξη ισχύος της Μόσχας με παρουσίαση πυρηνοκίνητου υποβρυχίου\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-11-28T16:58:21+00:00",
-   "collected": "2026-11-28T20:11:44.444278+00:00",
-   "keywords_hit": [
-    "βεγγάζη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Χρειάστηκαν πέντε μέρες από την ουκρανική επίθεση στη Βεγγάζη, μια διπλωματική κρίση στη σχέση με τη Ρώμη και διαδοχικές διαψεύσεις των Ιταλών ότι γνώριζαν, για να τηλεφωνήσει ο Βολοντίμιρ Ζελένσκι στ",
-   "angle": null,
-   "corroborated_by": [
-    "Εφημερίδα των Συντακτών"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "0bab8bbc30da9923",
-   "title": "Texas: Incoming Attorney General Nathan Johnson Refuses to Defend Ten Commandments in Public Schools",
-   "link": "https://www.breitbart.com/education/2026/11/28/texas-incoming-attorney-general-nathan-johnson-refuses-to-defend-ten-commandments-in-public-schools/",
-   "summary_raw": "<p>The incoming Democrat attorney general for Texas said he will not defend the Bible's Ten Commandments being displayed in public school classrooms.</p>\n<p>The post <a href=\"https://www.breitbart.com/education/2026/11/28/texas-incoming-attorney-general-nathan-johnson-refuses-to-defend-ten-commandments-in-public-schools/\" rel=\"nofollow\">Texas: Incoming Attorney General Nathan Johnson Refuses to Defend Ten Commandments in Public Schools</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-28T16:56:11+00:00",
-   "collected": "2026-11-28T20:16:02.932689+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "The incoming Democrat attorney general for Texas said he will not defend the Bible's Ten Commandments being displayed in public school classrooms. The post Texas: Incoming Attorney General Nathan John",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "aa07589c46d43763",
-   "title": "Defense calls Cyprus president as witness in property trial",
-   "link": "https://www.ekathimerini.com/politics/foreign-policy/1322849/defense-calls-cyprus-president-as-witness-in-property-trial/",
-   "summary_raw": "Lawyers for German real estate agent Eva Isabella Kuenzel, accused of usurping Greek Cypriot properties in Turkish-occupied Cyprus, have summoned Cypriot President Nikos Christodoulides as a witness.",
-   "source": "Kathimerini (EN)",
-   "side": "greek_media",
-   "lang": "en",
-   "published": "2026-11-28T16:52:40+00:00",
-   "collected": "2026-11-28T20:11:34.908419+00:00",
-   "keywords_hit": [
-    "christodoulides"
-   ],
-   "category": "Κυπριακό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Lawyers for German real estate agent Eva Isabella Kuenzel, accused of usurping Greek Cypriot properties in Turkish-occupied Cyprus, have summoned Cypriot President Nikos Christodoulides as a witness.",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κύπρος",
-     "lat": 34.9,
-     "lon": 33.2
-    }
-   ]
-  },
-  {
-   "id": "2c4a57e6fe954d67",
-   "title": "Τασούλας – Ερντογάν: Κοινό μήνυμα για διάλογο και ειρηνική επίλυση των διαφορών",
-   "link": "https://www.kathimerini.gr/politics/foreign-policy/564620788/tasoylas-erntogan-koino-minyma-gia-dialogo-kai-eiriniki-epilysi-ton-diaforon/",
-   "summary_raw": "Στον σημαίνοντα ρόλο του Οικουμενικού Πατριαρχείου και στη σημασία των μειονοτήτων ως γεφυρών φιλίας μεταξύ Ελλάδας και Τουρκίας αναφέρθηκε ο Πρόεδρος της Δημοκρατίας, υπογραμμίζοντας την ευθύνη των δύο χωρών για τη σταθερότητα στην περιοχή.",
-   "source": "Καθημερινή",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T16:50:24+00:00",
-   "collected": "2026-11-28T20:15:48.054908+00:00",
-   "keywords_hit": [
-    "ερντογάν"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Στον σημαίνοντα ρόλο του Οικουμενικού Πατριαρχείου και στη σημασία των μειονοτήτων ως γεφυρών φιλίας μεταξύ Ελλάδας και Τουρκίας αναφέρθηκε ο Πρόεδρος της Δημοκρατίας, υπογραμμίζοντας την ευθύνη των δ",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "Εφημερίδα των Συντακτών",
-    "Πρώτο Θέμα"
-   ],
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    }
-   ]
-  },
-  {
-   "id": "1853d446f7812d13",
-   "title": "More than 1,000 migrants rescued today off Crete - Knews, Kathimerini",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNczBtTTBySUstWWlxbjdlTjVJbE16Z1p2a0oxaUhyWjd3bnFvUzlFMGZuc196UHM5Y014cFh3ZjRkMDZHUlRhajlvUU1yMFlBbUdQdUpEYXNSZzZ0Umc2cy1WUzYza0g0TE5RZ1JiVUR0RFZ2aEFIYmZ2ZEJjNGhLLUlvTkFTVVlKT2I5WDFSR3Jhcjg?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxNczBtTTBySUstWWlxbjdlTjVJbE16Z1p2a0oxaUhyWjd3bnFvUzlFMGZuc196UHM5Y014cFh3ZjRkMDZHUlRhajlvUU1yMFlBbUdQdUpEYXNSZzZ0Umc2cy1WUzYza0g0TE5RZ1JiVUR0RFZ2aEFIYmZ2ZEJjNGhLLUlvTkFTVVlKT2I5WDFSR3Jhcjg?oc=5\" target=\"_blank\">More than 1,000 migrants rescued today off Crete</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Knews, Kathimerini</font>",
-   "source": "Kathimerini Cyprus (EN)",
-   "side": "cypriot_media",
-   "lang": "en",
-   "published": "2026-11-28T16:14:00+00:00",
-   "collected": "2026-11-29T17:55:39.455409+00:00",
-   "keywords_hit": [
-    "migrant"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "More than 1,000 migrants rescued today off Crete Knews, Kathimerini",
-   "angle": null,
-   "corroborated_by": [
-    "Anadolu Agency (EN)",
-    "Cyprus Mail",
-    "Kathimerini (EN)"
-   ],
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    }
-   ]
-  },
-  {
-   "id": "7950b888522b264c",
-   "title": "Κλιματική κρίση: Νέα δορυφορικά δεδομένα αποκαλύπτουν πόσο γρήγορα βυθίζονται ορισμένες πόλεις της Αφρικής",
-   "link": "https://www.ertnews.gr/eidiseis/klimatiki-krisi-nea-doryforika-dedomena-apokalyptoun-poso-grigora-vythizontai-orismenes-poleis-tis-afrikis/",
-   "summary_raw": "<img alt=\"ap26181664601922-1\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"799\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/11/ap26181664601922-1.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1200\" /><p>Ορισμένες από τις μεγαλύτερες πόλεις της Αφρικής βυθίζονται με ταχύτερους ρυθμούς από ό,τι εκτιμούσαν μέχρι σήμερα οι επιστήμονες, σύμφωνα με νέα μελέτη. Ερευνητές χρησιμοποίησαν δορυφορικές εικόνες ραντάρ από τους δορυφόρους Sentinel-1 του Ευρωπαϊκού Οργανισμού Διαστήματος (ESA), προκειμένου να χαρτογραφήσουν τις μετακινήσεις του εδάφους κάτω από 20 παράκτιες πόλεις της αφρικανικής ηπείρου.  Διαπιστώθηκε ότι ορισμένες πόλεις, μεταξύ ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/klimatiki-krisi-nea-doryforika-dedomena-apokalyptoun-poso-grigora-vythizontai-orismenes-poleis-tis-afrikis/\" title=\"Κλιματική κρίση: Νέα δορυφορικά δεδομένα αποκαλύπτουν πόσο γρήγορα βυθίζονται ορισμένες πόλεις της Αφρικής \">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-11-28T16:12:21+00:00",
-   "collected": "2026-11-28T20:11:44.445606+00:00",
-   "keywords_hit": [
-    "κλιματικ"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Ορισμένες από τις μεγαλύτερες πόλεις της Αφρικής βυθίζονται με ταχύτερους ρυθμούς από ό,τι εκτιμούσαν μέχρι σήμερα οι επιστήμονες, σύμφωνα με νέα μελέτη. Ερευνητές χρησιμοποίησαν δορυφορικές εικόνες ρ",
-   "angle": null
-  },
-  {
-   "id": "643a51a3a0552d00",
-   "title": "COP31: Οι πλούσιοι ρυπαίνουν, οι φτωχοί πληρώνουν",
-   "link": "https://www.efsyn.gr/periballon/1519469/cop31-oi-ploysioi-rypainoyn-oi-ftohoi-plironoyn/",
-   "summary_raw": "Στη χειρότερη ίσως COP όλων των εποχών οι 195 χώρες που συμμετείχαν είδαν απλώς τις ανισότητες να βαθαίνουν και την υποκρισία να αναπαράγεται.",
-   "source": "Εφημερίδα των Συντακτών",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T16:10:34+00:00",
-   "collected": "2026-11-28T20:15:59.425343+00:00",
-   "keywords_hit": [
-    "cop31"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Στη χειρότερη ίσως COP όλων των εποχών οι 195 χώρες που συμμετείχαν είδαν απλώς τις ανισότητες να βαθαίνουν και την υποκρισία να αναπαράγεται.",
-   "angle": null
-  },
-  {
-   "id": "d3f22bf67d0030e0",
-   "title": "The Russians are coming, the Russians are coming",
-   "link": "https://www.efsyn.gr/stiles/1519455/the-russians-are-coming-the-russians-are-coming/",
-   "summary_raw": "Κοίτα να δεις κάτι πράγματα – τελικά ο Ζελένσκι και οι «πρόθυμοι» προμηθευτές και σύμμαχοί του δεν ανατίναξαν την εβδομάδα που μας πέρασε μόνο τη ρωσική κορβέτα στη Βεγγάζη και το φορτηγό καράβι στη Βαλτική, αλλά και τον επόμενο επταετή προϋπολογισμό της Ευρωπαϊκής Ενωσης!",
-   "source": "Εφημερίδα των Συντακτών",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T16:08:43+00:00",
-   "collected": "2026-11-28T20:15:59.425545+00:00",
-   "keywords_hit": [
-    "βεγγάζη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Κοίτα να δεις κάτι πράγματα – τελικά ο Ζελένσκι και οι «πρόθυμοι» προμηθευτές και σύμμαχοί του δεν ανατίναξαν την εβδομάδα που μας πέρασε μόνο τη ρωσική κορβέτα στη Βεγγάζη και το φορτηγό καράβι στη Β",
-   "angle": null,
-   "corroborated_by": [
-    "ΕΡΤ News"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "3b184a7038fdb0a6",
-   "title": "Επίσκεψη Τασούλα στην Κωνσταντινούπολη: Ολοκληρώθηκε η συνάντηση με Ερντογάν – Στο Πατριαρχείο για τη θρονική εορτή",
-   "link": "https://www.efsyn.gr/politiki/1519685/episkepsi-tasoyla-stin-konstantinoypoli-oloklirothike-i-synantisi-me-erntogan-sto-patriarheio-gia-ti-throniki-eorti/",
-   "summary_raw": "Μετά το πέρας της συνάντησης των δύο Προέδρων δεν έγιναν δηλώσεις προς τον Τύπο.",
-   "source": "Εφημερίδα των Συντακτών",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T16:06:23+00:00",
-   "collected": "2026-11-28T20:15:59.425814+00:00",
-   "keywords_hit": [
-    "ερντογάν"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Μετά το πέρας της συνάντησης των δύο Προέδρων δεν έγιναν δηλώσεις προς τον Τύπο.",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "ΕΡΤ News",
-    "Καθημερινή",
-    "Πρώτο Θέμα"
-   ],
-   "locations": [
-    {
-     "name": "Κωνσταντινούπολη",
-     "lat": 41.01,
-     "lon": 28.98
-    }
-   ]
-  },
-  {
-   "id": "521349a78722e376",
-   "title": "Zelensky on U.S. Bases in Ukraine",
-   "link": "https://www.osint613.com/post/zelensky-on-us-bases-in-ukraine-29436",
-   "summary_raw": "Zelensky on U.S. bases in Ukraine:\n\nThe Americans told us, \"We are not sure that bases can be there,\" because it's about NATO.\n\nIn the Middle East, they are also not in NATO, but you have bases, Patriots, defense systems, and soldiers there.\n\nI'm not sure that when they built their bases, they asked the Iranians whether they could build their bases or not.\n\nSo it's up to the United States whether they want to or not.",
-   "source": "OSINT613",
-   "side": "osint_middle_east",
-   "lang": "en",
-   "published": "2026-11-28T16:04:06+00:00",
-   "collected": "2026-11-29T01:20:52.259454+00:00",
-   "keywords_hit": [
-    "patriot"
-   ],
-   "category": "Διπλωματία",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Zelensky on U.S. bases in Ukraine: The Americans told us, \"We are not sure that bases can be there,\" because it's about NATO. In the Middle East, they are also not in NATO, but you have bases, Patriot",
-   "angle": null
-  },
-  {
-   "id": "a36889932682e932",
-   "title": "President Erdogan, Greek counterpart discuss bilateral ties in Istanbul - TRT World",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4dHVIVFNjWjZmZTNOcFpqQ001OGdRRWFLUTBxSXk4cjZBYlNWVlV4MlRJbEQ2Y0UzVVlzZjU5REJ2YW85RFdhQUlvN2F1d0JBMGVBMDI3OXM?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4dHVIVFNjWjZmZTNOcFpqQ001OGdRRWFLUTBxSXk4cjZBYlNWVlV4MlRJbEQ2Y0UzVVlzZjU5REJ2YW85RFdhQUlvN2F1d0JBMGVBMDI3OXM?oc=5\" target=\"_blank\">President Erdogan, Greek counterpart discuss bilateral ties in Istanbul</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TRT World</font>",
-   "source": "TRT World",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-11-28T16:02:29+00:00",
-   "collected": "2026-11-29T01:20:04.197930+00:00",
-   "keywords_hit": [
-    "erdogan",
-    "greek"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "President Erdogan, Greek counterpart discuss bilateral ties in Istanbul TRT World",
-   "angle": null,
-   "corroborated_by": [
-    "Greek City Times"
-   ],
-   "locations": [
-    {
-     "name": "Κωνσταντινούπολη",
-     "lat": 41.01,
-     "lon": 28.98
-    }
-   ]
-  },
-  {
-   "id": "035c1668d39a8ece",
-   "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-   "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-   "summary_raw": "<p>As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options</p><p>The small plots of farmland in Caparrosa, an Indigenous Maya Ch’orti’ village in eastern Guatemala, are bone dry. It’s mid-June, and the rainy season should have started a month and a half ago, but it’s barely rained at all. The maize is just a few inches tall, and some plots are completely bare.</p><p>Lidia Molina is nursing her two-and-a-half-year-old daughter, Karla, sitting on a dusty step next to skinny dogs and chickens. “We haven’t planted our maize yet; it’s too dry,” Molina, 30, said. “We’re hoping it will rain soon, or else we’ll have to make do with whatever my husband sends us.” She is thin and her daughter weighs only 19lb (8.5kg), more typical for a nine-month-old.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown\">Continue reading...</a>",
-   "source": "Guardian Environment",
-   "side": "green_intl",
-   "lang": "en",
-   "published": "2026-11-28T16:00:44+00:00",
-   "collected": "2026-11-30T09:54:54.537656+00:00",
-   "keywords_hit": [
-    "migrant",
-    "deportation",
-    "climate"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an Indigenous Maya",
-   "angle": null
-  },
-  {
-   "id": "535ff75246cffc75",
-   "title": "Türkiye, Greece have significant potential for cooperation in all areas: Turkish president",
-   "link": "https://www.aa.com.tr/en/politics/turkiye-greece-have-significant-potential-for-cooperation-in-all-areas-turkish-president/4141557",
-   "summary_raw": "Aegean, Eastern Mediterranean should become regions of stability, prosperity, President Recep Tayyip Erdogan tells Greek counterpart Konstantinos Tasoulas",
-   "source": "Anadolu Agency (EN)",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-11-28T15:59:50+00:00",
-   "collected": "2026-11-28T20:11:20.543719+00:00",
-   "keywords_hit": [
-    "aegean",
-    "erdogan",
-    "greece",
-    "greek"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 5,
-   "turkish_narrative": true,
-   "summary_el": "Aegean, Eastern Mediterranean should become regions of stability, prosperity, President Recep Tayyip Erdogan tells Greek counterpart Konstantinos Tasoulas",
-   "angle": null,
-   "corroborated_by": [
-    "Kathimerini (EN)"
-   ],
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    },
-    {
-     "name": "Αιγαίο",
-     "lat": 39.0,
-     "lon": 25.5
-    },
-    {
-     "name": "Ανατολική Μεσόγειος",
-     "lat": 34.0,
-     "lon": 30.0
-    }
-   ]
-  },
-  {
-   "id": "b5e4a68f64a34919",
-   "title": "Ο Ερντογάν για Αιγαίο και μειονότητες μετά τη συνάντηση με Τασούλα - slpress.gr",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTBIcWY3aTdiQkVJUTJLTTJUYm5SMktkYU9fUzB6QUUwUjQySVBhTWRWMlNGYTlmcTBzVHNNemx6TWRLbTE2MEpEZFpPbFo4My1KOFdqSV9WLXhLV1BUMzljWWJrUmt2SWw1am83UXp5ZGJDd2E4REw1b0FScG1teWNnMnVza3BBTmU5MHZhbTZldTRoTGdUM1d0azBXZFpHMU5KUXNHZnhoekN5M3fSAbMBQVVfeXFMTXduYzY1VC1QTDdWVU0zMEhaN2I0MWs1VTlQWUp5OXZHWkdkaHI1VXhyajU1RklYZ2tqTnExbUM5eFZVWFQxazhSQ2dvdlpKeXE1TWJqcFBwandmWnNPSXkwVl9tMXRQRFVrUDFMUEdvUlFna0l3LXdkN3hraVo4VlBIVTFSeTItSnplNkhvWEpUdnlJV3pVRk1wUG96VGNpUVBjSkVZVV9ZNE5KamNIdllrTzg?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxPNTBIcWY3aTdiQkVJUTJLTTJUYm5SMktkYU9fUzB6QUUwUjQySVBhTWRWMlNGYTlmcTBzVHNNemx6TWRLbTE2MEpEZFpPbFo4My1KOFdqSV9WLXhLV1BUMzljWWJrUmt2SWw1am83UXp5ZGJDd2E4REw1b0FScG1teWNnMnVza3BBTmU5MHZhbTZldTRoTGdUM1d0azBXZFpHMU5KUXNHZnhoekN5M3fSAbMBQVVfeXFMTXduYzY1VC1QTDdWVU0zMEhaN2I0MWs1VTlQWUp5OXZHWkdkaHI1VXhyajU1RklYZ2tqTnExbUM5eFZVWFQxazhSQ2dvdlpKeXE1TWJqcFBwandmWnNPSXkwVl9tMXRQRFVrUDFMUEdvUlFna0l3LXdkN3hraVo4VlBIVTFSeTItSnplNkhvWEpUdnlJV3pVRk1wUG96VGNpUVBjSkVZVV9ZNE5KamNIdllrTzg?oc=5\" target=\"_blank\">Ο Ερντογάν για Αιγαίο και μειονότητες μετά τη συνάντηση με Τασούλα</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">slpress.gr</font>",
-   "source": "SLpress",
-   "side": "greek_analysis",
-   "lang": "el",
-   "published": "2026-11-28T15:56:47+00:00",
-   "collected": "2026-11-29T01:20:24.650921+00:00",
-   "keywords_hit": [
-    "αιγαίο",
-    "ερντογάν"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 5,
-   "turkish_narrative": true,
-   "summary_el": "Ο Ερντογάν για Αιγαίο και μειονότητες μετά τη συνάντηση με Τασούλα slpress.gr",
-   "angle": null,
-   "corroborated_by": [
-    "Newsbomb"
-   ],
-   "locations": [
-    {
-     "name": "Αιγαίο",
-     "lat": 39.0,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "6b8fa3ea34eb01eb",
-   "title": "Aegean, positive agenda discussed in Erdogan-Tassoulas meeting",
-   "link": "https://www.ekathimerini.com/politics/foreign-policy/1322884/aegean-positive-agenda-discussed-in-erdogan-tassoulas-meeting/",
-   "summary_raw": "Turkish President Recep Tayyip Erdogan and Greek President Konstantinos Tassoulas discussed Greek-Turkish relations and the need to maintain stability in the Aegean and the Eastern Mediterranean during a meeting in Istanbul on Saturday, the Turkish presidency said in a press release.",
-   "source": "Kathimerini (EN)",
-   "side": "greek_media",
-   "lang": "en",
-   "published": "2026-11-28T15:45:33+00:00",
-   "collected": "2026-11-28T20:11:34.908915+00:00",
-   "keywords_hit": [
-    "aegean",
-    "erdogan"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Turkish President Recep Tayyip Erdogan and Greek President Konstantinos Tassoulas discussed Greek-Turkish relations and the need to maintain stability in the Aegean and the Eastern Mediterranean durin",
-   "angle": null,
-   "corroborated_by": [
-    "Anadolu Agency (EN)"
-   ],
-   "locations": [
-    {
-     "name": "Κωνσταντινούπολη",
-     "lat": 41.01,
-     "lon": 28.98
-    },
-    {
-     "name": "Αιγαίο",
-     "lat": 39.0,
-     "lon": 25.5
-    },
-    {
-     "name": "Ανατολική Μεσόγειος",
-     "lat": 34.0,
-     "lon": 30.0
-    }
-   ]
-  },
-  {
-   "id": "014003e16a565851",
-   "title": "Εκτός ορίων το μεταναστευτικό στο Ηράκλειο: Προς τους 2.000 οι μετανάστες στο λιμάνι - Ατελείωτες οι αφίξεις! - NeaKriti",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamFlRk1Sb0VRR1VIZ0MyVWpndHhXdFI0dV9SOFAtNG9oXzRMNy1abW9LNlhpeGl0OVRoU2NVTEo2aC1BMFM1cmpQYWRvQnpDR1dzanN2Y2tDWVY4TXMyV0xCc1BTalZrNmk3emhTOE4tTkJwTHBfRk1JTC13eHByS3dCeHhTbDVDbEtFTWZBWWxtOGMwYWNRbWU5MVhUSEZJV2oyUkxPUEJ5YmxYWnZLVTlrdUl2amZzdUdr0gHAAUFVX3lxTE9GVEdPeGc0MEU0UWF2d0E4a1VCX3dNTmdYUFhHdWw5clg5anJuXzFqREY4eUFSRXdPYi1LS3FuMnpHdkhybEVRczY0UzNWb2RETUduRU81bTdGSlc4WDFJNW1FYWQ2Y1Y5bFo1SFFfd3JMcWJDa0k4QU5DaHFRbXVIX0xnZXFsRmtPLVNKS3BEYUdZQWs5cDlLVGdCSFB5Q2F5MEc0MnZzZEpaTjVjQTE2YmNVdTJiXzMyWF9zWl95Nw?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNamFlRk1Sb0VRR1VIZ0MyVWpndHhXdFI0dV9SOFAtNG9oXzRMNy1abW9LNlhpeGl0OVRoU2NVTEo2aC1BMFM1cmpQYWRvQnpDR1dzanN2Y2tDWVY4TXMyV0xCc1BTalZrNmk3emhTOE4tTkJwTHBfRk1JTC13eHByS3dCeHhTbDVDbEtFTWZBWWxtOGMwYWNRbWU5MVhUSEZJV2oyUkxPUEJ5YmxYWnZLVTlrdUl2amZzdUdr0gHAAUFVX3lxTE9GVEdPeGc0MEU0UWF2d0E4a1VCX3dNTmdYUFhHdWw5clg5anJuXzFqREY4eUFSRXdPYi1LS3FuMnpHdkhybEVRczY0UzNWb2RETUduRU81bTdGSlc4WDFJNW1FYWQ2Y1Y5bFo1SFFfd3JMcWJDa0k4QU5DaHFRbXVIX0xnZXFsRmtPLVNKS3BEYUdZQWs5cDlLVGdCSFB5Q2F5MEc0MnZzZEpaTjVjQTE2YmNVdTJiXzMyWF9zWl95Nw?oc=5\" target=\"_blank\">Εκτός ορίων το μεταναστευτικό στο Ηράκλειο: Προς τους 2.000 οι μετανάστες στο λιμάνι - Ατελείωτες οι αφίξεις!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NeaKriti</font>",
-   "source": "Nea Kriti",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-11-28T15:44:19+00:00",
-   "collected": "2026-11-29T01:20:41.710924+00:00",
-   "keywords_hit": [
-    "μεταναστ",
-    "αφίξεις"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Εκτός ορίων το μεταναστευτικό στο Ηράκλειο: Προς τους 2.000 οι μετανάστες στο λιμάνι - Ατελείωτες οι αφίξεις! NeaKriti",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    }
-   ]
-  },
-  {
-   "id": "0fae2de25b843f1c",
-   "title": "Κακοκαιρία: Έξι περιφέρειες σε κατάσταση Red Code, άνεμοι έως 10 μποφόρ – Πρόγνωση από την Αναστασία Τυράσκη",
-   "link": "https://www.ertnews.gr/eidiseis/kakokairia-eksi-perifereies-se-katastasi-red-code-anemoi-eos-10-mpofor-prognosi-apo-tin-anastasia-tyraski/",
-   "summary_raw": "<img alt=\"930873251-2224705601798562-4065951756389051930-n\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"859\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/11/930873251-2224705601798562-4065951756389051930-n.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1152\" /><p>Σύμφωνα με το Έκτακτο Δελτίο Επικίνδυνων Καιρικών Φαινομένων της Εθνικής Μετεωρολογικής Υπηρεσίας (ΕΜΥ) και ύστερα από τη συνεδρίαση της Επιτροπής Εκτίμησης Κινδύνου του υπουργείου Κλιματικής Κρίσης και Πολιτικής Προστασίας, σε κατάσταση κινητοποίησης (Red Code) βρίσκονται σήμερα, Σάββατο, οι Περιφέρειες Ιονίων Νήσων, Ηπείρου και Δυτικής Ελλάδας, ενώ για την Κυριακή σε αντίστοιχη κατάσταση τίθενται οι Περιφέρειες ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/kakokairia-eksi-perifereies-se-katastasi-red-code-anemoi-eos-10-mpofor-prognosi-apo-tin-anastasia-tyraski/\" title=\"Κακοκαιρία: Έξι περιφέρειες σε κατάσταση Red Code, άνεμοι έως 10 μποφόρ &#8211; Πρόγνωση από την Αναστασία Τυράσκη\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-11-28T15:36:22+00:00",
-   "collected": "2026-11-28T20:11:44.446753+00:00",
-   "keywords_hit": [
-    "κλιματικ"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Σύμφωνα με το Έκτακτο Δελτίο Επικίνδυνων Καιρικών Φαινομένων της Εθνικής Μετεωρολογικής Υπηρεσίας (ΕΜΥ) και ύστερα από τη συνεδρίαση της Επιτροπής Εκτίμησης Κινδύνου του υπουργείου Κλιματικής Κρίσης κ",
-   "angle": null
-  },
-  {
-   "id": "d5a4ec4f1ef1361a",
-   "title": "Μπαράζ αφίξεων μεταναστών στην Κρήτη – Τραγωδία με δύο νεκρούς στη Γαύδο [βίντεο]",
-   "link": "https://www.efsyn.gr/ellada/1519673/mparaz-afixeon-metanaston-stin-kriti-tragodia-me-dyo-nekroys-sti-gaydo-vinteo/",
-   "summary_raw": "Σύμφωνα με το Λιμενικό, 1.149 άνθρωποι έφτασαν στα ανοιχτά της Κρήτης από τα ξημερώματα του Σαββάτου.",
-   "source": "Εφημερίδα των Συντακτών",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T15:32:02+00:00",
-   "collected": "2026-11-28T20:15:59.425990+00:00",
-   "keywords_hit": [
-    "μεταναστ",
-    "λιμενικ"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Σύμφωνα με το Λιμενικό, 1.149 άνθρωποι έφτασαν στα ανοιχτά της Κρήτης από τα ξημερώματα του Σαββάτου.",
-   "angle": null,
-   "corroborated_by": [
-    "in.gr",
-    "Καθημερινή",
-    "Πενταπόσταγμα",
-    "Τα Νέα"
-   ],
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    },
-    {
-     "name": "Γαύδος",
-     "lat": 34.83,
-     "lon": 24.1
-    }
-   ]
-  },
-  {
-   "id": "b71e248b69ba17ad",
-   "title": "Ο Κωνσταντίνος Τασούλας συναντήθηκε με τον Ερντογάν στην Κωνσταντινούπολη – Συζήτησαν για τις διμερείς σχέσεις",
-   "link": "https://www.onalert.gr/ellinotourkika/o-konstantinos-tasoulas-synantithike-me-ton-erntogan-stin-konstantinoupoli-syzitisan-gia-tis-dimereis-sxeseis/836689/",
-   "summary_raw": "Είναι πρώτη επίσημη διμερή επαφή εν ενεργεία Προέδρου της Ελληνικής Δημοκρατίας με Τούρκο ομόλογο από τη Μεταπολίτευση",
-   "source": "OnAlert",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-11-28T15:31:11+00:00",
-   "collected": "2026-11-28T20:11:53.300317+00:00",
-   "keywords_hit": [
-    "ερντογάν"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Είναι πρώτη επίσημη διμερή επαφή εν ενεργεία Προέδρου της Ελληνικής Δημοκρατίας με Τούρκο ομόλογο από τη Μεταπολίτευση",
-   "angle": null,
-   "corroborated_by": [
-    "ΕΡΤ News",
-    "Εφημερίδα των Συντακτών",
-    "Καθημερινή",
-    "Πρώτο Θέμα"
-   ],
-   "locations": [
-    {
-     "name": "Κωνσταντινούπολη",
-     "lat": 41.01,
-     "lon": 28.98
-    }
-   ]
-  },
-  {
-   "id": "3fd8ce5e8d7dfb67",
-   "title": "Κωνσταντινούπολη: Συνάντηση Τασούλα-Ερντογάν στο Ντολμαμπαχτσέ – Στο επίκεντρο οι διμερείς σχέσεις και οι περιφερειακές εξελίξεις",
-   "link": "https://www.ertnews.gr/eidiseis/konstantinoupoli-synantisi-tasoula-erntogan-sto-ntolmampaxtse-sto-epikentro-oi-dimereis-sxeseis-kai-oi-perifereiakes-ekselikseis/",
-   "summary_raw": "<img alt=\"ΣΥΝΑΝΤΗΣΗ ΤΟΥ ΠΡΟΕΔΡΟΥ ΤΗΣ ΔΗΜΟΚΡΑΤΙΑΣ ΚΩΝΣΤΑΝΤΙΝΟΥ ΤΑΣΟΥΛΑ ΜΕ ΤΟΝ ΠΡΟΕΔΡΟ ΤΗΣ ΔΗΜΟΚΡΑΤΙΑΣ ΤΗΣ ΤΟΥΡΚΙΑΣ ΡΕΤΖΕΠ ΤΑΓΙΠ ΕΡΝΤΟΓΑΝ (ΘΟΔΩΡΗΣ ΜΑΝΩΛΟΠΟΥΛΟΣ/Γ.Τ ΠΡΟΕΔΡΙΑ ΔΗΜΟΚΡΑΤΙΑΣ/EUROKINISSI)\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1707\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/11/tasoulas-erdogan-konstantinoupoli-scaled.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"2560\" /><p>Τριήμερη προσκυνηματική επίσκεψη στην Κωνσταντινούπολη πραγματοποιεί ο Πρόεδρος της Δημοκρατίας, Κωνσταντίνος Τασούλας, ο οποίος συναντήθηκε το Σάββατο (28/11), με τον Τούρκο Πρόεδρο, Ρετζέπ Ταγίπ Ερντογάν, πριν μεταβεί στο Οικουμενικό Πατριαρχείο. Η συνάντηση, η οποία πραγματοποιήθηκε στο προεδρικό γραφείο Ντολμαμπαχτσέ στην Κωνσταντινούπολη, άρχισε στις 16.00 ώρα Ελλάδας με καθυστέρηση μίας περίπου ώρας και διήρκεσε περίπου 35 ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/konstantinoupoli-synantisi-tasoula-erntogan-sto-ntolmampaxtse-sto-epikentro-oi-dimereis-sxeseis-kai-oi-perifereiakes-ekselikseis/\" title=\"Κωνσταντινούπολη: Συνάντηση Τασούλα-Ερντογάν στο Ντολμαμπαχτσέ &#8211; Στο επίκεντρο οι διμερείς σχέσεις και οι περιφερειακές εξελίξε",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-11-28T15:29:39+00:00",
-   "collected": "2026-11-28T20:11:44.447408+00:00",
-   "keywords_hit": [
-    "erdogan",
-    "ερντογάν"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Τριήμερη προσκυνηματική επίσκεψη στην Κωνσταντινούπολη πραγματοποιεί ο Πρόεδρος της Δημοκρατίας, Κωνσταντίνος Τασούλας, ο οποίος συναντήθηκε το Σάββατο (28/11), με τον Τούρκο Πρόεδρο, Ρετζέπ Ταγίπ Ερν",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "Εφημερίδα των Συντακτών",
-    "Καθημερινή"
-   ],
-   "locations": [
-    {
-     "name": "Κωνσταντινούπολη",
-     "lat": 41.01,
-     "lon": 28.98
-    }
-   ]
-  },
-  {
-   "id": "27a8769622be561d",
-   "title": "Συνάντηση Τασούλα – Ερντογάν: Στο επίκεντρο το Αιγαίο, μήνυμα για θετική ατζέντα",
-   "link": "https://www.kathimerini.gr/politics/foreign-policy/564620713/synantisi-tasoyla-erntogan-sto-epikentro-to-aigaio-minyma-gia-thetiki-atzenta/",
-   "summary_raw": "Ο Τούρκος πρόεδρος αναφέρθηκε στη θετική δυναμική των ελληνοτουρκικών σχέσεων, υπογραμμίζοντας την ανάγκη να αποτελέσουν το Αιγαίο και η Ανατολική Μεσόγειος χώρο ειρήνης, σταθερότητας και ευημερίας.",
-   "source": "Καθημερινή",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T15:24:35+00:00",
-   "collected": "2026-11-28T20:15:48.055704+00:00",
-   "keywords_hit": [
-    "αιγαίο",
-    "ερντογάν"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Ο Τούρκος πρόεδρος αναφέρθηκε στη θετική δυναμική των ελληνοτουρκικών σχέσεων, υπογραμμίζοντας την ανάγκη να αποτελέσουν το Αιγαίο και η Ανατολική Μεσόγειος χώρο ειρήνης, σταθερότητας και ευημερίας.",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "ΕΡΤ News",
-    "Εφημερίδα των Συντακτών",
-    "Πρώτο Θέμα"
-   ],
-   "locations": [
-    {
-     "name": "Αιγαίο",
-     "lat": 39.0,
-     "lon": 25.5
-    },
-    {
-     "name": "Ανατολική Μεσόγειος",
-     "lat": 34.0,
-     "lon": 30.0
-    }
-   ]
-  },
-  {
-   "id": "5363f583e7849226",
-   "title": "Turkish, Greek presidents' meeting concludes in Istanbul",
-   "link": "https://www.aa.com.tr/en/politics/turkish-greek-presidents-meeting-concludes-in-istanbul/4141505",
-   "summary_raw": "Closed-door meeting at Dolmabahce Presidential Office lasts approximately 35 minutes",
-   "source": "Anadolu Agency (EN)",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-11-28T15:12:01+00:00",
-   "collected": "2026-11-28T20:11:20.544028+00:00",
-   "keywords_hit": [
-    "greek"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Closed-door meeting at Dolmabahce Presidential Office lasts approximately 35 minutes",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κωνσταντινούπολη",
-     "lat": 41.01,
-     "lon": 28.98
-    }
-   ]
-  },
-  {
-   "id": "fea0bb37a475deb1",
-   "title": "Με ευχές για «Αιγαίο, θάλασσα ειρήνης» και αιχμές για το μειονοτικό και τα ισραηλινά όπλα υποδέχθηκε ο Ερντογάν τον Τασούλα στο Ντολμά Μπαχτσέ, βίντεο και φωτογραφίες",
-   "link": "https://www.protothema.gr/politics/article/1918590/eftase-sto-dolmabahtse-o-tasoulas-deite-tis-protes-fotografies-apo-to-tet-a-tet-me-ton-erdogan/?utm_source=rss",
-   "summary_raw": "Σύμφωνα με πληροφορίες, ο Τούρκος πρόεδρος υποστήριξε ότι δεν πρέπει να έρθουν ισραηλινά όπλα στην περιοχή - Έστειλε χαιρετισμούς στον Κυριάκο Μητσοτάκη ο Ερντογάν - Τι ειπώθηκε για το Πατριαρχείο, τις μειονότητες και τον διάλογο Αθήνας - Άγκυρας",
-   "source": "Πρώτο Θέμα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T15:12:00+00:00",
-   "collected": "2026-11-28T20:15:46.991106+00:00",
-   "keywords_hit": [
-    "αιγαίο",
-    "ερντογάν"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 5,
-   "turkish_narrative": true,
-   "summary_el": "Σύμφωνα με πληροφορίες, ο Τούρκος πρόεδρος υποστήριξε ότι δεν πρέπει να έρθουν ισραηλινά όπλα στην περιοχή - Έστειλε χαιρετισμούς στον Κυριάκο Μητσοτάκη ο Ερντογάν - Τι ειπώθηκε για το Πατριαρχείο, τι",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "Εφημερίδα των Συντακτών",
-    "Καθημερινή"
-   ],
-   "locations": [
-    {
-     "name": "Αθήνα",
-     "lat": 37.98,
-     "lon": 23.73
-    },
-    {
-     "name": "Άγκυρα",
-     "lat": 39.93,
-     "lon": 32.86
-    },
-    {
-     "name": "Αιγαίο",
-     "lat": 39.0,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "d5df27a4035ea70d",
-   "title": "Menfi notifies African Union chairperson of postponing Africa-Turkey summit in Tripoli - The Libya Observer",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmJjR2VvWFVISjFwa1M1WUJNUkxWTXNZNXY4cGV6cnBqcVZIc3RHZzN1akwxTzVUdjdONTU0NEpnZEg4WVRja0NjMDlIT29nY2UyUmtxSk1KRUdZeXg1dXVYR0JoTU80UW03dENQSWlTaTJmTlhteGhEZ1lYbGNsd3BpaFdBT2hXNENIWHR5Wmo0TFNxenk4M3k4UVhwR3d3Q0I5Y1F2RHRWWVJ4dDdF?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmJjR2VvWFVISjFwa1M1WUJNUkxWTXNZNXY4cGV6cnBqcVZIc3RHZzN1akwxTzVUdjdONTU0NEpnZEg4WVRja0NjMDlIT29nY2UyUmtxSk1KRUdZeXg1dXVYR0JoTU80UW03dENQSWlTaTJmTlhteGhEZ1lYbGNsd3BpaFdBT2hXNENIWHR5Wmo0TFNxenk4M3k4UVhwR3d3Q0I5Y1F2RHRWWVJ4dDdF?oc=5\" target=\"_blank\">Menfi notifies African Union chairperson of postponing Africa-Turkey summit in Tripoli</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Libya Observer</font>",
-   "source": "Libya Observer",
-   "side": "north_africa",
-   "lang": "en",
-   "published": "2026-11-28T14:53:53+00:00",
-   "collected": "2026-11-29T01:20:21.606040+00:00",
-   "keywords_hit": [
-    "libya",
-    "tripoli"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Menfi notifies African Union chairperson of postponing Africa-Turkey summit in Tripoli The Libya Observer",
-   "angle": null,
-   "corroborated_by": [
-    "Libya Review"
-   ],
-   "locations": [
-    {
-     "name": "Τρίπολη",
-     "lat": 32.89,
-     "lon": 13.19
-    }
-   ]
-  },
-  {
-   "id": "98b6902c46dbcd4b",
-   "title": "First Heavy Equipment Ship From China Arrives At Libya’s Benghazi Port",
-   "link": "https://libyareview.com/70029/first-heavy-equipment-ship-from-china-arrives-at-libyas-benghazi-port/",
-   "summary_raw": "<p>Benghazi&#8217;s Julyana Free Zone Port has received its first heavy equipment vessel under a new direct shipping route with China, marking a further step in efforts to expand Libya&#8217;s maritime trade and establish the port as a regional shipping hub. The vessel, Capricorn Honor, arrived directly from China on Saturday, 28 November 2026, carrying heavy [&#8230;]</p>\n<p>The post <a href=\"https://libyareview.com/70029/first-heavy-equipment-ship-from-china-arrives-at-libyas-benghazi-port/\">First Heavy Equipment Ship From China Arrives At Libya&#8217;s Benghazi Port</a> appeared first on <a href=\"https://libyareview.com\">LibyaReview</a>.</p>",
-   "source": "Libya Review",
-   "side": "north_africa",
-   "lang": "en",
-   "published": "2026-11-28T14:52:03+00:00",
-   "collected": "2026-11-28T20:12:45.888439+00:00",
-   "keywords_hit": [
-    "libya",
-    "benghazi"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Benghazi’s Julyana Free Zone Port has received its first heavy equipment vessel under a new direct shipping route with China, marking a further step in efforts to expand Libya’s maritime trade and est",
-   "angle": null,
-   "corroborated_by": [
-    "The War Zone"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "9ce6b1a0d98c8668",
-   "title": "Gökyüzünde Yeni Çağ: Bayraktar KIZILELMA’nın Bilinmeyenleri",
-   "link": "https://www.savunmasanayist.com/gokyuzunde-yeni-cag-bayraktar-kizilelmanin-bilinmeyenleri/",
-   "summary_raw": "<p>Türkiye&#8217;nin ilk insansız savaş uçağı Bayraktar KIZILELMA, kabul testlerini tamamlayarak dünya havacılık tarihinde operasyonel olarak envantere giren ilk insansız savaş uçağı oldu.  BAYKAR tarafından tamamen öz kaynaklarla milli ve özgün olarak geliştirilen Bayraktar KIZILELMA, 19 Kasım 2026 itibarıyla ilk etapta 3 uçağın güvenlik güçlerine teslim edilmesiyle tarihi bir eşiği geride bıraktı. Geliştirme ve test sürecinde 600&#8217;e &#8230;</p>\n<p>The post <a href=\"https://www.savunmasanayist.com/gokyuzunde-yeni-cag-bayraktar-kizilelmanin-bilinmeyenleri/\" rel=\"nofollow\">Gökyüzünde Yeni Çağ: Bayraktar KIZILELMA&#8217;nın Bilinmeyenleri</a> first appeared on <a href=\"https://www.savunmasanayist.com\" rel=\"nofollow\">SavunmaSanayiST</a>.</p>",
-   "source": "SavunmaSanayiST",
-   "side": "turkish_defense",
-   "lang": "tr",
-   "published": "2026-11-28T14:37:48+00:00",
-   "collected": "2026-11-28T20:13:07.723588+00:00",
-   "keywords_hit": [
-    "bayraktar",
-    "kizilelma"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": true,
-   "summary_el": "Türkiye’nin ilk insansız savaş uçağı Bayraktar KIZILELMA, kabul testlerini tamamlayarak dünya havacılık tarihinde operasyonel olarak envantere giren ilk insansız savaş uçağı oldu. BAYKAR tarafından ta",
-   "angle": null
-  },
-  {
-   "id": "5765cb63e691ae9f",
-   "title": "Γαύδος: Δύο μετανάστες νεκροί – Σε εξέλιξη νέα επιχείρηση διάσωσης",
-   "link": "https://www.kathimerini.gr/society/564620665/gaydos-dyo-metanastes-nekroi-se-exelixi-nea-epicheirisi-diasosis/",
-   "summary_raw": "Δύο άτομα χωρίς τις αισθήσεις τους και τέσσερις που χρήζουν νοσοκομειακής περίθαλψης είναι ο απολογισμός επιχείρησης απεγκλωβισμού συνολικά 43 αλλοδαπών από τη βραχώδη περιοχή «Αμπελος» της Γαύδου, σύμφωνα με το Λιμενικό Σώμα-Ελληνική Ακτοφυλακή. Η επιχείρηση πραγματοποιήθηκε διά θαλάσσης, υπό τον συντονισμό του Κέντρου Επιχειρήσεων του Λιμενικού Σώματος, με τη συμμετοχή σκάφους της Frontex και τη […]",
-   "source": "Καθημερινή",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T14:36:20+00:00",
-   "collected": "2026-11-28T20:15:48.056153+00:00",
-   "keywords_hit": [
-    "frontex",
-    "γαύδος",
-    "λιμενικ"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Δύο άτομα χωρίς τις αισθήσεις τους και τέσσερις που χρήζουν νοσοκομειακής περίθαλψης είναι ο απολογισμός επιχείρησης απεγκλωβισμού συνολικά 43 αλλοδαπών από τη βραχώδη περιοχή «Αμπελος» της Γαύδου, σύ",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Γαύδος",
-     "lat": 34.83,
-     "lon": 24.1
-    }
-   ]
-  },
-  {
-   "id": "ca028d5425f4f4cc",
-   "title": "Two migrants dead, four injured in rescue operation in Gavdos",
-   "link": "https://www.ekathimerini.com/news/1322878/two-migrants-dead-four-injured-in-rescue-operation-in-gavdos/",
-   "summary_raw": "Two people died while four others required hospital care during an operation to rescue 43 migrants trapped on the rocky Ampelos area of ​​Gavdos, a small island south of Crete on Saturday, the Greek Coast Guard said.",
-   "source": "Kathimerini (EN)",
-   "side": "greek_media",
-   "lang": "en",
-   "published": "2026-11-28T14:19:00+00:00",
-   "collected": "2026-11-28T20:11:34.909308+00:00",
-   "keywords_hit": [
-    "migrant",
-    "gavdos",
-    "coast guard"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Two people died while four others required hospital care during an operation to rescue 43 migrants trapped on the rocky Ampelos area of ​​Gavdos, a small island south of Crete on Saturday, the Greek C",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart"
-   ],
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    },
-    {
-     "name": "Γαύδος",
-     "lat": 34.83,
-     "lon": 24.1
-    }
-   ]
-  },
-  {
-   "id": "476f565157b19d05",
-   "title": "Μεγάλη επιχείρηση διάσωσης μεταναστών στη Γαύδο: Δύο άτομα χωρίς τις αισθήσεις τους – Πάνω από 1.000 αφίξεις στην Κρήτη",
-   "link": "https://www.efsyn.gr/ellada/1519638/megali-epiheirisi-diasosis-metanaston-sti-gaydo-dyo-atoma-horis-tis-aisthiseis-toys-pano-apo-1-000-afixeis-stin-kriti/",
-   "summary_raw": "Τέσσερις από τους απεγκλωβισμένους μεταφέρονται στο λιμάνι της Χώρας Σφακίων για την παροχή ιατρικής περίθαλψης.",
-   "source": "Εφημερίδα των Συντακτών",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T14:14:06+00:00",
-   "collected": "2026-11-28T20:15:59.426643+00:00",
-   "keywords_hit": [
-    "μεταναστ",
-    "αφίξεις"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Τέσσερις από τους απεγκλωβισμένους μεταφέρονται στο λιμάνι της Χώρας Σφακίων για την παροχή ιατρικής περίθαλψης.",
-   "angle": null,
-   "corroborated_by": [
-    "in.gr",
-    "Καθημερινή",
-    "Πενταπόσταγμα",
-    "Τα Νέα"
-   ],
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    },
-    {
-     "name": "Γαύδος",
-     "lat": 34.83,
-     "lon": 24.1
-    }
-   ]
-  },
-  {
-   "id": "062a03abeb872b93",
-   "title": "ΕΟΔ Ροδόπης: «Δεν έχουμε λάβει και δεν πρόκειται να δεχθούμε χορηγία από την Ελληνικός Χρυσός - Παρατηρητής της Θράκης",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNjFpczExdlVRT25VemY0Z21PVmlqZnpfZjhldEUydDJfSHZtX0lZMHBFTGtyUENZRXkxUmhfOTFCa1hlNFR1VG9zaWJsQ0FUVHg2WGpEV00yeHhOQjdCN1VmRlltdXNCM0c1OHQxZUp5OHU0NVdUVTBxYnF3OWwzNWl6T05ON01LZXVBUlkyQmpSTjVZOXRZYUJEY0xMLXotM2dvTWZ6REg5dTlwWWVxNjdlZnpHQk84V1MtWE02MWtJY3E4R25FOThpS09CYkhqM05ndA?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNjFpczExdlVRT25VemY0Z21PVmlqZnpfZjhldEUydDJfSHZtX0lZMHBFTGtyUENZRXkxUmhfOTFCa1hlNFR1VG9zaWJsQ0FUVHg2WGpEV00yeHhOQjdCN1VmRlltdXNCM0c1OHQxZUp5OHU0NVdUVTBxYnF3OWwzNWl6T05ON01LZXVBUlkyQmpSTjVZOXRZYUJEY0xMLXotM2dvTWZ6REg5dTlwWWVxNjdlZnpHQk84V1MtWE02MWtJY3E4R25FOThpS09CYkhqM05ndA?oc=5\" target=\"_blank\">ΕΟΔ Ροδόπης: «Δεν έχουμε λάβει και δεν πρόκειται να δεχθούμε χορηγία από την Ελληνικός Χρυσός</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Παρατηρητής της Θράκης</font>",
-   "source": "Παρατηρητής της Θράκης",
-   "side": "thrace_greek",
-   "lang": "el",
-   "published": "2026-11-28T14:10:41+00:00",
-   "collected": "2026-11-29T08:53:02.575193+00:00",
-   "keywords_hit": [
-    "θράκη"
-   ],
-   "category": "Θράκη",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "ΕΟΔ Ροδόπης: «Δεν έχουμε λάβει και δεν πρόκειται να δεχθούμε χορηγία από την Ελληνικός Χρυσός Παρατηρητής της Θράκης",
-   "angle": null,
-   "corroborated_by": [
-    "Evros News"
-   ],
-   "locations": [
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "2ec6fcfab538cbee",
-   "title": "France: 84 Per Cent of People in Public Housing Shelters Are Migrants",
-   "link": "https://www.breitbart.com/europe/2026/11/28/france-84-per-cent-of-people-in-public-shelters-are-foreign-nationals/",
-   "summary_raw": "<p>A study conducted by the French government has revealed that over eight in ten people in publicly-funded social housing shelters are foreign nationals.</p>\n<p>The post <a href=\"https://www.breitbart.com/europe/2026/11/28/france-84-per-cent-of-people-in-public-shelters-are-foreign-nationals/\" rel=\"nofollow\">France: 84 Per Cent of People in Public Housing Shelters Are Migrants</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-28T14:03:55+00:00",
-   "collected": "2026-11-28T20:16:02.941584+00:00",
-   "keywords_hit": [
-    "migrant"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "A study conducted by the French government has revealed that over eight in ten people in publicly-funded social housing shelters are foreign nationals. The post France: 84 Per Cent of People in Public",
-   "angle": null
-  },
-  {
-   "id": "f3b5f099b2fcd730",
-   "title": "Proposed Rule Would Help Protect Americans’ Retirement Savings From ESG",
-   "link": "https://www.dailysignal.com/2026/11/28/protect-retirement-savings-esg/",
-   "summary_raw": "Summary On Nov. 23, the Department of Labor’s Employee Benefits Security Administration (EBSA) released its long-awaited and much-anticipated proposed rule on the use of non-pecuniary factors in retirement plans governed by the Employee Retirement Income Security Act of 1974 (ERISA). The rule, titled, &#8220;Loyalty and the Exclusive Purpose Rule in Selecting Plan Investments and Exercising...",
-   "source": "Daily Signal",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-28T14:00:00+00:00",
-   "collected": "2026-11-28T20:16:03.056718+00:00",
-   "keywords_hit": [
-    "esg"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Summary On Nov. 23, the Department of Labor’s Employee Benefits Security Administration (EBSA) released its long-awaited and much-anticipated proposed rule on the use of non-pecuniary factors in retir",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart"
-   ]
-  },
-  {
-   "id": "e861e3de50f8ae94",
-   "title": "«Το F-16 είναι το καλύτερο μαχητικό στον κόσμο», είπε Αμερικανός πιλότος στον Τραμπ",
-   "link": "https://www.onalert.gr/kosmos/to-f-16-einai-to-kalytero-maxitiko-ston-kosmo-eipe-amerikanos-pilotos-ston-tramp/836683/",
-   "summary_raw": "«Δεν θα το άλλαζα με ένα F-35 ή ένα F-22», τόνισε ο Αμερικανός πιλότος",
-   "source": "OnAlert",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-11-28T13:49:39+00:00",
-   "collected": "2026-11-28T20:11:53.300528+00:00",
-   "keywords_hit": [
-    "f-16",
-    "f-35"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "«Δεν θα το άλλαζα με ένα F-35 ή ένα F-22», τόνισε ο Αμερικανός πιλότος",
-   "angle": null
-  },
-  {
-   "id": "a1a2d648e0119957",
-   "title": "Bayraktar Anlattı: İlk İHA Denemelerinden Dünya Liderliğine",
-   "link": "https://www.savunmasanayist.com/bayraktar-anlatti-ilk-iha-denemelerinden-dunya-liderligine/",
-   "summary_raw": "<p>BAYKAR Yönetim Kurulu Başkanı Selçuk Bayraktar, TUSAŞ tarafından düzenlenen Mühendislik Konferansı&#8217;nda milli havacılık serüvenini paylaştı. TUSAŞ Genel Müdürü Dr. Mehmet Demiroğlu&#8217;nun moderatörlüğünde gerçekleşen panelde konuşan Bayraktar, 20 yıl önce TUSAŞ tesislerinde gerçekleştirilen ilk milli İHA denemelerinden bugünkü dünya liderliğine uzanan süreci değerlendirdi. Milli İHA Serüveninin Başlangıcı Konuşmasında 2005 yılında TUSAŞ yerleşkesindeki apronda gerçekleştirilen ilk resmi &#8230;</p>\n<p>The post <a href=\"https://www.savunmasanayist.com/bayraktar-anlatti-ilk-iha-denemelerinden-dunya-liderligine/\" rel=\"nofollow\">Bayraktar Anlattı: İlk İHA Denemelerinden Dünya Liderliğine</a> first appeared on <a href=\"https://www.savunmasanayist.com\" rel=\"nofollow\">SavunmaSanayiST</a>.</p>",
-   "source": "SavunmaSanayiST",
-   "side": "turkish_defense",
-   "lang": "tr",
-   "published": "2026-11-28T13:49:05+00:00",
-   "collected": "2026-11-28T20:13:07.723853+00:00",
-   "keywords_hit": [
-    "bayraktar"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 2,
-   "turkish_narrative": true,
-   "summary_el": "BAYKAR Yönetim Kurulu Başkanı Selçuk Bayraktar, TUSAŞ tarafından düzenlenen Mühendislik Konferansı’nda milli havacılık serüvenini paylaştı. TUSAŞ Genel Müdürü Dr. Mehmet Demiroğlu’nun moderatörlüğünde",
-   "angle": null
-  },
-  {
-   "id": "ddda56026da35f89",
-   "title": "Αλεξανδρούπολη-Σαμοθράκη: Ακυρώνονται τα δρομολόγια Κυριακής και Δευτέρας λόγω δυσμενών καιρικών συνθηκών",
-   "link": "https://www.evros-news.gr/2026/11/28/alexandroupoli-samothraki-akyronontai-ta-dromologia-kyriakis-kai-defteras-logo-dysmenon-kairikon-synthikon/",
-   "summary_raw": "Ακυρώνονται λόγω δυσμενών καιρικών συνθηκών, τα προγραμματισμένα δρομολόγια του πλοίου &#8220;Αδαμάντιος Κοραής&#8221; για αύριο Κυριακή 29 Δεκεμβρίου και την Δευτέρα 30 του μήνα σύμφωνα με [&#8230;]",
-   "source": "Evros News",
-   "side": "thrace_greek",
-   "lang": "el",
-   "published": "2026-11-28T13:43:24+00:00",
-   "collected": "2026-11-28T20:12:08.087475+00:00",
-   "keywords_hit": [
-    "θράκη"
-   ],
-   "category": "Θράκη",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Ακυρώνονται λόγω δυσμενών καιρικών συνθηκών, τα προγραμματισμένα δρομολόγια του πλοίου “Αδαμάντιος Κοραής” για αύριο Κυριακή 29 Δεκεμβρίου και την Δευτέρα 30 του μήνα σύμφωνα με […]",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Σαμοθράκη",
-     "lat": 40.47,
-     "lon": 25.53
-    },
-    {
-     "name": "Αλεξανδρούπολη",
-     "lat": 40.85,
-     "lon": 25.87
-    }
-   ]
-  },
-  {
-   "id": "fe06306924e1dab5",
-   "title": "Δεν έχει τέλος η «απόβαση» στο Ηράκλειο: Νέες διασώσεις, η μία λέμβος μετά την άλλη – Πρωτοφανής ασφυξία στο λιμάνι (vid, pics) - NeaKriti",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbm9SRVltTDJZREhwRDdwbnNmeWlqU25IVHowWVBJVlc5Q2hHY21iNW1oT0lqUmVDU0xBYkh6UzlLakVHb2ZCTkU2VkM3VC1GTFpjY1cwRkdKRmNScEFaYWNxTk9tdjI5ZGg2T2EzNnNsNHVNOGlpUnhOVHlyekZ0LVJtUmViTk93a2U4N2N6RGxrcHhEdnJsSHJwUUJhZmZVT0VQVVktLXhfQlA3b3ZFSndCZS1yUWFuRmlxRXhB0gHDAUFVX3lxTE9obHZtd1lEVnN6SVJpalllbzZ4MmpLeFlMR3hEbFVVOUY5eDhidml5MHk5N2dRQkR2SXl2UktWMlJVWTVXX2dOZHJQNE1ZMXdLMEY4eDZOWTFWcEpqOS1MOHNZRDVzT1BCLWRxTFJhQVFqTUhqbzZERkVhMVJueEUtTU9EWUVaTlh0dllzYUxuR2VUUXljRXpVc3NOQ3ROMXJYLWVSdHd0TUlkTmZBUG9WdEtIdmRFUGlXRTU1NXYyYldUWQ?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNbm9SRVltTDJZREhwRDdwbnNmeWlqU25IVHowWVBJVlc5Q2hHY21iNW1oT0lqUmVDU0xBYkh6UzlLakVHb2ZCTkU2VkM3VC1GTFpjY1cwRkdKRmNScEFaYWNxTk9tdjI5ZGg2T2EzNnNsNHVNOGlpUnhOVHlyekZ0LVJtUmViTk93a2U4N2N6RGxrcHhEdnJsSHJwUUJhZmZVT0VQVVktLXhfQlA3b3ZFSndCZS1yUWFuRmlxRXhB0gHDAUFVX3lxTE9obHZtd1lEVnN6SVJpalllbzZ4MmpLeFlMR3hEbFVVOUY5eDhidml5MHk5N2dRQkR2SXl2UktWMlJVWTVXX2dOZHJQNE1ZMXdLMEY4eDZOWTFWcEpqOS1MOHNZRDVzT1BCLWRxTFJhQVFqTUhqbzZERkVhMVJueEUtTU9EWUVaTlh0dllzYUxuR2VUUXljRXpVc3NOQ3ROMXJYLWVSdHd0TUlkTmZBUG9WdEtIdmRFUGlXRTU1NXYyYldUWQ?oc=5\" target=\"_blank\">Δεν έχει τέλος η «απόβαση» στο Ηράκλειο: Νέες διασώσεις, η μία λέμβος μετά την άλλη – Πρωτοφανής ασφυξία στο λιμάνι (vid, pics)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NeaKriti</font>",
-   "source": "Nea Kriti",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-11-28T13:35:27+00:00",
-   "collected": "2026-11-29T01:20:41.719798+00:00",
-   "keywords_hit": [
-    "λέμβ"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Δεν έχει τέλος η «απόβαση» στο Ηράκλειο: Νέες διασώσεις, η μία λέμβος μετά την άλλη – Πρωτοφανής ασφυξία στο λιμάνι (vid, pics) NeaKriti",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    }
-   ]
-  },
-  {
-   "id": "6093dbac20967e0a",
-   "title": "Joe Rogan Tells GOP to Stop Acting Shocked by Voters Rejecting Their 'F*cking Chaos'",
-   "link": "https://www.breitbart.com/entertainment/2026/11/28/joe-rogan-says-voters-elected-democrats-in-midterms-after-republicans-did-stupid-bulls/",
-   "summary_raw": "<p>Podcaster Joe Rogan said that Republicans should not act surprised at the 2026 midterm election results, asserting that they engaged in \"stupid bullshit\" that pushed voters toward Democrats.</p>\n<p>The post <a href=\"https://www.breitbart.com/entertainment/2026/11/28/joe-rogan-says-voters-elected-democrats-in-midterms-after-republicans-did-stupid-bulls/\" rel=\"nofollow\">Joe Rogan Tells GOP to Stop Acting Shocked by Voters Rejecting Their &#8216;F*cking Chaos&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-28T13:30:25+00:00",
-   "collected": "2026-11-29T08:53:49.432640+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Podcaster Joe Rogan said that Republicans should not act surprised at the 2026 midterm election results, asserting that they engaged in \"stupid bullshit\" that pushed voters toward Democrats. The post ",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "86b46746586213d5",
-   "title": "Second French-built Belharra frigate to reach Athens on Monday",
-   "link": "https://www.ekathimerini.com/politics/foreign-policy/1322847/second-french-built-belharra-frigate-to-reach-athens-on-monday/",
-   "summary_raw": "The second French-built Belharra-class frigate of the Hellenic Navy will arrive at the Salamis Naval Base on Monday,  formally incorporating into the fleet, the Hellenic Navy General Staff announced on Saturday.",
-   "source": "Kathimerini (EN)",
-   "side": "greek_media",
-   "lang": "en",
-   "published": "2026-11-28T13:20:00+00:00",
-   "collected": "2026-11-28T20:11:34.909503+00:00",
-   "keywords_hit": [
-    "belharra"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "The second French-built Belharra-class frigate of the Hellenic Navy will arrive at the Salamis Naval Base on Monday, formally incorporating into the fleet, the Hellenic Navy General Staff announced on",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Αθήνα",
-     "lat": 37.98,
-     "lon": 23.73
-    }
-   ]
-  },
-  {
-   "id": "002112596f42d7e2",
-   "title": "“Ωχριούν”… οι υποθέσεις Λιάκου – Χατζηγιαννάκη μπροστά στον Τοψίδη και τις οικογενειακές αναθέσεις",
-   "link": "https://www.evros-news.gr/2026/11/28/ochrioun-oi-ypotheseis-liakou-chatzigiannaki-brosta-ston-topsidi-kai-tis-oikogeneiakes-anatheseis/",
-   "summary_raw": "“Ωχριούν”… οι υποθέσεις Λιάκου – Χατζηγιαννάκη που κυριαρχούν στα αθηναϊκά ΜΜΕ, μπροστά στον Περιφερειάρχη Ανατολικής Μακεδονίας και Θράκης Χριστόδουλο Τοψίδη και τις οικογενειακές αναθέσεις, αναφέρει [&#8230;]",
-   "source": "Evros News",
-   "side": "thrace_greek",
-   "lang": "el",
-   "published": "2026-11-28T13:07:05+00:00",
-   "collected": "2026-11-29T08:53:05.035774+00:00",
-   "keywords_hit": [
-    "θράκη"
-   ],
-   "category": "Θράκη",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "“Ωχριούν”… οι υποθέσεις Λιάκου – Χατζηγιαννάκη που κυριαρχούν στα αθηναϊκά ΜΜΕ, μπροστά στον Περιφερειάρχη Ανατολικής Μακεδονίας και Θράκης Χριστόδουλο Τοψίδη και τις οικογενειακές αναθέσεις, αναφέρει",
-   "angle": null,
-   "corroborated_by": [
-    "Παρατηρητής της Θράκης"
-   ],
-   "locations": [
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "1287a8164976bac3",
-   "title": "Libyan East Government Plans To Demand Compensation From Ukraine Over Benghazi Attacks",
-   "link": "https://libyareview.com/70025/libyan-east-government-plans-to-demand-compensation-from-ukraine-over-benghazi-attacks/",
-   "summary_raw": "<p>Libya&#8217;s Government-designate, headed by Osama Hammad, plans to seek compensation from Ukraine for the deaths of two Libyan naval personnel and damage caused by Ukrainian strikes on Russian vessels in Benghazi, Foreign Minister Abdulhadi Al-Hwaij has said. Speaking to Russia&#8217;s RIA Novosti news agency on Saturday, Al-Hwaij said the government would pursue compensation for both [&#8230;]</p>\n<p>The post <a href=\"https://libyareview.com/70025/libyan-east-government-plans-to-demand-compensation-from-ukraine-over-benghazi-attacks/\">Libyan East Government Plans To Demand Compensation From Ukraine Over Benghazi Attacks</a> appeared first on <a href=\"https://libyareview.com\">LibyaReview</a>.</p>",
-   "source": "Libya Review",
-   "side": "north_africa",
-   "lang": "en",
-   "published": "2026-11-28T12:50:30+00:00",
-   "collected": "2026-11-29T01:20:21.340770+00:00",
-   "keywords_hit": [
-    "libya",
-    "benghazi"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Libya’s Government-designate, headed by Osama Hammad, plans to seek compensation from Ukraine for the deaths of two Libyan naval personnel and damage caused by Ukrainian strikes on Russian vessels in ",
-   "angle": null,
-   "corroborated_by": [
-    "Libya Observer"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "f5cf8c1a3c6ab8a1",
-   "title": "Three Afghans Stabbed on Train in Southern Germany, Say Bavarian Police",
-   "link": "https://www.breitbart.com/europe/2026/11/28/three-afghans-stabbed-on-train-in-southern-germany-say-bavarian-police/",
-   "summary_raw": "<p>Three men from Afghanistan were injured in an apparent knife fight on a train in southern Germany in the early hours of Saturday morning, Bavarian Police said.</p>\n<p>The post <a href=\"https://www.breitbart.com/europe/2026/11/28/three-afghans-stabbed-on-train-in-southern-germany-say-bavarian-police/\" rel=\"nofollow\">Three Afghans Stabbed on Train in Southern Germany, Say Bavarian Police</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-28T12:39:42+00:00",
-   "collected": "2026-11-28T20:16:02.939711+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Three men from Afghanistan were injured in an apparent knife fight on a train in southern Germany in the early hours of Saturday morning, Bavarian Police said. The post Three Afghans Stabbed on Train ",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "0cb172424c24a6af",
-   "title": "Italian Report: Libya Faces Risk Of Financial Collapse in 2027",
-   "link": "https://libyareview.com/70023/italian-report-libya-faces-risk-of-financial-collapse-in-2027/",
-   "summary_raw": "<p>The Head of the United Nations Support Mission in Libya (UNSMIL), Hanna Serwaa Tetteh, has reportedly warned that Libya could face a financial collapse in 2027, potentially leaving the state unable to pay public-sector salaries unless the country&#8217;s political deadlock is resolved. According to a report published by Italian news agency Agenzia Nova on Friday, [&#8230;]</p>\n<p>The post <a href=\"https://libyareview.com/70023/italian-report-libya-faces-risk-of-financial-collapse-in-2027/\">Italian Report: Libya Faces Risk Of Financial Collapse in 2027</a> appeared first on <a href=\"https://libyareview.com\">LibyaReview</a>.</p>",
-   "source": "Libya Review",
-   "side": "north_africa",
-   "lang": "en",
-   "published": "2026-11-28T12:13:17+00:00",
-   "collected": "2026-11-29T01:20:21.341019+00:00",
-   "keywords_hit": [
-    "libya"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "The Head of the United Nations Support Mission in Libya (UNSMIL), Hanna Serwaa Tetteh, has reportedly warned that Libya could face a financial collapse in 2027, potentially leaving the state unable to",
-   "angle": null,
-   "corroborated_by": [
-    "Libya Observer"
-   ]
-  },
-  {
-   "id": "e8e5764fc9292cfb",
-   "title": "Podcast | Dünya, Yunanistan ve Batı Trakya'dan haberler",
-   "link": "https://www.milletgazetesi.gr/yunanistan/podcast-dunya-yunanistan-ve-bati-trakyadan-haberler-pd-150",
-   "summary_raw": "",
-   "source": "Millet Gazetesi (Yunanistan)",
-   "side": "thrace_minority_media",
-   "lang": "tr",
-   "published": "2026-11-28T11:54:49.036277+00:00",
-   "collected": "2026-11-28T11:54:49.036278+00:00",
-   "keywords_hit": [],
-   "category": "Θράκη",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "",
-   "angle": null,
-   "corroborated_by": [
-    "Millet Gazetesi (Batı Trakya)"
-   ],
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    },
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "40c9222e295cc628",
-   "title": "Kemoterapi hastalarının ambulans çilesi Meclis gündeminde!",
-   "link": "https://www.milletgazetesi.gr/bati-trakya/kemoterapi-hastalarinin-ambulans-cilesi-meclis-gundeminde",
-   "summary_raw": "",
-   "source": "Millet Gazetesi (Batı Trakya)",
-   "side": "thrace_minority_media",
-   "lang": "tr",
-   "published": "2026-11-28T11:54:47.678776+00:00",
-   "collected": "2026-11-28T11:54:47.678777+00:00",
-   "keywords_hit": [],
-   "category": "Θράκη",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "",
-   "angle": null
-  },
-  {
-   "id": "ad3772477c01da17",
-   "title": "Batı Trakya Türk heyeti BM Azınlık Sorunları Forumu’nda",
-   "link": "https://www.milletgazetesi.gr/bati-trakya/bati-trakya-turk-heyeti-bm-azinlik-sorunlari-forumunda",
-   "summary_raw": "",
-   "source": "Millet Gazetesi (Batı Trakya)",
-   "side": "thrace_minority_media",
-   "lang": "tr",
-   "published": "2026-11-28T11:54:47.678709+00:00",
-   "collected": "2026-11-28T11:54:47.678710+00:00",
-   "keywords_hit": [],
-   "category": "Θράκη",
-   "severity": 4,
-   "turkish_narrative": true,
-   "summary_el": "",
-   "angle": null,
-   "corroborated_by": [
-    "Millet Gazetesi (Yunanistan)"
-   ],
-   "locations": [
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "c93f7ed07b2af0b4",
-   "title": "Batı Trakya Türk Azınlık basınına Uluslararası Basın Ödülü",
-   "link": "https://www.milletgazetesi.gr/bati-trakya/bati-trakya-turk-azinlik-basinina-muhabirler-derneginden-odul",
-   "summary_raw": "",
-   "source": "Millet Gazetesi (Batı Trakya)",
-   "side": "thrace_minority_media",
-   "lang": "tr",
-   "published": "2026-11-28T11:54:47.678692+00:00",
-   "collected": "2026-11-28T11:54:47.678693+00:00",
-   "keywords_hit": [],
-   "category": "Θράκη",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "",
-   "angle": null,
-   "corroborated_by": [
-    "Millet Gazetesi (Yunanistan)"
-   ],
-   "locations": [
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "61f0c0adae344638",
-   "title": "Batı Trakya'da nüfus azalıyor!",
-   "link": "https://www.milletgazetesi.gr/bati-trakya/bati-trakyada-nufus-azaliyor-1",
-   "summary_raw": "",
-   "source": "Millet Gazetesi (Batı Trakya)",
-   "side": "thrace_minority_media",
-   "lang": "tr",
-   "published": "2026-11-28T11:54:47.678598+00:00",
-   "collected": "2026-11-28T11:54:47.678600+00:00",
-   "keywords_hit": [],
-   "category": "Θράκη",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "",
-   "angle": null,
-   "corroborated_by": [
-    "Millet Gazetesi (Yunanistan)"
-   ],
-   "locations": [
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "52d36fc5bed80a26",
-   "title": "Rodoplu çiftçiler tepkili: Hâlâ ödemelerimizi alamadık",
-   "link": "https://www.milletgazetesi.gr/bati-trakya/rodoplu-ciftciler-tepkili-hala-odemelerimizi-alamadik",
-   "summary_raw": "",
-   "source": "Millet Gazetesi (Batı Trakya)",
-   "side": "thrace_minority_media",
-   "lang": "tr",
-   "published": "2026-11-28T11:54:47.678554+00:00",
-   "collected": "2026-11-28T11:54:47.678570+00:00",
-   "keywords_hit": [],
-   "category": "Θράκη",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "",
-   "angle": null
-  },
-  {
-   "id": "7da0338e60478ad4",
-   "title": "At Least Eight Migrants Die Off Spain's Canary Islands",
-   "link": "https://www.breitbart.com/europe/2026/11/28/at-least-eight-migrants-die-off-spains-canary-islands/",
-   "summary_raw": "<p>Between eight and 10 migrants were found dead aboard a boat off Spain's Canary Islands, maritime rescuers told AFP on Friday, putting immigration back in the spotlight ahead of Sunday's general election.</p>\n<p>The post <a href=\"https://www.breitbart.com/europe/2026/11/28/at-least-eight-migrants-die-off-spains-canary-islands/\" rel=\"nofollow\">At Least Eight Migrants Die Off Spain&#8217;s Canary Islands</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-28T11:51:23+00:00",
-   "collected": "2026-11-28T20:16:02.941307+00:00",
-   "keywords_hit": [
-    "migrant"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Between eight and 10 migrants were found dead aboard a boat off Spain's Canary Islands, maritime rescuers told AFP on Friday, putting immigration back in the spotlight ahead of Sunday's general electi",
-   "angle": null,
-   "corroborated_by": [
-    "Brussels Signal"
-   ]
-  },
-  {
-   "id": "f8d8b6d82f9a8f3d",
-   "title": "Türkiye’s foreign minister urges Muslim world to help shape emerging international order",
-   "link": "https://www.aa.com.tr/en/turkiye/turkiye-s-foreign-minister-urges-muslim-world-to-help-shape-emerging-international-order/4141357",
-   "summary_raw": "‘If we hesitate and stand still, others will decide our future for us,’ Hakan Fidan says at Al Sharq Forum in Istanbul",
-   "source": "Anadolu Agency (EN)",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-11-28T11:44:11+00:00",
-   "collected": "2026-11-28T11:53:29.646827+00:00",
-   "keywords_hit": [
-    "fidan"
-   ],
-   "category": "Διπλωματία",
-   "severity": 2,
-   "turkish_narrative": true,
-   "summary_el": "‘If we hesitate and stand still, others will decide our future for us,’ Hakan Fidan says at Al Sharq Forum in Istanbul",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κωνσταντινούπολη",
-     "lat": 41.01,
-     "lon": 28.98
-    }
-   ]
-  },
-  {
-   "id": "9432bbd57f1033fc",
-   "title": "Λιβύη: Ενόχληση στην Αγκυρα για την ακύρωση της συνόδου Αφρικανικών Χωρών – Τουρκίας",
-   "link": "https://www.kathimerini.gr/world/564620494/livyi-enochlisi-stin-agkyra-gia-tin-akyrosi-tis-synodoy-afrikanikon-choron-toyrkias/",
-   "summary_raw": "Την ενόχληση της Αγκυρας προκάλεσε η ακύρωση της Συνόδου Αφρικανικών Χωρών-Τουρκίας, που επρόκειτο να διοργανωθεί στην Τρίπολη.",
-   "source": "Καθημερινή",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T11:37:00+00:00",
-   "collected": "2026-11-28T11:54:08.030436+00:00",
-   "keywords_hit": [
-    "λιβύη"
-   ],
-   "category": "Διπλωματία",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Την ενόχληση της Αγκυρας προκάλεσε η ακύρωση της Συνόδου Αφρικανικών Χωρών-Τουρκίας, που επρόκειτο να διοργανωθεί στην Τρίπολη.",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Τρίπολη",
-     "lat": 32.89,
-     "lon": 13.19
-    }
-   ]
-  },
-  {
-   "id": "18536a3f914d0825",
-   "title": "Ψίχουλα στην Αττάλεια για τον πλανήτη και το κλίμα",
-   "link": "https://www.philenews.com/apopsis/paremvaseis-ston-f/article/1801283/psichoula-stin-attalia-gia-ton-planiti-ke-to-klima/",
-   "summary_raw": "<p>Η 31η Παγκόσμια Διάσκεψη για το Κλίμα, COP31 (2026, Αττάλεια Τουρκίας) άφησε τις κλιματικές συνομιλίες σε αδιέξοδο, για 1η φορά απ’ το COP6 (Γενεύη, 2000). Ο Γκουτέρες τη θεωρεί ‘πισωγύρισμα’. Η ΕΕ και άλλες χώρες απέρριψαν ως ανεπαρκές το τελικό σχέδιο συμφωνίας για την καταστολή της υπερθέρμανσης της γης. Οι ΗΠΑ αγνοούν τις COP. Η [&#8230;]</p>\n<p>Το άρθρο <a href=\"https://www.philenews.com/apopsis/paremvaseis-ston-f/article/1801283/psichoula-stin-attalia-gia-ton-planiti-ke-to-klima/\">Ψίχουλα στην Αττάλεια για τον πλανήτη και το κλίμα</a> εμφανίστηκε πρώτα στο <a href=\"https://www.philenews.com\">Philenews</a>.</p>",
-   "source": "Philenews",
-   "side": "cypriot_media",
-   "lang": "el",
-   "published": "2026-11-28T11:35:00+00:00",
-   "collected": "2026-11-28T11:53:50.505533+00:00",
-   "keywords_hit": [
-    "κλιματικ",
-    "cop31"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Η 31η Παγκόσμια Διάσκεψη για το Κλίμα, COP31 (2026, Αττάλεια Τουρκίας) άφησε τις κλιματικές συνομιλίες σε αδιέξοδο, για 1η φορά απ’ το COP6 (Γενεύη, 2000). Ο Γκουτέρες τη θεωρεί ‘πισωγύρισμα’. Η ΕΕ κα",
-   "angle": null
-  },
-  {
-   "id": "01e32e391b5b88a9",
-   "title": "Ρεκόρ αφίξεων μεταναστών στην Κρήτη – Μέσα σε ένα 24ωρο ξεπέρασαν τους 1.000",
-   "link": "https://www.ertnews.gr/eidiseis/ellada/rekor-afikseon-metanaston-stin-kriti-mesa-se-ena-24oro-kseperasan-tous-1-000/",
-   "summary_raw": "<img alt=\"933592960-1620521576514861-161599345837069534-n\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1536\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/11/933592960-1620521576514861-161599345837069534-n.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"2048\" /><p>Οκτώ συνολικά επιχειρήσεις διάσωση με τις δύο από αυτές το πρωί του Σαββάτου -320 μετανάστες- ανεβάζουν τον συνολικό αριθμό των μεταναστών που εντοπίστηκαν από τα ξημερώματα στην ευρύτερη περιοχή των Καλών Λιμένων σε περίπου 943. Ανάμεσά τους είναι γυναίκες, παιδιά, βρέφη και δύο έγκυες, ενώ πάνω από 150 άνθρωποι βγήκαν μόνοι τους στην ακτή. Η ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/ellada/rekor-afikseon-metanaston-stin-kriti-mesa-se-ena-24oro-kseperasan-tous-1-000/\" title=\"Ρεκόρ αφίξεων μεταναστών στην Κρήτη &#8211; Μέσα σε ένα 24ωρο ξεπέρασαν τους 1.000\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-11-28T11:34:00+00:00",
-   "collected": "2026-11-28T11:53:32.660715+00:00",
-   "keywords_hit": [
-    "μεταναστ"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Οκτώ συνολικά επιχειρήσεις διάσωση με τις δύο από αυτές το πρωί του Σαββάτου -320 μετανάστες- ανεβάζουν τον συνολικό αριθμό των μεταναστών που εντοπίστηκαν από τα ξημερώματα στην ευρύτερη περιοχή των ",
-   "angle": null,
-   "corroborated_by": [
-    "Cretalive",
-    "Nea Kriti",
-    "Καθημερινή"
-   ],
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    }
-   ]
-  },
-  {
-   "id": "620c0a0f0e46e5ae",
-   "title": "SOS στην Ιεράπετρα: Εκτιμήσεις για έως και 700 μετανάστες μέχρι το τέλος της ημέρας – Συνεχείς αφίξεις και διασώσεις (vid/pics) - NeaKriti",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnVMSXJ2YnZfV2ZzcHlMSElhOF8tc3F2b2o5U2J6RF9zbGZFNUZ1VURwQ3oyN2lZeERTd2R0azJray1aZUFFOXZnd2MtYXB2aHNxWnYxcEx5ZThFcU85S0d2cDNacXhZT1l2d3Zxdnp0UWxEbmVMZk1WMXR4R29hVDhReXNfdnFnSjhZaDBnbmRPdkpySW14c01IS2YyNmZvTTNIODViSm1aaGFTYnVoazRGdXZ0bmRHZ2fSAb8BQVVfeXFMTllkeHJYU3VDS3AycmZ2LUkzekRVX2loUFAtb2JPZUxjSGU1VVNwTDdfQ0N0WWY4ZlZWaW5sOTRBQ3VoX0V5aUw3TG5sS29fRFJ0a2lzRkNwYXhVWTBLLTBMbFBwdHpoTVBJQW53YW9WUHRDcURmOGJjTk5qZ1MwYWJmU3BCOWh4b2Z6MFdjNmZOM25LSnZXZmgxX2lLZHBRVkJnanVXai1aTEZlczItS0NVSkFyTGNQX0JRYmU1NEU?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnVMSXJ2YnZfV2ZzcHlMSElhOF8tc3F2b2o5U2J6RF9zbGZFNUZ1VURwQ3oyN2lZeERTd2R0azJray1aZUFFOXZnd2MtYXB2aHNxWnYxcEx5ZThFcU85S0d2cDNacXhZT1l2d3Zxdnp0UWxEbmVMZk1WMXR4R29hVDhReXNfdnFnSjhZaDBnbmRPdkpySW14c01IS2YyNmZvTTNIODViSm1aaGFTYnVoazRGdXZ0bmRHZ2fSAb8BQVVfeXFMTllkeHJYU3VDS3AycmZ2LUkzekRVX2loUFAtb2JPZUxjSGU1VVNwTDdfQ0N0WWY4ZlZWaW5sOTRBQ3VoX0V5aUw3TG5sS29fRFJ0a2lzRkNwYXhVWTBLLTBMbFBwdHpoTVBJQW53YW9WUHRDcURmOGJjTk5qZ1MwYWJmU3BCOWh4b2Z6MFdjNmZOM25LSnZXZmgxX2lLZHBRVkJnanVXai1aTEZlczItS0NVSkFyTGNQX0JRYmU1NEU?oc=5\" target=\"_blank\">SOS στην Ιεράπετρα: Εκτιμήσεις για έως και 700 μετανάστες μέχρι το τέλος της ημέρας – Συνεχείς αφίξεις και διασώσεις (vid/pics)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NeaKriti</font>",
-   "source": "Nea Kriti",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-11-28T11:32:32+00:00",
-   "collected": "2026-11-29T01:20:41.714046+00:00",
-   "keywords_hit": [
-    "αφίξεις"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "SOS στην Ιεράπετρα: Εκτιμήσεις για έως και 700 μετανάστες μέχρι το τέλος της ημέρας – Συνεχείς αφίξεις και διασώσεις (vid/pics) NeaKriti",
-   "angle": null
-  },
-  {
-   "id": "7cf53cf153051d34",
-   "title": "SOS από τον Δήμο Ιεράπετρας: 248 διασωθέντες στην παραλιακή πλατεία – Σε εξέλιξη έρευνες για ακόμη 5 λέμβους (vid/pics) - NeaKriti",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWWdxZmdtVXZJU1ZnMjhnTEp2N1hWYW9JLUpvWkE0cE5zVmpDcFBYY1R3REhVX01JbEthZ0hhWUdlc2dlYkxsUjc5M1hwbzJ6YnRiNXd1d2xack1xYVRscWVZbkxyajdDQWRMaHE2QVp1Z05nNkVPX0dIN3QxSnNyXzlIN1FVREttRDQ4ckFuTS1pV0kyTW9MclhjT3VmanNma0lpWFlkWU52Qm84ZTh3UkhubDFYWXfSAbwBQVVfeXFMTkI0akNYOWZaYl9uZ1lWRkZZYWFBWHJrelJWRTlkNEVnRXdnLXRZS1p4YXVLOGxUdHFCaDEyUXJDbTJwb2F0akt6WmxBSG1pV2JjWmNYYjlKZGJIQzVNMmtmMDVzNFRDRm1nYldqQWxRNnFxaXdSTkduQTRESVRhMWpsY1hBSGFJTVl6TVEzbDJTdzV0czdmUXZUXzd5bGdaRklEeGlpclRQV2VIQ1lkQWd2N0YtM2hreG5oNXQ?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQWWdxZmdtVXZJU1ZnMjhnTEp2N1hWYW9JLUpvWkE0cE5zVmpDcFBYY1R3REhVX01JbEthZ0hhWUdlc2dlYkxsUjc5M1hwbzJ6YnRiNXd1d2xack1xYVRscWVZbkxyajdDQWRMaHE2QVp1Z05nNkVPX0dIN3QxSnNyXzlIN1FVREttRDQ4ckFuTS1pV0kyTW9MclhjT3VmanNma0lpWFlkWU52Qm84ZTh3UkhubDFYWXfSAbwBQVVfeXFMTkI0akNYOWZaYl9uZ1lWRkZZYWFBWHJrelJWRTlkNEVnRXdnLXRZS1p4YXVLOGxUdHFCaDEyUXJDbTJwb2F0akt6WmxBSG1pV2JjWmNYYjlKZGJIQzVNMmtmMDVzNFRDRm1nYldqQWxRNnFxaXdSTkduQTRESVRhMWpsY1hBSGFJTVl6TVEzbDJTdzV0czdmUXZUXzd5bGdaRklEeGlpclRQV2VIQ1lkQWd2N0YtM2hreG5oNXQ?oc=5\" target=\"_blank\">SOS από τον Δήμο Ιεράπετρας: 248 διασωθέντες στην παραλιακή πλατεία – Σε εξέλιξη έρευνες για ακόμη 5 λέμβους (vid/pics)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NeaKriti</font>",
-   "source": "Nea Kriti",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-11-28T11:32:32+00:00",
-   "collected": "2026-11-29T01:20:41.718090+00:00",
-   "keywords_hit": [
-    "λέμβ"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "SOS από τον Δήμο Ιεράπετρας: 248 διασωθέντες στην παραλιακή πλατεία – Σε εξέλιξη έρευνες για ακόμη 5 λέμβους (vid/pics) NeaKriti",
-   "angle": null
-  },
-  {
-   "id": "e749355da69e1ebd",
-   "title": "Χάλασε τα σχέδια του Ερντογάν η Τρίπολη – Αιφνιδιαστική αναβολή της διάσκεψης με την Τουρκία – Το παρασκήνιο",
-   "link": "https://www.philenews.com/kosmos/article/1802003/chalase-ta-schedia-tou-erntogan-i-tripoli-efnidiastiki-anavoli-tis-diaskepsis-me-tin-tourkia/",
-   "summary_raw": "<p>Αιφνιδιαστική εξέλιξη για τον Ταγίπ Ερντογάν (Recep Tayyip Erdoğan) αποτελεί η αναβολή της Διάσκεψης Τουρκίας – Αφρικανικών χωρών, η οποία επρόκειτο να πραγματοποιηθεί στη λιβυκή πρωτεύουσα. Μόλις μία εβδομάδα πριν από την προγραμματισμένη σύγκλησή της, ο πρόεδρος του Προεδρικού Συμβουλίου της Λιβύης, Μοχάμεντ αλ Μένφι (Mohamed al-Menfi), ανακοίνωσε την αναβολή της, αφήνοντας μετέωρη μια ιδιαίτερα [&#8230;]</p>\n<p>Το άρθρο <a href=\"https://www.philenews.com/kosmos/article/1802003/chalase-ta-schedia-tou-erntogan-i-tripoli-efnidiastiki-anavoli-tis-diaskepsis-me-tin-tourkia/\">Χάλασε τα σχέδια του Ερντογάν η Τρίπολη &#8211; Αιφνιδιαστική αναβολή της διάσκεψης με την Τουρκία &#8211; Το παρασκήνιο</a> εμφανίστηκε πρώτα στο <a href=\"https://www.philenews.com\">Philenews</a>.</p>",
-   "source": "Philenews",
-   "side": "cypriot_media",
-   "lang": "el",
-   "published": "2026-11-28T11:32:29+00:00",
-   "collected": "2026-11-28T11:53:50.505888+00:00",
-   "keywords_hit": [
-    "ερντογάν",
-    "λιβύη",
-    "tripoli"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Αιφνιδιαστική εξέλιξη για τον Ταγίπ Ερντογάν (Recep Tayyip Erdoğan) αποτελεί η αναβολή της Διάσκεψης Τουρκίας – Αφρικανικών χωρών, η οποία επρόκειτο να πραγματοποιηθεί στη λιβυκή πρωτεύουσα. Μόλις μία",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert"
-   ],
-   "locations": [
-    {
-     "name": "Τρίπολη",
-     "lat": 32.89,
-     "lon": 13.19
-    }
-   ]
-  },
-  {
-   "id": "abcd1c6706efcc5f",
-   "title": "Over 1,000 people rescued south of Crete on Saturday",
-   "link": "https://www.ekathimerini.com/news/1322842/over-900-people-rescued-south-of-crete-on-saturday/",
-   "summary_raw": "More than 1,000 people have been rescued from the sea off the southern coast of Crete since early Saturday morning, the Coast Guard said, as Mediterranean Sea crossings from north Africa continued to pick up.",
-   "source": "Kathimerini (EN)",
-   "side": "greek_media",
-   "lang": "en",
-   "published": "2026-11-28T11:30:00+00:00",
-   "collected": "2026-11-28T20:11:34.909802+00:00",
-   "keywords_hit": [
-    "coast guard"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "More than 1,000 people have been rescued from the sea off the southern coast of Crete since early Saturday morning, the Coast Guard said, as Mediterranean Sea crossings from north Africa continued to ",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart"
-   ],
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    }
-   ]
-  },
-  {
-   "id": "1bb745b0f82fbbee",
-   "title": "GÖKBORA: Ο τουρκικός πύραυλος αέρος-αέρος με εμβέλεια άνω των 185 km",
-   "link": "https://flight.com.gr/gokborathe-turkish-air-to-air-missile-with-a-range-of-over-185-km/?utm_source=rss&utm_medium=rss&utm_campaign=gokborathe-turkish-air-to-air-missile-with-a-range-of-over-185-km",
-   "summary_raw": "<p>Σε εξέλιξη βρίσκεται η ανάπτυξη του νέου τουρκικού πυραύλου αέρος-αέρος μεγάλης εμβέλειας GÖKBORA, όπως υποστηρίζει η Roketsan, με έμφαση στην ενσωμάτωσή του στο μαχητικό πέμπτης γενιάς KAAN και στο μη επανδρωμένο μαχητικό αεροσκάφος Bayraktar Kızılelma. Ο GÖKBORA, που παρουσιάστηκε για πρώτη φορά στη διεθνή έκθεση αμυντικού υλικού IDEF 2025 στην Κωνσταντινούπολη, αποτελεί τον πρώτο πύραυλο [&#8230;]<br />\n</p>\n<p>Το άρθρο <a href=\"https://flight.com.gr/gokborathe-turkish-air-to-air-missile-with-a-range-of-over-185-km/\">GÖKBORA: Ο τουρκικός πύραυλος αέρος-αέρος με εμβέλεια άνω των 185 km</a> εμφανίστηκε πρώτα στο <a href=\"https://flight.com.gr\">ΠΤΗΣΗ</a>.</p>",
-   "source": "Πτήση & Διάστημα",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-11-28T11:00:00+00:00",
-   "collected": "2026-11-28T11:53:33.938525+00:00",
-   "keywords_hit": [
-    "kaan",
-    "bayraktar"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": true,
-   "summary_el": "Σε εξέλιξη βρίσκεται η ανάπτυξη του νέου τουρκικού πυραύλου αέρος-αέρος μεγάλης εμβέλειας GÖKBORA, όπως υποστηρίζει η Roketsan, με έμφαση στην ενσωμάτωσή του στο μαχητικό πέμπτης γενιάς KAAN και στο μ",
-   "angle": null
-  },
-  {
-   "id": "f49f515944e9def6",
-   "title": "Date for trilateral meeting announced early next week",
-   "link": "https://cyprus-mail.com/2026/11/28/date-for-trilateral-meeting-announced-early-next-week",
-   "summary_raw": "The date for the trilateral meeting between President Nikos Christodoulides, Turkish Cypriot leader Tufan Erhurman and United Nations Secretary-General Antonio Guterres is set to be announced early next week. Sources close to the matter told the Cyprus News Agency that the meeting is likely to be held in New York. The trilateral meeting had been [&#8230;]",
-   "source": "Cyprus Mail",
-   "side": "cypriot_media",
-   "lang": "en",
-   "published": "2026-11-28T10:57:57+00:00",
-   "collected": "2026-11-28T11:53:40.469701+00:00",
-   "keywords_hit": [
-    "christodoulides"
-   ],
-   "category": "Κυπριακό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "The date for the trilateral meeting between President Nikos Christodoulides, Turkish Cypriot leader Tufan Erhurman and United Nations Secretary-General Antonio Guterres is set to be announced early ne",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κύπρος",
-     "lat": 34.9,
-     "lon": 33.2
-    }
-   ]
-  },
-  {
-   "id": "8a2d536b410a0b37",
-   "title": "Public Prosecutor orders detention of NOC oil marketing director - The Libya Observer",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNE5fbUZ3SmozWWRVSk1odmxZWFdxWlNBaFJiZm9zc0xTSHdSYkRPN1ZBd1JucDhERm5pUTdzTFc5YVJJYWdEdVRkNzdoZmtwd2NvOGl2T0NvTmlQdkp1MUhmNk5yaExFRHJDTXlrRkNzZFMtMGw1S0JBQnp0cTNoN3dsTFNoNGJGTkVERzNQQ3VpWlFTSVE?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNNE5fbUZ3SmozWWRVSk1odmxZWFdxWlNBaFJiZm9zc0xTSHdSYkRPN1ZBd1JucDhERm5pUTdzTFc5YVJJYWdEdVRkNzdoZmtwd2NvOGl2T0NvTmlQdkp1MUhmNk5yaExFRHJDTXlrRkNzZFMtMGw1S0JBQnp0cTNoN3dsTFNoNGJGTkVERzNQQ3VpWlFTSVE?oc=5\" target=\"_blank\">Public Prosecutor orders detention of NOC oil marketing director</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Libya Observer</font>",
-   "source": "Libya Observer",
-   "side": "north_africa",
-   "lang": "en",
-   "published": "2026-11-28T10:51:12+00:00",
-   "collected": "2026-11-29T01:20:21.606247+00:00",
-   "keywords_hit": [
-    "libya"
-   ],
-   "category": "Ενέργεια",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Public Prosecutor orders detention of NOC oil marketing director The Libya Observer",
-   "angle": null
-  },
-  {
-   "id": "5837a65018826085",
-   "title": "Trump Calling Putin 'My Friend' Is Like Cosying up to Hitler, Says Zelensky",
-   "link": "https://www.breitbart.com/europe/2026/11/28/trump-calling-putin-my-friend-is-like-cosying-up-to-hitler-says-zelensky/",
-   "summary_raw": "<p>Being friends with Putin is like cosying up to Adolf Hitler , Zelensky said in a calculated snub of President Trump.</p>\n<p>The post <a href=\"https://www.breitbart.com/europe/2026/11/28/trump-calling-putin-my-friend-is-like-cosying-up-to-hitler-says-zelensky/\" rel=\"nofollow\">Trump Calling Putin &#8216;My Friend&#8217; Is Like Cosying up to Hitler, Says Zelensky</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-11-28T10:50:58+00:00",
-   "collected": "2026-11-28T20:16:02.939431+00:00",
-   "keywords_hit": [
-    "trump"
-   ],
-   "category": "Διπλωματία",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Being friends with Putin is like cosying up to Adolf Hitler , Zelensky said in a calculated snub of President Trump. The post Trump Calling Putin ‘My Friend’ Is Like Cosying up to Hitler, Says Zelensk",
-   "angle": null
-  },
-  {
-   "id": "6454faba6a751680",
-   "title": "Menfi calls for investigation into attack on Russian vessel in Benghazi - The Libya Observer",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOakt3R1IyUm5nOEhpUGJRYVJSSzlpbmw4QUt0bERSckpCbjgzWl9Jd0FydVgwdVlZVlhuUFVSWk5wWDBJTjhUSUpETkRHdzB1UDZlUjJJVzdEV0xxaWdnYnVRbURqVVEyWlNSSy1pUmZKY2ZSRDFFMDZaY1JoQXVBT2pDQTlkMkJKLXY3Ny1JOA?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOakt3R1IyUm5nOEhpUGJRYVJSSzlpbmw4QUt0bERSckpCbjgzWl9Jd0FydVgwdVlZVlhuUFVSWk5wWDBJTjhUSUpETkRHdzB1UDZlUjJJVzdEV0xxaWdnYnVRbURqVVEyWlNSSy1pUmZKY2ZSRDFFMDZaY1JoQXVBT2pDQTlkMkJKLXY3Ny1JOA?oc=5\" target=\"_blank\">Menfi calls for investigation into attack on Russian vessel in Benghazi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Libya Observer</font>",
-   "source": "Libya Observer",
-   "side": "north_africa",
-   "lang": "en",
-   "published": "2026-11-28T10:47:42+00:00",
-   "collected": "2026-11-29T01:20:21.606436+00:00",
-   "keywords_hit": [
-    "libya",
-    "benghazi"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Menfi calls for investigation into attack on Russian vessel in Benghazi The Libya Observer",
-   "angle": null,
-   "corroborated_by": [
-    "Libya Review"
-   ],
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "ec401f50914d0e99",
-   "title": "Italy’s PM Meloni Warns Zelenskyy Over Ukrainian Strikes In Libya",
-   "link": "https://libyareview.com/70019/italys-pm-meloni-warns-zelenskyy-over-ukrainian-strikes-in-libya/",
-   "summary_raw": "<p>Italian Prime Minister Giorgia Meloni has told Ukrainian President Volodymyr Zelenskyy that Ukraine&#8217;s attacks on Russian vessels in Benghazi violated Libya&#8217;s sovereignty and risked spreading the Russia-Ukraine war into the Mediterranean. The warning came during a telephone conversation on Friday, 27 November, as tensions emerged between Rome and Kyiv over Ukraine&#8217;s military operations in eastern [&#8230;]</p>\n<p>The post <a href=\"https://libyareview.com/70019/italys-pm-meloni-warns-zelenskyy-over-ukrainian-strikes-in-libya/\">Italy&#8217;s PM Meloni Warns Zelenskyy Over Ukrainian Strikes In Libya</a> appeared first on <a href=\"https://libyareview.com\">LibyaReview</a>.</p>",
-   "source": "Libya Review",
-   "side": "north_africa",
-   "lang": "en",
-   "published": "2026-11-28T10:32:46+00:00",
-   "collected": "2026-11-28T11:53:46.341119+00:00",
-   "keywords_hit": [
-    "libya",
-    "benghazi"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Italian Prime Minister Giorgia Meloni has told Ukrainian President Volodymyr Zelenskyy that Ukraine’s attacks on Russian vessels in Benghazi violated Libya’s sovereignty and risked spreading the Russi",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Βεγγάζη",
-     "lat": 32.12,
-     "lon": 20.07
-    }
-   ]
-  },
-  {
-   "id": "eba2a4cb46693259",
-   "title": "Fourteen found dead on migrant boat off Spain’s Canary Islands",
-   "link": "https://cyprus-mail.com/2026/11/28/fourteen-found-dead-on-migrant-boat-off-spains-canary-islands",
-   "summary_raw": "Fourteen migrants were found dead after a boat carrying about 100 people was rescued near Spain’s Canary Islands, Spanish news agency EFE reported on Friday, as a surge in arrivals overwhelms authorities in the region. The deaths highlight the dangers of one of the world’s deadliest migration routes just days before Sunday’s general election in [&#8230;]",
-   "source": "Cyprus Mail",
-   "side": "cypriot_media",
-   "lang": "en",
-   "published": "2026-11-28T10:28:08+00:00",
-   "collected": "2026-11-28T11:53:40.470076+00:00",
-   "keywords_hit": [
-    "migrant"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Fourteen migrants were found dead after a boat carrying about 100 people was rescued near Spain’s Canary Islands, Spanish news agency EFE reported on Friday, as a surge in arrivals overwhelms authorit",
-   "angle": null
-  },
-  {
-   "id": "1d3efdd3d7273afe",
-   "title": "Κρήτη: Αυξημένες οι ροές μεταναστών – Περίπου 900 αφίξεις από τα ξημερώματα",
-   "link": "https://www.kathimerini.gr/society/564620425/kriti-ayximenes-oi-roes-metanaston-peripoy-900-afixeis-apo-ta-ximeromata/",
-   "summary_raw": "Δύο νέα περιστατικά με περίπου 320 μεταναστες καταγράφηκαν το πρωί του Σαββάτου ανεβάζοντας τον συνολικό αριθμό των περισυλλεγέντων από τα ξημερώματα σε περίπου 903.",
-   "source": "Καθημερινή",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-11-28T10:22:55+00:00",
-   "collected": "2026-11-28T11:54:08.032138+00:00",
-   "keywords_hit": [
-    "μεταναστ",
-    "αφίξεις"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Δύο νέα περιστατικά με περίπου 320 μεταναστες καταγράφηκαν το πρωί του Σαββάτου ανεβάζοντας τον συνολικό αριθμό των περισυλλεγέντων από τα ξημερώματα σε περίπου 903.",
-   "angle": null,
-   "corroborated_by": [
-    "Cretalive",
-    "Nea Kriti",
-    "ΕΡΤ News"
-   ],
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    }
-   ]
-  },
-  {
-   "id": "d5398c5066b4006a",
-   "title": "Turkish naval task group trains Libyan Naval Academy students",
-   "link": "https://www.aa.com.tr/en/turkiye/turkish-naval-task-group-trains-libyan-naval-academy-students/4141308",
-   "summary_raw": "‘Certificates were presented to the students upon completion of the training,’ ministry says",
-   "source": "Anadolu Agency (EN)",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-11-28T10:19:41+00:00",
-   "collected": "2026-11-28T11:53:29.647196+00:00",
-   "keywords_hit": [
-    "libya"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 4,
-   "turkish_narrative": true,
-   "summary_el": "‘Certificates were presented to the students upon completion of the training,’ ministry says",
-   "angle": null
-  },
-  {
-   "id": "c7b1f2e3df0cc3ce",
-   "title": "Καιρίδης στο ΕΡΤnews: Έφτασε η ώρα να ανοίξει η Θεολογική Σχολή της Χάλκης – Ο Ερντογάν το υπόσχεται εδώ και 25 χρόνια",
-   "link": "https://www.ertnews.gr/eidiseis/ellada/politiki/kairidis-sto-ertnews-eftase-i-ora-na-anoiksei-i-theologiki-sxoli-tis-xalkis-o-erntogan-to-yposxetai-edo-kai-25-xronia/",
-   "summary_raw": "<img alt=\"kairidis-1\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"925\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/11/kairidis-1.png\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1701\" /><p>Την ανάγκη επαναλειτουργίας της Θεολογικής Σχολής της Χάλκης, υπογραμμίζοντας ότι ο Ρετζέπ Ταγίπ Ερντογάν έχει υποσχεθεί το άνοιγμά της εδώ και 25 χρόνια, ανέδειξε ο κοινοβουλευτικός εκπρόσωπος της Νέας Δημοκρατίας, Δημήτρης Καιρίδης, μιλώντας στην εκπομπή «Δέκα με τόνο» του ΕΡΤnews, με αφορμή την επίσκεψη του Προέδρου της Δημοκρατίας στην Κωνσταντινούπολη και τη συνάντησή του με ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/ellada/politiki/kairidis-sto-ertnews-eftase-i-ora-na-anoiksei-i-theologiki-sxoli-tis-xalkis-o-erntogan-to-yposxetai-edo-kai-25-xronia/\" title=\"Καιρίδης στο ΕΡΤnews: Έφτασε η ώρα να ανοίξει η Θεολογική Σχολή της Χάλκης &#8211; Ο Ερντογάν το υπόσχεται εδώ και 25 χρόνια\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-11-28T10:06:03+00:00",
-   "collected": "2026-11-28T11:53:32.667704+00:00",
-   "keywords_hit": [
-    "ερντογάν"
-   ],
-   "category": "Ελληνοτουρκικά",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Την ανάγκη επαναλειτουργίας της Θεολογικής Σχολής της Χάλκης, υπογραμμίζοντας ότι ο Ρετζέπ Ταγίπ Ερντογάν έχει υποσχεθεί το άνοιγμά της εδώ και 25 χρόνια, ανέδειξε ο κοινοβουλευτικός εκπρόσωπος της Νέ",
-   "angle": null
-  },
-  {
-   "id": "51f91a6f9358fed3",
-   "title": "What’s behind the great sex recession?",
-   "link": "https://www.spiked-online.com/2026/11/28/whats-behind-the-great-sex-recession/",
-   "summary_raw": "<p>The post <a href=\"https://www.spiked-online.com/2026/11/28/whats-behind-the-great-sex-recession/\">What&#8217;s behind the great sex recession?</a> appeared first on <a href=\"https://www.spiked-online.com\">spiked</a>.</p>",
-   "source": "Spiked",
-   "side": "conservative_uk",
-   "lang": "en",
-   "published": "2026-11-28T09:55:47+00:00",
-   "collected": "2026-11-29T08:53:49.295422+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "The post What’s behind the great sex recession? appeared first on spiked .",
-   "angle": null
-  },
-  {
-   "id": "f64cda5bd58be626",
-   "title": "The Climate Hero Hiding Beneath the Ocean’s Surface",
-   "link": "https://insideclimatenews.org/news/28112026/kelp-forest-climate-hero/",
-   "summary_raw": "From our collaborating partner “Living on Earth,” public radio&#8217;s environmental news magazine, an interview by host Steve Curwood with author David Helvarg.&#160; Kelp forests are one of the most productive ecosystems on Earth, and the nearly 1 million square miles of them along the colder coastlines of the world are increasingly under threat from climate [&#8230;]",
-   "source": "Inside Climate News",
-   "side": "green_intl",
-   "lang": "en",
-   "published": "2026-11-28T09:55:00+00:00",
-   "collected": "2026-11-28T11:53:57.736287+00:00",
-   "keywords_hit": [
-    "climate"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by host Steve Curwood with author David Helvarg. Kelp forests are one of the most productive ",
-   "angle": null,
-   "corroborated_by": [
-    "ESG Today"
-   ]
-  },
-  {
-   "id": "37f1631c1e689d81",
-   "title": "Λιβύη: Αναβάλλεται η Σύνοδος Αφρικής – Συγγνώμη Ζελένσκι σε Μελόνι - slpress.gr",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWkRRdlVsNjVXR0tHWndqdWNrekdIaWRUbEhqV2J5VVRTQUx4ajlieWN4OXpvOW5SUzE5YUg0Qm1oUlBITVBZd2F1c19GTDJnNzRIbDlXYUdJTXlFeU9UWFVFTWlmTTh1Wmg4T0RqX1FxdUt1U1ByOEdqM3VFWnVCdXF0UjBCYlg1eXZEZUk0d3JiZWZUT1HSAZsBQVVfeXFMUENVZFhFSnlucnBSTmpxeDZGbU9tTFVRSnNXUzU4cDhVTlZBYWE2QmNKaFdPV3ZmNE1PeWh6VG1oYUFEWF8ydUdZTWFJZXRoZkpHSUhhMU1aXzIyOHNTRlVoaXJOV3IwMkdReEV3aTdxN0cxQ3B0RVRvRFV2U0VYTFRQLUpFLVpNMVZYYUhZUTJDbVg0Vi05MThnNUU?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOWkRRdlVsNjVXR0tHWndqdWNrekdIaWRUbEhqV2J5VVRTQUx4ajlieWN4OXpvOW5SUzE5YUg0Qm1oUlBITVBZd2F1c19GTDJnNzRIbDlXYUdJTXlFeU9UWFVFTWlmTTh1Wmg4T0RqX1FxdUt1U1ByOEdqM3VFWnVCdXF0UjBCYlg1eXZEZUk0d3JiZWZUT1HSAZsBQVVfeXFMUENVZFhFSnlucnBSTmpxeDZGbU9tTFVRSnNXUzU4cDhVTlZBYWE2QmNKaFdPV3ZmNE1PeWh6VG1oYUFEWF8ydUdZTWFJZXRoZkpHSUhhMU1aXzIyOHNTRlVoaXJOV3IwMkdReEV3aTdxN0cxQ3B0RVRvRFV2U0VYTFRQLUpFLVpNMVZYYUhZUTJDbVg0Vi05MThnNUU?oc=5\" target=\"_blank\">Λιβύη: Αναβάλλεται η Σύνοδος Αφρικής – Συγγνώμη Ζελένσκι σε Μελόνι</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">slpress.gr</font>",
-   "source": "SLpress",
-   "side": "greek_analysis",
-   "lang": "el",
-   "published": "2026-11-28T09:51:13+00:00",
-   "collected": "2026-11-29T01:20:24.648832+00:00",
-   "keywords_hit": [
-    "λιβύη"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Λιβύη: Αναβάλλεται η Σύνοδος Αφρικής – Συγγνώμη Ζελένσκι σε Μελόνι slpress.gr",
-   "angle": null
-  },
-  {
-   "id": "f72242cec1a2c2d0",
-   "title": "Εντοπισμός 35 αλλοδαπών στη Μεγίστη από το Λιμενικό",
-   "link": "https://www.dimokratiki.gr/28-11-2026/entopismos-35-allodapon-sti-megisti-apo-to-limeniko/?utm_source=rss&utm_medium=rss&utm_campaign=entopismos-35-allodapon-sti-megisti-apo-to-limeniko",
-   "summary_raw": "<p>Τις πρωινές ώρες χθες, ενημερώθηκε η Λιμενική Αρχή της Ρόδου για την ύπαρξη αλλοδαπών στη νήσο Στρογγυλή Μεγίστης. Στην περιοχή έσπευσε Περιπολικό σκάφος Λ.Σ.-ΕΛ.ΑΚΤ. (ΠΛΣ), το οποίο εντόπισε 35 αλλοδαπούς (21 άνδρες, 8 γυναίκες και 6 ανήλικοι) σε δύσβατη περιοχή του νησιού. Στη συνέχεια, οι αλλοδαποί παρελήφθησαν από δύο ΠΛΣ και μεταφέρθηκαν στο λιμάνι της...&#160; <a class=\"excerpt-read-more\" href=\"https://www.dimokratiki.gr/28-11-2026/entopismos-35-allodapon-sti-megisti-apo-to-limeniko/\" style=\"font-size: 12px;\" title=\"Εντοπισμός 35 αλλοδαπών στη Μεγίστη από το Λιμενικό\"><i class=\"icon-arrow-right-square-fill\"></i></a></p>\n<p><a href=\"https://www.dimokratiki.gr/28-11-2026/entopismos-35-allodapon-sti-megisti-apo-to-limeniko/\">Εντοπισμός 35 αλλοδαπών στη Μεγίστη από το Λιμενικό</a></p>",
-   "source": "Δημοκρατική Ρόδου",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-11-28T09:38:47+00:00",
-   "collected": "2026-11-28T11:54:04.406931+00:00",
-   "keywords_hit": [
-    "λιμενικ"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Τις πρωινές ώρες χθες, ενημερώθηκε η Λιμενική Αρχή της Ρόδου για την ύπαρξη αλλοδαπών στη νήσο Στρογγυλή Μεγίστης. Στην περιοχή έσπευσε Περιπολικό σκάφος Λ.Σ.-ΕΛ.ΑΚΤ. (ΠΛΣ), το οποίο εντόπισε 35 αλλοδ",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ρόδος",
-     "lat": 36.43,
-     "lon": 28.22
-    }
-   ]
-  },
-  {
-   "id": "2c4586a829b5281f",
-   "title": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5\" target=\"_blank\">Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-   "source": "Reuters World",
-   "side": "international",
-   "lang": "en",
-   "published": "2026-11-28T09:38:10+00:00",
-   "collected": "2026-11-28T11:53:41.357298+00:00",
-   "keywords_hit": [
-    "libya"
-   ],
-   "category": "Διπλωματία",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says Reuters",
-   "angle": null
   }
  ]
 }
