@@ -1,7 +1,990 @@
 {
- "updated": "2026-12-17T02:32:12.539611+00:00",
- "count": 1034,
+ "updated": "2026-12-17T10:00:08.686320+00:00",
+ "count": 1024,
  "items": [
+  {
+   "id": "555b141db75d61c9",
+   "title": "Η ExxonMobil ανοίγει δρόμο για το κυπριακό φυσικό αέριο",
+   "link": "https://www.pentapostagma.gr/oikonomia/7403543_i-exxonmobil-anoigei-dromo-gia-kypriako-fysiko-aerio",
+   "summary_raw": "Επιταχύνονται οι διαπραγματεύσεις για την αξιοποίηση των κυπριακών κοιτασμάτων με τη συμμετοχή της QatarEnergy",
+   "source": "Πενταπόσταγμα",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-17T09:49:29+00:00",
+   "collected": "2026-12-17T09:57:57.306141+00:00",
+   "keywords_hit": [
+    "exxon",
+    "φυσικό αέριο"
+   ],
+   "category": "Ενέργεια",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Επιταχύνονται οι διαπραγματεύσεις για την αξιοποίηση των κυπριακών κοιτασμάτων με τη συμμετοχή της QatarEnergy",
+   "angle": null,
+   "corroborated_by": [
+    "Philenews"
+   ]
+  },
+  {
+   "id": "85fd9f0fed16eadc",
+   "title": "«ΦΟΡΜΙΩΝ»: Η τρίτη φρεγάτα FDI υψώνει περήφανα την ελληνική σημαία",
+   "link": "https://www.onalert.gr/enoples-dynameis/formion-i-triti-fregata-fdi-ypsonei-perifana-tin-elliniki-simaia/840814/",
+   "summary_raw": "Οι επιχειρησιακές δυνατότητες της διαμόρφωσης «Standard I» - Θα παραμείνει στα γαλλικά ναυπηγεία μέχρι τον Μάρτιο του 2027",
+   "source": "OnAlert",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-17T09:48:53+00:00",
+   "collected": "2026-12-17T09:57:42.545847+00:00",
+   "keywords_hit": [
+    "fdi"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Οι επιχειρησιακές δυνατότητες της διαμόρφωσης «Standard I» - Θα παραμείνει στα γαλλικά ναυπηγεία μέχρι τον Μάρτιο του 2027",
+   "angle": null
+  },
+  {
+   "id": "fe6f6506a033860a",
+   "title": "Χάρης Δούκας – Επιμένει στο δικαίωμα ψήφου των μεταναστών",
+   "link": "https://www.pentapostagma.gr/politiki/7403540_haris-doykas-epimenei-sto-dikaioma-psifoy-ton-metanaston",
+   "summary_raw": "Επιμένει ο δήμαρχος Αθηναίων παρά τις αντιδράσεις – Απαντήσεις από τον Ανδρουλάκη ζητά η ΝΔ",
+   "source": "Πενταπόσταγμα",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-17T09:39:47+00:00",
+   "collected": "2026-12-17T09:57:57.306520+00:00",
+   "keywords_hit": [
+    "μεταναστ"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Επιμένει ο δήμαρχος Αθηναίων παρά τις αντιδράσεις – Απαντήσεις από τον Ανδρουλάκη ζητά η ΝΔ",
+   "angle": null,
+   "corroborated_by": [
+    "iefimerida",
+    "ΕΡΤ News",
+    "Εφημερίδα των Συντακτών"
+   ]
+  },
+  {
+   "id": "d67c6fff7d4a1f44",
+   "title": "Türkiye says F-35 delivery schedule to be determined by ongoing efforts, procurement talks",
+   "link": "https://www.aa.com.tr/en/turkiye/turkiye-says-f-35-delivery-schedule-to-be-determined-by-ongoing-efforts-procurement-talks/4162461",
+   "summary_raw": "Ankara continues talks with US on lifting CAATSA sanctions, resolving F-35, F-16 procurement issues, says National Defense Ministry",
+   "source": "Anadolu Agency (EN)",
+   "side": "turkish_state",
+   "lang": "en",
+   "published": "2026-12-17T09:36:28+00:00",
+   "collected": "2026-12-17T09:57:37.377958+00:00",
+   "keywords_hit": [
+    "f-16",
+    "f-35"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": true,
+   "summary_el": "Ankara continues talks with US on lifting CAATSA sanctions, resolving F-35, F-16 procurement issues, says National Defense Ministry",
+   "angle": null,
+   "corroborated_by": [
+    "Al-Monitor Turkey",
+    "Telegram @OSINTdefender"
+   ],
+   "locations": [
+    {
+     "name": "Άγκυρα",
+     "lat": 39.93,
+     "lon": 32.86
+    }
+   ]
+  },
+  {
+   "id": "cc5616d28684439e",
+   "title": "Nordic Air Power: Οι Σκανδιναβοί δημιουργούν αεροπορικό θόλο 250 μαχητικών F-35 και Gripen απέναντι στη ρωσική απειλή",
+   "link": "https://www.protothema.gr/world/article/1928650/nordic-air-power-oi-skandinavoi-dimiourgoun-aeroporiko-tholo-250-mahitikon-f-35-kai-gripen-apenadi-sti-rosiki-apeili/?utm_source=rss",
+   "summary_raw": "Σουηδία, Νορβηγία, Δανία και Φινλανδία ενοποιούν τις αεροπορικές τους δυνάμεις, δημιουργώντας έναν στόλο μεγαλύτερο από εκείνους της Γαλλίας, της Γερμανίας και της Βρετανίας - Οι φόβοι για τη Μόσχα, η αβεβαιότητα για τον Τραμπ και οι εξοπλισμοί δισεκατομμυρίων",
+   "source": "Πρώτο Θέμα",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-17T09:33:00+00:00",
+   "collected": "2026-12-17T09:58:15.981801+00:00",
+   "keywords_hit": [
+    "f-35"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Σουηδία, Νορβηγία, Δανία και Φινλανδία ενοποιούν τις αεροπορικές τους δυνάμεις, δημιουργώντας έναν στόλο μεγαλύτερο από εκείνους της Γαλλίας, της Γερμανίας και της Βρετανίας - Οι φόβοι για τη Μόσχα, η",
+   "angle": null,
+   "corroborated_by": [
+    "SLpress",
+    "iefimerida",
+    "Τα Νέα"
+   ]
+  },
+  {
+   "id": "d44fe2af80a0e895",
+   "title": "Αγυιά Χανίων: Χάος με αποδράσεις και συμπλοκές μεταναστών",
+   "link": "https://www.pentapostagma.gr/koinonia/7403538_agyia-hanion-haos-me-apodraseis-kai-symplokes-metanaston",
+   "summary_raw": "Συμπλοκή και τραυματίες μετά την επιστροφή",
+   "source": "Πενταπόσταγμα",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-17T09:32:36+00:00",
+   "collected": "2026-12-17T09:57:57.306622+00:00",
+   "keywords_hit": [
+    "μεταναστ"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Συμπλοκή και τραυματίες μετά την επιστροφή",
+   "angle": null
+  },
+  {
+   "id": "c44737582debebd6",
+   "title": "Γερμανία: Η AfD κυβερνά και παίρνει φόρα ενάντια σε πρόσφυγες και πολιτισμό",
+   "link": "https://www.efsyn.gr/kosmos/1532336/germania-i-afd-kyverna-kai-pairnei-fora-enantia-se-prosfyges-kai-politismo/",
+   "summary_raw": "Η ανάδειξη της Εναλλακτικής για τη Γερμανία σε κυβερνητική δύναμη στο κρατίδιο της Σαξονίας-Ανχαλτ ανοίγει την όρεξη στο ακροδεξιό μόρφωμα να ξεδιπλώσει σε όλη τη χώρα την εν πολλοίς αντισυνταγματική ατζέντα του, ενάντια στους πρόσφυγες και τον πολιτισμό",
+   "source": "Εφημερίδα των Συντακτών",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-17T09:21:48+00:00",
+   "collected": "2026-12-17T09:58:20.425297+00:00",
+   "keywords_hit": [
+    "πρόσφυγ"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Η ανάδειξη της Εναλλακτικής για τη Γερμανία σε κυβερνητική δύναμη στο κρατίδιο της Σαξονίας-Ανχαλτ ανοίγει την όρεξη στο ακροδεξιό μόρφωμα να ξεδιπλώσει σε όλη τη χώρα την εν πολλοίς αντισυνταγματική ",
+   "angle": null
+  },
+  {
+   "id": "4a869d537d515bcc",
+   "title": "Disclose.tv JUST IN - Germany's domestic intelligence agency(Verfassungsschutz) files 682 pages of new evidence in a bid to class the AfD as \"confirmed right-wing extremist\", up fr…",
+   "link": "https://t.me/OSINTLive/603506",
+   "summary_raw": "Disclose.tv JUST IN - Germany's domestic intelligence agency(Verfassungsschutz) files 682 pages of new evidence in a bid to class the AfD as \"confirmed right-wing extremist\", up from its current status as a \"suspected case.\" — Focus tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-17T09:19:56+00:00",
+   "collected": "2026-12-17T09:59:02.106300+00:00",
+   "keywords_hit": [
+    "intelligence agency"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Disclose.tv JUST IN - Germany's domestic intelligence agency(Verfassungsschutz) files 682 pages of new evidence in a bid to class the AfD as \"confirmed right-wing extremist\", up from its current statu",
+   "angle": null,
+   "corroborated_by": [
+    "Brussels Signal"
+   ]
+  },
+  {
+   "id": "e3ec4b9bfd94d780",
+   "title": "Δένδιας: Έρχεται την Δευτέρα σε Ορεστιάδα, Διδυμότειχο για να παραδώσει νέες Στρατιωτικές Κατοικίες (ΣΟΑ)",
+   "link": "https://www.evros-news.gr/2026/12/17/dendias-erchetai-tin-deftera-se-orestiada-didymoteicho-gia-na-paradosei-nees-stratiotikes-katoikies-soa/",
+   "summary_raw": "Σε Ορεστιάδα και Διδυμότειχο θα βρεθεί την ερχόμενη Δευτέρα 21 Δεκεμβρίου ο υπουργός Εθνικής Άμυνας Νίκος Δένδιας, προκειμένου να παραδώσει νέες Στρατιωτικές Κατοικίες (ΣΟΑ) που [&#8230;]",
+   "source": "Evros News",
+   "side": "thrace_greek",
+   "lang": "el",
+   "published": "2026-12-17T09:19:40+00:00",
+   "collected": "2026-12-17T09:57:46.663299+00:00",
+   "keywords_hit": [
+    "δένδιας"
+   ],
+   "category": "Θράκη",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Σε Ορεστιάδα και Διδυμότειχο θα βρεθεί την ερχόμενη Δευτέρα 21 Δεκεμβρίου ο υπουργός Εθνικής Άμυνας Νίκος Δένδιας, προκειμένου να παραδώσει νέες Στρατιωτικές Κατοικίες (ΣΟΑ) που […]",
+   "angle": null,
+   "corroborated_by": [
+    "Παρατηρητής της Θράκης"
+   ],
+   "locations": [
+    {
+     "name": "Ορεστιάδα",
+     "lat": 41.5,
+     "lon": 26.53
+    },
+    {
+     "name": "Διδυμότειχο",
+     "lat": 41.35,
+     "lon": 26.5
+    }
+   ]
+  },
+  {
+   "id": "6302732467833a7e",
+   "title": "Daily News Egypt: Κυπριακό φυσικό αέριο μέσω Αιγύπτου στις διεθνείς αγορές – Ετοιμάζει προσχέδιο συμφωνίας η ExxonMobil",
+   "link": "https://www.philenews.com/oikonomia/kypros/article/1809845/daily-news-egypt-kipriako-fisiko-aerio-meso-egiptou-stis-diethnis-agores-etimazi-proschedio-simfonias-i-exxonmobil/",
+   "summary_raw": "<p>Σε εξέλιξη βρίσκεται η προετοιμασία προσχεδίου συμφωνίας για τη μεταφορά φυσικού αερίου από τα κοιτάσματα της ExxonMobil στην κυπριακή ΑΟΖ προς την Αίγυπτο, με στόχο την αξιοποίηση των αιγυπτιακών υποδομών για την επεξεργασία, την υγροποίηση και την επανεξαγωγή του στις διεθνείς αγορές. Η επιτάχυνση των διαπραγματεύσεων και η πρόοδος της σχετικής μελέτης βρέθηκαν στο επίκεντρο [&#8230;]</p>\n<p>Το άρθρο <a href=\"https://www.philenews.com/oikonomia/kypros/article/1809845/daily-news-egypt-kipriako-fisiko-aerio-meso-egiptou-stis-diethnis-agores-etimazi-proschedio-simfonias-i-exxonmobil/\">Daily News Egypt: Κυπριακό φυσικό αέριο μέσω Αιγύπτου στις διεθνείς αγορές – Ετοιμάζει προσχέδιο συμφωνίας η ExxonMobil</a> εμφανίστηκε πρώτα στο <a href=\"https://www.philenews.com\">Philenews</a>.</p>",
+   "source": "Philenews",
+   "side": "cypriot_media",
+   "lang": "el",
+   "published": "2026-12-17T09:16:40+00:00",
+   "collected": "2026-12-17T09:57:58.154558+00:00",
+   "keywords_hit": [
+    "αοζ",
+    "exxon",
+    "φυσικό αέριο"
+   ],
+   "category": "Ενέργεια",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Σε εξέλιξη βρίσκεται η προετοιμασία προσχεδίου συμφωνίας για τη μεταφορά φυσικού αερίου από τα κοιτάσματα της ExxonMobil στην κυπριακή ΑΟΖ προς την Αίγυπτο, με στόχο την αξιοποίηση των αιγυπτιακών υπο",
+   "angle": null,
+   "corroborated_by": [
+    "Πενταπόσταγμα"
+   ]
+  },
+  {
+   "id": "8c43516536ee4ae1",
+   "title": "EU prosecutors send police to Vox headquarters in probe over MEP assistants",
+   "link": "https://brusselssignal.eu/2026/12/eu-prosecutors-send-police-to-vox-headquarters-in-probe-over-mep-assistants/",
+   "summary_raw": "The operation at the Spanish right-wing party's offices in Madrid came a day after the European Public Prosecutor's Office asked the European Parliament to lift the immunity of Vox's leader in Brussels, Jorge Buxadé.\n<p><a href=\"https://brusselssignal.eu/2026/12/eu-prosecutors-send-police-to-vox-headquarters-in-probe-over-mep-assistants/\" rel=\"nofollow\">Source</a></p>",
+   "source": "Brussels Signal",
+   "side": "conservative_eu",
+   "lang": "en",
+   "published": "2026-12-17T09:10:26+00:00",
+   "collected": "2026-12-17T09:58:21.256908+00:00",
+   "keywords_hit": [
+    "vox"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "The operation at the Spanish right-wing party's offices in Madrid came a day after the European Public Prosecutor's Office asked the European Parliament to lift the immunity of Vox's leader in Brussel",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "8c666f42a9c0f961",
+   "title": "Τουρκικό υπουργείο Άμυνας: Μετά τη μεταβίβαση των S-400 ανοίγει ο δρόμος για την άρση των κυρώσεων και τα F-35",
+   "link": "https://www.protothema.gr/world/article/1928633/tourkiko-upourgeio-amunas-meta-ti-metavivasi-ton-s-400-anoigei-o-dromos-gia-tin-arsi-ton-kuroseon-kai-ta-f-35/?utm_source=rss",
+   "summary_raw": "Συνεχίζονται οι επαφές με τις ΗΠΑ - Η Άγκυρα υποστηρίζει ότι η άρση των κυρώσεων CAATSA και η υπέρβαση των νομικών εμποδίων για την προμήθεια των F-35 μπορούν να προχωρήσουν παράλληλα",
+   "source": "Πρώτο Θέμα",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-17T09:04:00+00:00",
+   "collected": "2026-12-17T09:58:15.983686+00:00",
+   "keywords_hit": [
+    "f-35",
+    "s-400"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": true,
+   "summary_el": "Συνεχίζονται οι επαφές με τις ΗΠΑ - Η Άγκυρα υποστηρίζει ότι η άρση των κυρώσεων CAATSA και η υπέρβαση των νομικών εμποδίων για την προμήθεια των F-35 μπορούν να προχωρήσουν παράλληλα",
+   "angle": null,
+   "corroborated_by": [
+    "Defence Point",
+    "SLpress",
+    "ΓΕΕΘΑ",
+    "Τα Νέα"
+   ],
+   "locations": [
+    {
+     "name": "Άγκυρα",
+     "lat": 39.93,
+     "lon": 32.86
+    }
+   ]
+  },
+  {
+   "id": "4e9d1ef95264a917",
+   "title": "Πλεύρης στο ΕΡΤnews: «Επικίνδυνο, προκλητικό και αντισυνταγματικό» το ψήφισμα του δήμου Αθηναίων για την ψήφο μεταναστών",
+   "link": "https://www.ertnews.gr/eidiseis/ellada/politiki/pleyris-sto-ertnews-epikindyno-proklitiko-kai-antisyntagmatiko-to-psifisma-tou-dimou-athinaion-gia-tin-psifo-metanaston/",
+   "summary_raw": "<img alt=\"pleuris-site-1200x675\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"675\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/12/pleuris-site-1200x675-1.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1200\" /><p>«Επικίνδυνο, προκλητικό και αντισυνταγματικό» χαρακτήρισε ο υπουργός Μετανάστευσης και Ασύλου, Θάνος Πλεύρης, το ψήφισμα του Δημοτικού Συμβουλίου του Δήμου Αθηναίων για τη χορήγηση δικαιώματος ψήφου σε μετανάστες και πρόσφυγες στις αυτοδιοικητικές εκλογές, μιλώντας στην εκπομπή «News Room» του ΕΡΤnews. Ο υπουργός ξεκαθάρισε ότι η κυβέρνηση δεν προτίθεται να προχωρήσει σε σχετική νομοθετική ρύθμιση, ενώ εξαπέλυσε ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/ellada/politiki/pleyris-sto-ertnews-epikindyno-proklitiko-kai-antisyntagmatiko-to-psifisma-tou-dimou-athinaion-gia-tin-psifo-metanaston/\" title=\"Πλεύρης στο ΕΡΤnews: «Επικίνδυνο, προκλητικό και αντισυνταγματικό» το ψήφισμα του δήμου Αθηναίων για την ψήφο μεταναστών\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
+   "source": "ΕΡΤ News",
+   "side": "greek_media",
+   "lang": "el",
+   "published": "2026-12-17T08:53:55+00:00",
+   "collected": "2026-12-17T09:57:40.582612+00:00",
+   "keywords_hit": [
+    "μεταναστ",
+    "πρόσφυγ"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "«Επικίνδυνο, προκλητικό και αντισυνταγματικό» χαρακτήρισε ο υπουργός Μετανάστευσης και Ασύλου, Θάνος Πλεύρης, το ψήφισμα του Δημοτικού Συμβουλίου του Δήμου Αθηναίων για τη χορήγηση δικαιώματος ψήφου σ",
+   "angle": null,
+   "corroborated_by": [
+    "iefimerida",
+    "Εφημερίδα των Συντακτών",
+    "Πενταπόσταγμα"
+   ]
+  },
+  {
+   "id": "7afc06505a81d629",
+   "title": "Σάμος: Εντοπισμός 22 μεταναστών στο ακρωτήρι «Γάτος» – Συνελήφθη 38χρονος ως διακινητής",
+   "link": "https://www.ertnews.gr/eidiseis/samos-entopismos-22-metanaston-sto-akrotiri-gatos-synelifthi-38xronos-os-diakinitis/",
+   "summary_raw": "<img alt=\"limeniko-skafos\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"675\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/10/limeniko-skafos.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1200\" /><p>Στον εντοπισμό 22 αλλοδαπών, μεταξύ των οποίων και ένα ανήλικο παιδί, προχώρησαν τις πρωινές ώρες της 15ης Δεκεμβρίου 2026 στελέχη της Αστυνομικής Διεύθυνσης Σάμου, με τη συνδρομή προσωπικού των παράκτιων περιπολιών της FRONTEX. Οι αλλοδαποί, συγκεκριμένα 14 άνδρες, 7 γυναίκες και ένα ανήλικο, εντοπίστηκαν στην ευρύτερη χερσαία περιοχή του ακρωτηρίου «Γάτος», κοντά στην ακτή «Σιδερά», ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/samos-entopismos-22-metanaston-sto-akrotiri-gatos-synelifthi-38xronos-os-diakinitis/\" title=\"Σάμος: Εντοπισμός 22 μεταναστών στο ακρωτήρι «Γάτος» – Συνελήφθη 38χρονος ως διακινητής\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
+   "source": "ΕΡΤ News",
+   "side": "greek_media",
+   "lang": "el",
+   "published": "2026-12-17T08:36:58+00:00",
+   "collected": "2026-12-17T09:57:40.585465+00:00",
+   "keywords_hit": [
+    "μεταναστ",
+    "frontex",
+    "διακινητ"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Στον εντοπισμό 22 αλλοδαπών, μεταξύ των οποίων και ένα ανήλικο παιδί, προχώρησαν τις πρωινές ώρες της 15ης Δεκεμβρίου 2026 στελέχη της Αστυνομικής Διεύθυνσης Σάμου, με τη συνδρομή προσωπικού των παράκ",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Σάμος",
+     "lat": 37.75,
+     "lon": 26.98
+    }
+   ]
+  },
+  {
+   "id": "9c8c8e3dcb8fe0de",
+   "title": "Κήποι Έβρου: Προχωρούν οι εργασίες αναβάθμισης του Συνοριακού Σταθμού - E-evros",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNTJXRUVmS1JQZWRMbnFSSXY2RFlaZW05TVRHUW4wWGV5cUlGRUZxTnFQWldveTFTTS1LMG5JTExuT2FxZTRlTUFmN2t3a2tSbmlROEVQYnRUYm1NV0dOa2lRVmNINS1hRkp1cDJwSXc0MThNMktUYVZ0eE5JYzlROUd2bngzcjFDb0FBYmpsTHB2TXM5VVYzR3FKRlEzQWRGZ0tFa1pYMDZDYmhEdkxvUHEyS2Y1Zw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPNTJXRUVmS1JQZWRMbnFSSXY2RFlaZW05TVRHUW4wWGV5cUlGRUZxTnFQWldveTFTTS1LMG5JTExuT2FxZTRlTUFmN2t3a2tSbmlROEVQYnRUYm1NV0dOa2lRVmNINS1hRkp1cDJwSXc0MThNMktUYVZ0eE5JYzlROUd2bngzcjFDb0FBYmpsTHB2TXM5VVYzR3FKRlEzQWRGZ0tFa1pYMDZDYmhEdkxvUHEyS2Y1Zw?oc=5\" target=\"_blank\">Κήποι Έβρου: Προχωρούν οι εργασίες αναβάθμισης του Συνοριακού Σταθμού</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">E-evros</font>",
+   "source": "e-Evros",
+   "side": "migration_local",
+   "lang": "el",
+   "published": "2026-12-17T08:21:14+00:00",
+   "collected": "2026-12-17T09:58:15.755412+00:00",
+   "keywords_hit": [
+    "evros"
+   ],
+   "category": "Θράκη",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Κήποι Έβρου: Προχωρούν οι εργασίες αναβάθμισης του Συνοριακού Σταθμού E-evros",
+   "angle": null,
+   "corroborated_by": [
+    "Evros News"
+   ],
+   "locations": [
+    {
+     "name": "Έβρος",
+     "lat": 41.12,
+     "lon": 26.35
+    }
+   ]
+  },
+  {
+   "id": "5d5a2b1f77c2f445",
+   "title": "AfD’s Siegmund moves to ban rainbow flags in Saxony-Anhalt schools and step up deportations",
+   "link": "https://brusselssignal.eu/2026/12/afds-siegmund-moves-to-ban-rainbow-flags-in-saxony-anhalt-schools-and-step-up-deportations/",
+   "summary_raw": "Germany's first Alternative for Germany government plans to put the national flag in place of Pride symbols at schools while expanding deportation detention and setting up a remigration office.\n<p><a href=\"https://brusselssignal.eu/2026/12/afds-siegmund-moves-to-ban-rainbow-flags-in-saxony-anhalt-schools-and-step-up-deportations/\" rel=\"nofollow\">Source</a></p>",
+   "source": "Brussels Signal",
+   "side": "conservative_eu",
+   "lang": "en",
+   "published": "2026-12-17T08:19:58+00:00",
+   "collected": "2026-12-17T09:58:21.257276+00:00",
+   "keywords_hit": [
+    "deportation",
+    "deportation",
+    "remigration",
+    "afd"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Germany's first Alternative for Germany government plans to put the national flag in place of Pride symbols at schools while expanding deportation detention and setting up a remigration office. Source",
+   "angle": null,
+   "corroborated_by": [
+    "Telegram @OSINTLive"
+   ]
+  },
+  {
+   "id": "4cdbe51716421834",
+   "title": "Τη Δευτέρα στην Ορεστιάδα ο Νίκος Δένδιας για τις 12 νέες κατοικίες στρατιωτικών. - E-evros",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbU1ibVVMbmpEX3VJWWZ4SHc2MmRYMkhMY3VIQUFhNzFEeDRwUEQzMTdRZGV3RVdyLUpzRUdpd082aXlaSVB5d0FFYUNIM2JvaTNMbVc0UFpYNVFkN1BJR2tHN3NwU2ZsNEpvWjg5cTdkN1U5XzExeUptZXktSVU3OTRrU2JhbTBaeHZhUjdDdHlMVXlrSm1XOGZDMEYxSzEtUW9CNU1BaWhrbmhYQ2ktdU1kd0dDdlJLZlkxMjlBZWVZZ2lIUHc?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNbU1ibVVMbmpEX3VJWWZ4SHc2MmRYMkhMY3VIQUFhNzFEeDRwUEQzMTdRZGV3RVdyLUpzRUdpd082aXlaSVB5d0FFYUNIM2JvaTNMbVc0UFpYNVFkN1BJR2tHN3NwU2ZsNEpvWjg5cTdkN1U5XzExeUptZXktSVU3OTRrU2JhbTBaeHZhUjdDdHlMVXlrSm1XOGZDMEYxSzEtUW9CNU1BaWhrbmhYQ2ktdU1kd0dDdlJLZlkxMjlBZWVZZ2lIUHc?oc=5\" target=\"_blank\">Τη Δευτέρα στην Ορεστιάδα ο Νίκος Δένδιας για τις 12 νέες κατοικίες στρατιωτικών.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">E-evros</font>",
+   "source": "e-Evros",
+   "side": "migration_local",
+   "lang": "el",
+   "published": "2026-12-17T08:18:26+00:00",
+   "collected": "2026-12-17T09:58:15.759531+00:00",
+   "keywords_hit": [
+    "δένδιας",
+    "evros"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Τη Δευτέρα στην Ορεστιάδα ο Νίκος Δένδιας για τις 12 νέες κατοικίες στρατιωτικών. E-evros",
+   "angle": null,
+   "corroborated_by": [
+    "iefimerida",
+    "Τα Νέα"
+   ],
+   "locations": [
+    {
+     "name": "Ορεστιάδα",
+     "lat": 41.5,
+     "lon": 26.53
+    }
+   ]
+  },
+  {
+   "id": "1b803c62735b9229",
+   "title": "Aποζημίωση 25 ευρώ για κάθε μια ημέρα που έμεινε στη φυλακή σε 27χρονο Αφγανό που συνελήφθη ως διακινητής μεταναστών",
+   "link": "https://www.protothema.gr/greece/article/1928612/apozimiosi-25-euro-gia-kathe-mia-imera-pou-emeine-sti-fulaki-se-27hrono-afgano-pou-sunelifthi-os-diakinitis/?utm_source=rss",
+   "summary_raw": "Την αποζημίωση αποφάσισε το Εφετείο Δωδεκανήσων",
+   "source": "Πρώτο Θέμα",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-17T08:16:00+00:00",
+   "collected": "2026-12-17T09:58:15.985758+00:00",
+   "keywords_hit": [
+    "μεταναστ",
+    "διακινητ"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Την αποζημίωση αποφάσισε το Εφετείο Δωδεκανήσων",
+   "angle": null
+  },
+  {
+   "id": "db6b003bba3ed956",
+   "title": "Executive summary - IEA - International Energy Agency",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zTTA2WW1GVGxJbm9MNXVIaURZT0pYb3ZBVjJyMDBWamtLYlZodFgtbW51c0lZOElNZ1laWjhTM0RpcGdtbGNSbUtrTlhGalJqdndyZVpTVVI4MjVaRFZpTXZXbFNkUQ?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zTTA2WW1GVGxJbm9MNXVIaURZT0pYb3ZBVjJyMDBWamtLYlZodFgtbW51c0lZOElNZ1laWjhTM0RpcGdtbGNSbUtrTlhGalJqdndyZVpTVVI4MjVaRFZpTXZXbFNkUQ?oc=5\" target=\"_blank\">Executive summary</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IEA - International Energy Agency</font>",
+   "source": "IEA",
+   "side": "green_org",
+   "lang": "en",
+   "published": "2026-12-17T08:13:47+00:00",
+   "collected": "2026-12-17T09:58:07.288234+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Executive summary IEA - International Energy Agency",
+   "angle": null,
+   "corroborated_by": [
+    "European Environment Agency",
+    "Inside Climate News"
+   ]
+  },
+  {
+   "id": "6310e0a1657a63ad",
+   "title": "«Φορμίων»: Σήμερα η ύψωση της ελληνικής σημαίας στην τρίτη Belharra – Γιατί ξεχωρίζει από τις άλλες δύο φρεγάτες",
+   "link": "https://www.efsyn.gr/ellada/1532329/formion-simera-i-ypsosi-tis-ellinikis-simaias-stin-triti-belharra-giati-xehorizei-apo-tis-alles-dyo-fregates/",
+   "summary_raw": "Η τελετή θα πραγματοποιηθεί στις εγκαταστάσεις της Naval Group παρουσία του Νίκου Δένδια - Η ιστορία του ονόματος «Φορμίων».",
+   "source": "Εφημερίδα των Συντακτών",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-17T07:37:36+00:00",
+   "collected": "2026-12-17T09:58:20.427940+00:00",
+   "keywords_hit": [
+    "belharra"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Η τελετή θα πραγματοποιηθεί στις εγκαταστάσεις της Naval Group παρουσία του Νίκου Δένδια - Η ιστορία του ονόματος «Φορμίων».",
+   "angle": null,
+   "corroborated_by": [
+    "iefimerida",
+    "Τα Νέα"
+   ]
+  },
+  {
+   "id": "41a87606cc41f048",
+   "title": "Φρεγάτα «Φορμίων»: Υψώνεται σήμερα η ελληνική σημαία στην τρίτη φρεγάτα Belharra-  Διαθέτει και drone-ελικόπτερο που είναι τα «μάτια» του πλοίου",
+   "link": "https://www.tanea.gr/2026/12/17/greece/fregata-formion-ypsonetai-simera-i-elliniki-simaia-stin-triti-fregata-belharra-oi-32-pyrayloi-aster-30-kai-to-drone-elikoptero/",
+   "summary_raw": "Στη Λοριάν της Γαλλίας μεταβαίνει σήμερα ο υπουργός Εθνικής Άμυνας Νίκος Δένδιας για την τελετή ύψωσης της ελληνικής σημαίας στο νέο πλοίο του Πολεμικού Ναυτικού",
+   "source": "Τα Νέα",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-17T07:34:44+00:00",
+   "collected": "2026-12-17T09:58:18.730002+00:00",
+   "keywords_hit": [
+    "belharra",
+    "δένδιας"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Στη Λοριάν της Γαλλίας μεταβαίνει σήμερα ο υπουργός Εθνικής Άμυνας Νίκος Δένδιας για την τελετή ύψωσης της ελληνικής σημαίας στο νέο πλοίο του Πολεμικού Ναυτικού",
+   "angle": null,
+   "corroborated_by": [
+    "OnAlert",
+    "e-Evros",
+    "iefimerida",
+    "ΓΕΕΘΑ",
+    "Εφημερίδα των Συντακτών",
+    "Πρώτο Θέμα"
+   ]
+  },
+  {
+   "id": "b24f91a09efe5eb2",
+   "title": "Von der Leyen pins hopes of ‘lasting peace’ on Trump-brokered Christmas truce",
+   "link": "https://brusselssignal.eu/2026/12/von-der-leyen-pins-hopes-of-lasting-peace-on-trump-brokered-christmas-truce/",
+   "summary_raw": "The European Commission President welcomed a pause in fighting negotiated by Washington after a pared-down EU summit that again pushed Ukraine's funding to January.\n<p><a href=\"https://brusselssignal.eu/2026/12/von-der-leyen-pins-hopes-of-lasting-peace-on-trump-brokered-christmas-truce/\" rel=\"nofollow\">Source</a></p>",
+   "source": "Brussels Signal",
+   "side": "conservative_eu",
+   "lang": "en",
+   "published": "2026-12-17T07:27:36+00:00",
+   "collected": "2026-12-17T09:58:21.257604+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "The European Commission President welcomed a pause in fighting negotiated by Washington after a pared-down EU summit that again pushed Ukraine's funding to January. Source",
+   "angle": null
+  },
+  {
+   "id": "75427eca3d0c6683",
+   "title": "Δικαίωμα ψήφου σε μετανάστες στις δημοτικές εκλογές ζητά ο Δούκας",
+   "link": "https://www.efsyn.gr/ellada/1532260/dikaioma-psifoy-se-metanastes-stis-dimotikes-ekloges-zita-o-doykas/",
+   "summary_raw": "Το αίτημα για κατοχύρωση δικαιώματος ψήφου σε μετανάστες στις τοπικές εκλογές επαναφέρει το δημοτικό συμβούλιο Αθηναίων. Με ψήφισμα που προώθησε στη χθεσινή συνεδρίαση ο πρόεδρος του Συμβουλίου Ενταξης Μεταναστών, Θανάσης Χειμωνάς, ο Δήμος Αθηναίων ζητά να αναζητηθούν θεσμικές λύσεις για να δοθεί δυνατότητα συμμετοχής στις αυτοδιοικητικές εκλογές σε νόμιμα διαμένοντες μετανάστες από τρίτες χώρες. Οπως [&#8230;]",
+   "source": "Εφημερίδα των Συντακτών",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-17T07:25:11+00:00",
+   "collected": "2026-12-17T09:58:20.429189+00:00",
+   "keywords_hit": [
+    "μεταναστ"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Το αίτημα για κατοχύρωση δικαιώματος ψήφου σε μετανάστες στις τοπικές εκλογές επαναφέρει το δημοτικό συμβούλιο Αθηναίων. Με ψήφισμα που προώθησε στη χθεσινή συνεδρίαση ο πρόεδρος του Συμβουλίου Ενταξη",
+   "angle": null,
+   "corroborated_by": [
+    "iefimerida",
+    "ΕΡΤ News",
+    "Πενταπόσταγμα"
+   ]
+  },
+  {
+   "id": "9879db203381f307",
+   "title": "#UK  Rolls-Royce Submarines signed a £600 million contract with the UK Ministry of Defence to expand its Raynesway site in Derby, where it designs and manufactures nuclear reactors…",
+   "link": "https://t.me/OSINTdefender/20982",
+   "summary_raw": "#UK  Rolls-Royce Submarines signed a £600 million contract with the UK Ministry of Defence to expand its Raynesway site in Derby, where it designs and manufactures nuclear reactors for Royal Navy submarines. The announcement was made by Minister Luke Pollard during a site visit.  Subscribe to @OSINTdefender Chat room",
+   "source": "Telegram @OSINTdefender",
+   "side": "telegram_osint",
+   "lang": "en",
+   "published": "2026-12-17T07:23:23+00:00",
+   "collected": "2026-12-17T09:59:00.107496+00:00",
+   "keywords_hit": [
+    "nuclear"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "#UK Rolls-Royce Submarines signed a £600 million contract with the UK Ministry of Defence to expand its Raynesway site in Derby, where it designs and manufactures nuclear reactors for Royal Navy subma",
+   "angle": null,
+   "corroborated_by": [
+    "Anadolu Agency (EN)"
+   ]
+  },
+  {
+   "id": "b2fda139c6350e7e",
+   "title": "The high cost of wasted sunshine",
+   "link": "https://www.ekathimerini.com/economy/energy/1324724/the-high-cost-of-wasted-sunshine/",
+   "summary_raw": "Greece is wasting 2.5 million megawatt-hours of renewable electricity, while households and businesses struggle with high energy costs.",
+   "source": "Kathimerini (EN)",
+   "side": "greek_media",
+   "lang": "en",
+   "published": "2026-12-17T06:53:15+00:00",
+   "collected": "2026-12-17T09:57:39.139595+00:00",
+   "keywords_hit": [
+    "renewable"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Greece is wasting 2.5 million megawatt-hours of renewable electricity, while households and businesses struggle with high energy costs.",
+   "angle": null
+  },
+  {
+   "id": "de86518c4e97007a",
+   "title": "Dendias to attend delivery of third Belharra frigate",
+   "link": "https://www.ekathimerini.com/politics/foreign-policy/1324771/dendias-to-attend-delivery-of-third-belharra-frigate/",
+   "summary_raw": "Defense Minister Nikos Dendias will attend the official handover ceremony for Greece’s third French-built Belharra-class frigate on Thursday, the Formion, marking another step in the country’s naval modernization program.",
+   "source": "Kathimerini (EN)",
+   "side": "greek_media",
+   "lang": "en",
+   "published": "2026-12-17T06:29:00+00:00",
+   "collected": "2026-12-17T09:57:39.139753+00:00",
+   "keywords_hit": [
+    "belharra",
+    "dendias"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Defense Minister Nikos Dendias will attend the official handover ceremony for Greece’s third French-built Belharra-class frigate on Thursday, the Formion, marking another step in the country’s naval m",
+   "angle": null,
+   "corroborated_by": [
+    "Greek City Times"
+   ],
+   "locations": [
+    {
+     "name": "Ελλάδα",
+     "lat": 39.0,
+     "lon": 22.0
+    }
+   ]
+  },
+  {
+   "id": "691a544da0b4bbe2",
+   "title": "China's carbon emissions set for first fall in decade as early peak looks likelier - Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWVxWFN6OU0za1NlUUNqVlpQVWtOM2JGeFNicmlGV05KOGg2blVvSWVvem5pbjdQdjBCWkhMUnF0d3NJYktkclQxOHN1dFNDTW9fa1VMWlZkeUU2eUF4VXFCS3MwOENaT0FqUGRuM0RhbUNIN0ZIU1h2eDY1a0pDTnJHNGk4UngwdGV6azBjejVXaDUwakwySUxaUl92WjBnRmQ5M19wUEdQQ1RXT2ppak1vckxYRkdFT2VBbG1lQ0hRMXc2?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWVxWFN6OU0za1NlUUNqVlpQVWtOM2JGeFNicmlGV05KOGg2blVvSWVvem5pbjdQdjBCWkhMUnF0d3NJYktkclQxOHN1dFNDTW9fa1VMWlZkeUU2eUF4VXFCS3MwOENaT0FqUGRuM0RhbUNIN0ZIU1h2eDY1a0pDTnJHNGk4UngwdGV6azBjejVXaDUwakwySUxaUl92WjBnRmQ5M19wUEdQQ1RXT2ppak1vckxYRkdFT2VBbG1lQ0hRMXc2?oc=5\" target=\"_blank\">China's carbon emissions set for first fall in decade as early peak looks likelier</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
+   "source": "Reuters Sustainability",
+   "side": "green_intl",
+   "lang": "en",
+   "published": "2026-12-17T06:25:44+00:00",
+   "collected": "2026-12-17T09:58:05.353078+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "China's carbon emissions set for first fall in decade as early peak looks likelier Reuters",
+   "angle": null,
+   "corroborated_by": [
+    "Electrive (EU ηλεκτροκίνηση)"
+   ]
+  },
+  {
+   "id": "25c3e4bfcf3a9106",
+   "title": "Ο Δούκας προτείνει δικαίωμα ψήφου για πρόσφυγες και μετανάστες -«Επικίνδυνο, πρόκληση, συνέλθετε», λέει ο Πλεύρης - iefimerida.gr",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb1FjVXdHLVNPXzgtcnlxNngtWGFDOXRiVUduOEt5YkVab0ZfdTNDRWUtVHpWX2xFdldrR3YwbkxZbTRJVFgwX29RR1UtZ1Y1bFFkNldFLVR5Z2tXWW1KRDlVMXVFUDhXZ0ZDZm1FNHp4UmxTejBOU25PNHh1MXIyaEU3XzNVOUx6RXpZSVlDaG0xNlpUTUwwZGxVbmlRN2J2ck9STmhYMkxJbUpDeU5UQ0FtRmNxb3l0SFE?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNb1FjVXdHLVNPXzgtcnlxNngtWGFDOXRiVUduOEt5YkVab0ZfdTNDRWUtVHpWX2xFdldrR3YwbkxZbTRJVFgwX29RR1UtZ1Y1bFFkNldFLVR5Z2tXWW1KRDlVMXVFUDhXZ0ZDZm1FNHp4UmxTejBOU25PNHh1MXIyaEU3XzNVOUx6RXpZSVlDaG0xNlpUTUwwZGxVbmlRN2J2ck9STmhYMkxJbUpDeU5UQ0FtRmNxb3l0SFE?oc=5\" target=\"_blank\">Ο Δούκας προτείνει δικαίωμα ψήφου για πρόσφυγες και μετανάστες -«Επικίνδυνο, πρόκληση, συνέλθετε», λέει ο Πλεύρης</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iefimerida.gr</font>",
+   "source": "iefimerida",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-17T06:06:41+00:00",
+   "collected": "2026-12-17T09:58:19.217150+00:00",
+   "keywords_hit": [
+    "πρόσφυγ"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Ο Δούκας προτείνει δικαίωμα ψήφου για πρόσφυγες και μετανάστες -«Επικίνδυνο, πρόκληση, συνέλθετε», λέει ο Πλεύρης iefimerida.gr",
+   "angle": null,
+   "corroborated_by": [
+    "ΕΡΤ News",
+    "Εφημερίδα των Συντακτών",
+    "Πενταπόσταγμα"
+   ]
+  },
+  {
+   "id": "2439e971817b750e",
+   "title": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices - IEA - International Energy Agency",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxPb0ZEMjhzS053UFlVU1V0U2dSUHhyNlZ1T0lLa1NTNDdnU0FIT0JnRGVucUpHRGl1ZDhla3pHcHc4MFVLN29mQUFiWGtNMllWLWV3djlaT0FuUk83eGxKanVHYVQtWTZiM1EtcTJtZkZNendubTYtbldVVmttcFdzc3ZPay1ubFY5aDUwY3FiSGNUUUt3OTUxMGV1TDdRRVJpS3pQRUdB?oc=5\" target=\"_blank\">Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IEA - International Energy Agency</font>",
+   "source": "IEA",
+   "side": "green_org",
+   "lang": "en",
+   "published": "2026-12-17T06:00:00+00:00",
+   "collected": "2026-12-17T09:58:07.287475+00:00",
+   "keywords_hit": [
+    "natural gas"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Global coal demand rises in 2026 as Hormuz crisis pushes up natural gas prices IEA - International Energy Agency",
+   "angle": null,
+   "corroborated_by": [
+    "European Environment Agency",
+    "Inside Climate News"
+   ]
+  },
+  {
+   "id": "77e370d5871b7ed0",
+   "title": "Turkey’s F-35 dream meets S-400 reality",
+   "link": "https://www.ekathimerini.com/politics/foreign-policy/1324717/turkeys-f-35-dream-meets-s-400-reality/",
+   "summary_raw": "Turkey’s bid to rejoin the US-led F-35 fighter program remains entangled in the fate of its Russian-made S-400 missile systems, President Recep Tayyip Erdogan’s comments after meeting Donald Trump in Miami suggest.",
+   "source": "Kathimerini (EN)",
+   "side": "greek_media",
+   "lang": "en",
+   "published": "2026-12-17T05:55:52+00:00",
+   "collected": "2026-12-17T09:57:39.140003+00:00",
+   "keywords_hit": [
+    "f-35",
+    "s-400",
+    "erdogan"
+   ],
+   "category": "Ελληνοτουρκικά",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Turkey’s bid to rejoin the US-led F-35 fighter program remains entangled in the fate of its Russian-made S-400 missile systems, President Recep Tayyip Erdogan’s comments after meeting Donald Trump in ",
+   "angle": null
+  },
+  {
+   "id": "839e73840544ab3f",
+   "title": "Έβρος: Ράμπες σωτηρίας για τα άγρια ζώα σε 38 υδατοδεξαμενές στο δάσος",
+   "link": "https://www.evros-news.gr/2026/12/17/evros-rabes-sotirias-gia-ta-agria-zoa-se-38-ydatodexamenes-sto-dasos/",
+   "summary_raw": "Μια παρέμβαση για την προστασία της άγριας ζωής υλοποιήθηκε στα δάση του  Έβρου, όπου εγκαταστάθηκαν ειδικές μεταλλικές ράμπες σε 38 υδατοδεξαμενές. Στόχος είναι να αποτρέπονται [&#8230;]",
+   "source": "Evros News",
+   "side": "thrace_greek",
+   "lang": "el",
+   "published": "2026-12-17T05:53:03+00:00",
+   "collected": "2026-12-17T09:57:46.663979+00:00",
+   "keywords_hit": [
+    "έβρος"
+   ],
+   "category": "Θράκη",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Μια παρέμβαση για την προστασία της άγριας ζωής υλοποιήθηκε στα δάση του Έβρου, όπου εγκαταστάθηκαν ειδικές μεταλλικές ράμπες σε 38 υδατοδεξαμενές. Στόχος είναι να αποτρέπονται […]",
+   "angle": null,
+   "corroborated_by": [
+    "e-Evros"
+   ],
+   "locations": [
+    {
+     "name": "Έβρος",
+     "lat": 41.12,
+     "lon": 26.35
+    }
+   ]
+  },
+  {
+   "id": "a737e36d36c0da1f",
+   "title": "Στη Λοριάν της Γαλλίας ο Δένδιας για τη φρεγάτα «Φορμίων» -Σήμερα η ύψωση της ελληνικής σημαίας στην τρίτη Belharra - iefimerida.gr",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDdqZnNkMTJDSXZfMlJpejB4emYtbWxjdW5xdl9rWHFwaWVwdy1TNG1hUGVva2tpdjllZGFTU2N5VEp2S1ljT2REbXFvWmtmbFB2MlF1SkR1elo1U3JCc2RFZV9TUTRFdEZTd3UwOEY5LVBzUXk3akJSRVJoZ2Z3XzA1eVo5amYzT0I1VkRINjFJclVq?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDdqZnNkMTJDSXZfMlJpejB4emYtbWxjdW5xdl9rWHFwaWVwdy1TNG1hUGVva2tpdjllZGFTU2N5VEp2S1ljT2REbXFvWmtmbFB2MlF1SkR1elo1U3JCc2RFZV9TUTRFdEZTd3UwOEY5LVBzUXk3akJSRVJoZ2Z3XzA1eVo5amYzT0I1VkRINjFJclVq?oc=5\" target=\"_blank\">Στη Λοριάν της Γαλλίας ο Δένδιας για τη φρεγάτα «Φορμίων» -Σήμερα η ύψωση της ελληνικής σημαίας στην τρίτη Belharra</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iefimerida.gr</font>",
+   "source": "iefimerida",
+   "side": "greek_mainstream",
+   "lang": "el",
+   "published": "2026-12-17T05:40:11+00:00",
+   "collected": "2026-12-17T09:58:19.217876+00:00",
+   "keywords_hit": [
+    "belharra",
+    "δένδιας"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Στη Λοριάν της Γαλλίας ο Δένδιας για τη φρεγάτα «Φορμίων» -Σήμερα η ύψωση της ελληνικής σημαίας στην τρίτη Belharra iefimerida.gr",
+   "angle": null,
+   "corroborated_by": [
+    "OnAlert",
+    "e-Evros",
+    "Εφημερίδα των Συντακτών",
+    "Πρώτο Θέμα",
+    "Τα Νέα"
+   ]
+  },
+  {
+   "id": "3f64062b6834231d",
+   "title": "Bessent Declares Iran’s Regime ‘Dead’: No Iranian Oil on Water for First Time Since 1912",
+   "link": "https://www.breitbart.com/politics/2026/12/16/bessent-declares-irans-regime-dead-no-iranian-oil-1912/",
+   "summary_raw": "<p>Treasury Secretary Scott Bessent declared Wednesday that the Iranian regime is effectively “dead,” saying that for the first time since Iran began exporting oil in 1912, the country has no oil on the water.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/12/16/bessent-declares-irans-regime-dead-no-iranian-oil-1912/\" rel=\"nofollow\">Bessent Declares Iran’s Regime ‘Dead’: No Iranian Oil on Water for First Time Since 1912</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-17T05:17:30+00:00",
+   "collected": "2026-12-17T09:58:25.827384+00:00",
+   "keywords_hit": [],
+   "category": "Διπλωματία",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Treasury Secretary Scott Bessent declared Wednesday that the Iranian regime is effectively “dead,” saying that for the first time since Iran began exporting oil in 1912, the country has no oil on the ",
+   "angle": null
+  },
+  {
+   "id": "7e59172bc66ff2ca",
+   "title": "Greece Set to Raise Flag on Third Belharra Frigate Formion",
+   "link": "https://greekcitytimes.com/2026/12/17/greek-flag-raised-third-belharra-frigate-formion-france-dendias/",
+   "summary_raw": "<p><img alt=\"Greek frigate Formion\" class=\"attachment-full size-full wp-post-image\" height=\"764\" src=\"https://greekcitytimes.com/wp-content/uploads/2026/10/HUnQtloW0AEisqs_upscale.jpg\" style=\"float: right; margin: 0 0 10px 10px;\" width=\"1200\" />Greece’s third French-built FDI (Belharra) frigate, HS Formion (F-603), is due to join the Hellenic Navy on 17 December in Lorient, France, with National Defence Minister Nikos Dendias attending the flag-raising ceremony.</p>\n<p>The post <a href=\"https://greekcitytimes.com/2026/12/17/greek-flag-raised-third-belharra-frigate-formion-france-dendias/\">Greece Set to Raise Flag on Third Belharra Frigate Formion</a> appeared first on <a href=\"https://greekcitytimes.com\">Greek City Times</a>.</p>",
+   "source": "Greek City Times",
+   "side": "greek_diaspora",
+   "lang": "en",
+   "published": "2026-12-17T05:13:48+00:00",
+   "collected": "2026-12-17T09:57:57.412320+00:00",
+   "keywords_hit": [
+    "belharra",
+    "fdi",
+    "dendias"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Greece’s third French-built FDI (Belharra) frigate, HS Formion (F-603), is due to join the Hellenic Navy on 17 December in Lorient, France, with National Defence Minister Nikos Dendias attending the f",
+   "angle": null,
+   "corroborated_by": [
+    "Kathimerini (EN)"
+   ],
+   "locations": [
+    {
+     "name": "Ελλάδα",
+     "lat": 39.0,
+     "lon": 22.0
+    }
+   ]
+  },
+  {
+   "id": "d01a793883941768",
+   "title": "US House rejects defence bill for third time over Iran war dispute",
+   "link": "https://brusselssignal.eu/2026/12/us-house-rejects-defence-bill-for-third-time-over-iran-war-dispute/",
+   "summary_raw": "Democrats refused to back the annual defence package without limits on President Donald Trump's war against Iran, while 15 Republicans also voted against it.\n<p><a href=\"https://brusselssignal.eu/2026/12/us-house-rejects-defence-bill-for-third-time-over-iran-war-dispute/\" rel=\"nofollow\">Source</a></p>",
+   "source": "Brussels Signal",
+   "side": "conservative_eu",
+   "lang": "en",
+   "published": "2026-12-17T05:00:37+00:00",
+   "collected": "2026-12-17T09:58:21.258220+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Democrats refused to back the annual defence package without limits on President Donald Trump's war against Iran, while 15 Republicans also voted against it. Source",
+   "angle": null
+  },
+  {
+   "id": "41c00fbdd7598620",
+   "title": "Moskowitz: Iran Blockade 'Seems to Be Working', Should 'Continue'",
+   "link": "https://www.breitbart.com/clips/2026/12/16/moskowitz-iran-blockade-seems-to-be-working-should-continue/",
+   "summary_raw": "<p>On Wednesday&#8217;s broadcast of CNN&#8217;s &#8220;Situation Room,&#8221; Rep. Jared Moskowitz (D-FL) said that the blockade of Iran &#8220;seems to be working. So I think we should continue with the blockade to get us to a negotiated solution.&#8221; Co-host Wolf Blitzer</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2026/12/16/moskowitz-iran-blockade-seems-to-be-working-should-continue/\" rel=\"nofollow\">Moskowitz: Iran Blockade &#8216;Seems to Be Working&#8217;, Should &#8216;Continue&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-17T04:08:13+00:00",
+   "collected": "2026-12-17T09:58:25.827829+00:00",
+   "keywords_hit": [],
+   "category": "Διπλωματία",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "On Wednesday’s broadcast of CNN’s “Situation Room,” Rep. Jared Moskowitz (D-FL) said that the blockade of Iran “seems to be working. So I think we should continue with the blockade to get us to a nego",
+   "angle": null
+  },
+  {
+   "id": "2f455983143eafd7",
+   "title": "«ΦΟΡΜΙΩΝ»: Η τρίτη ελληνική φρεγάτα FDI υψώνει σημαία",
+   "link": "https://www.onalert.gr/eksoplismoi/formion-i-triti-elliniki-fregata-fdi-ypsonei-simaia/840716/",
+   "summary_raw": "Παραλαμβάνεται σε διαμόρφωση Standard 1, με 32 Aster 30, πλήρως ενσωματωμένο RAM και αναβαθμισμένα ηλεκτρονικά - Μένει στη Λοριάν ως την άνοιξη του 2027",
+   "source": "OnAlert",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-17T03:03:00+00:00",
+   "collected": "2026-12-17T09:57:42.547873+00:00",
+   "keywords_hit": [
+    "fdi"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Παραλαμβάνεται σε διαμόρφωση Standard 1, με 32 Aster 30, πλήρως ενσωματωμένο RAM και αναβαθμισμένα ηλεκτρονικά - Μένει στη Λοριάν ως την άνοιξη του 2027",
+   "angle": null,
+   "corroborated_by": [
+    "iefimerida",
+    "Τα Νέα"
+   ]
+  },
+  {
+   "id": "76286ea49638b484",
+   "title": "GOP Sen. McCormick: China's Access to Our Best Chips 'Beyond Our Wildest Imagination'",
+   "link": "https://www.breitbart.com/clips/2026/12/16/gop-sen-mccormick-chinas-access-to-our-best-chips-beyond-our-wildest-imagination/",
+   "summary_raw": "<p>On Wednesday&#8217;s broadcast of the Fox News Channel&#8217;s &#8220;The Story,&#8221; Sen. Dave McCormick (R-PA) said that he believes &#8220;the use of these chips, the smuggling of these chips, the access that the Chinese have and the Chinese military has to</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2026/12/16/gop-sen-mccormick-chinas-access-to-our-best-chips-beyond-our-wildest-imagination/\" rel=\"nofollow\">GOP Sen. McCormick: China&#8217;s Access to Our Best Chips &#8216;Beyond Our Wildest Imagination&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-17T02:59:12+00:00",
+   "collected": "2026-12-17T09:58:25.833194+00:00",
+   "keywords_hit": [
+    "smuggl"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "On Wednesday’s broadcast of the Fox News Channel’s “The Story,” Sen. Dave McCormick (R-PA) said that he believes “the use of these chips, the smuggling of these chips, the access that the Chinese have",
+   "angle": null
+  },
+  {
+   "id": "40c7f8e8ce4e02c7",
+   "title": "ΕΕ: οι νέοι κανόνες για ανακαινίσεις, κατεδαφίσεις, απόβλητα, ενεργειακό εξοπλισμό - ecopress",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Lc0dJS2p3S3dKWmNCRE1xQmUtN0RqR3UyeWpQU0RXSzd4QklQdFdXTGJNRWJER3J0bXlFNGkzTmpsOXdrQjdrb2NYU1Z1YUlucWlFSHRnWF9Edy1LcnNRd1k3RFM2UEUwQkE?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5Lc0dJS2p3S3dKWmNCRE1xQmUtN0RqR3UyeWpQU0RXSzd4QklQdFdXTGJNRWJER3J0bXlFNGkzTmpsOXdrQjdrb2NYU1Z1YUlucWlFSHRnWF9Edy1LcnNRd1k3RFM2UEUwQkE?oc=5\" target=\"_blank\">ΕΕ: οι νέοι κανόνες για ανακαινίσεις, κατεδαφίσεις, απόβλητα, ενεργειακό εξοπλισμό</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ecopress</font>",
+   "source": "Ecopress",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-17T02:31:00+00:00",
+   "collected": "2026-12-17T09:58:04.604640+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "ΕΕ: οι νέοι κανόνες για ανακαινίσεις, κατεδαφίσεις, απόβλητα, ενεργειακό εξοπλισμό ecopress",
+   "angle": null
+  },
+  {
+   "id": "70b03b1e1d262782",
+   "title": "Άρειος Πάγος: άκυρη η πώληση ακινήτου με αρχαιολογικά, πολεοδομικά, δασικά εμπόδια δόμησης - ecopress",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RYUE5eEdrWml4YlJxUWtibVdwQ0hkWlJ0dDNZV0w3Z3RCQ3AxU3FtcS0yeWVneVNYYkxwWnIwaTZTR1BJRHhKWG9UVUIzMWkxcDg3QzlsZU9rNzI3WndQa3FiSlNmc1Y3Nko4?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE9RYUE5eEdrWml4YlJxUWtibVdwQ0hkWlJ0dDNZV0w3Z3RCQ3AxU3FtcS0yeWVneVNYYkxwWnIwaTZTR1BJRHhKWG9UVUIzMWkxcDg3QzlsZU9rNzI3WndQa3FiSlNmc1Y3Nko4?oc=5\" target=\"_blank\">Άρειος Πάγος: άκυρη η πώληση ακινήτου με αρχαιολογικά, πολεοδομικά, δασικά εμπόδια δόμησης</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ecopress</font>",
+   "source": "Ecopress",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-17T02:15:23+00:00",
+   "collected": "2026-12-17T09:58:04.602688+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Άρειος Πάγος: άκυρη η πώληση ακινήτου με αρχαιολογικά, πολεοδομικά, δασικά εμπόδια δόμησης ecopress",
+   "angle": null
+  },
+  {
+   "id": "a9b730e7e93f39c1",
+   "title": "Φωτοβολταϊκά στέγης: Οδηγός μείωσης κόστους εγκατάστασης και γρήγορης απόσβεσης της επένδυσης - ecopress",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82WlJRMTAtb3ZZZEpOZTdqaWZBN1pDMVBRajl0X1J2YUNwX2RVeXF3LTRMOVhQc0F5aXJTMkVjUC1vTGR2MUhsb0p6bXN4WlMtY2J4SFNjREtJUTBMMlpvMUczS2QxRDNY?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE82WlJRMTAtb3ZZZEpOZTdqaWZBN1pDMVBRajl0X1J2YUNwX2RVeXF3LTRMOVhQc0F5aXJTMkVjUC1vTGR2MUhsb0p6bXN4WlMtY2J4SFNjREtJUTBMMlpvMUczS2QxRDNY?oc=5\" target=\"_blank\">Φωτοβολταϊκά στέγης: Οδηγός μείωσης κόστους εγκατάστασης και γρήγορης απόσβεσης της επένδυσης</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ecopress</font>",
+   "source": "Ecopress",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-17T02:15:04+00:00",
+   "collected": "2026-12-17T09:58:04.605976+00:00",
+   "keywords_hit": [
+    "φωτοβολταϊκ"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Φωτοβολταϊκά στέγης: Οδηγός μείωσης κόστους εγκατάστασης και γρήγορης απόσβεσης της επένδυσης ecopress",
+   "angle": null
+  },
+  {
+   "id": "c66a717b560f48fa",
+   "title": "Germany’s mainstream parties turn the presidency into a safeguard against the AfD",
+   "link": "https://brusselssignal.eu/2026/12/germanys-mainstream-parties-turn-the-presidency-into-a-safeguard-against-the-afd/",
+   "summary_raw": "",
+   "source": "Brussels Signal",
+   "side": "conservative_eu",
+   "lang": "en",
+   "published": "2026-12-17T01:30:06+00:00",
+   "collected": "2026-12-17T09:58:21.259028+00:00",
+   "keywords_hit": [
+    "afd"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "",
+   "angle": null,
+   "corroborated_by": [
+    "Telegram @OSINTLive"
+   ]
+  },
   {
    "id": "03a92d3a37221bb4",
    "title": "Report Contends Argument of ‘Otherwise Law-Abiding’ Illegal Immigrants a Myth",
@@ -841,6 +1824,25 @@
    ]
   },
   {
+   "id": "65fe1ff83c9e465d",
+   "title": "Tunisia, Algeria and Libya move toward regional power grid interconnection - The Libya Observer",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGhYc3hNS0dJcGI5Qk9oM19CWHcyXzJWMmNHSnc3eFZ2MWRsN2dsV1hwODVQWlVGSXRlYzlSZ2Y2VzB4TW9PWEhoamxmRDljQUdxeGlPNVZ3RXVIb0h6dmk4bmY4bE1kbDlCQ0lhNEp2SnBLSnFvZUxNQndhUXpsTW00VEdNMkJWY3lGZjVHX2J5dUx6V0ZfdWdpRGJLUHBqaXdMVVln?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGhYc3hNS0dJcGI5Qk9oM19CWHcyXzJWMmNHSnc3eFZ2MWRsN2dsV1hwODVQWlVGSXRlYzlSZ2Y2VzB4TW9PWEhoamxmRDljQUdxeGlPNVZ3RXVIb0h6dmk4bmY4bE1kbDlCQ0lhNEp2SnBLSnFvZUxNQndhUXpsTW00VEdNMkJWY3lGZjVHX2J5dUx6V0ZfdWdpRGJLUHBqaXdMVVln?oc=5\" target=\"_blank\">Tunisia, Algeria and Libya move toward regional power grid interconnection</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Libya Observer</font>",
+   "source": "Libya Observer",
+   "side": "north_africa",
+   "lang": "en",
+   "published": "2026-12-16T19:25:33+00:00",
+   "collected": "2026-12-17T09:57:54.232097+00:00",
+   "keywords_hit": [
+    "libya"
+   ],
+   "category": "Ενέργεια",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Tunisia, Algeria and Libya move toward regional power grid interconnection The Libya Observer",
+   "angle": null
+  },
+  {
    "id": "437f762c5ddde7d5",
    "title": "Δένδιας: Σύντομα οι ανακοινώσεις για τη διανομή της εξοικονόμησης των 100 εκατομμυρίων ευρώ",
    "link": "https://www.onalert.gr/enoples-dynameis/yetha/dendias-syntoma-oi-anakoinoseis-gia-ti-dianomi-tis-eksoikonomisis-ton-100-ekatommyrion-eyro/840719/",
@@ -1269,6 +2271,32 @@
     "Daily Signal",
     "Foundation for Defense of Democracies",
     "Hudson Institute"
+   ]
+  },
+  {
+   "id": "445264642fbbd289",
+   "title": "Πλειστηριασμοί: Άλλαξε χέρια η μονάδα της \"Εκκοκκιστήρια Θράκης\" - Παρατηρητής της Θράκης",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRFg0UkkyaXc2dWpIRVM4MlE2Nk5VU0IwaEk3UmtQYTB5QUZRaThoRGR2eTlyOWRkVXMybWRZYWpKcThULWY0bnlzZnVDWThhMC1ZaHNta0Z4ZnBWNDM4RGZzUHdNNlJkaXp6RWljYlpVOWVXWVdLQ1g2WUU1YjJrX1VyZGFCNjZjbUFmQVpXUzZhTjlXMHBIZzUzb1lfVFpxeWE4dnI3Zw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNRFg0UkkyaXc2dWpIRVM4MlE2Nk5VU0IwaEk3UmtQYTB5QUZRaThoRGR2eTlyOWRkVXMybWRZYWpKcThULWY0bnlzZnVDWThhMC1ZaHNta0Z4ZnBWNDM4RGZzUHdNNlJkaXp6RWljYlpVOWVXWVdLQ1g2WUU1YjJrX1VyZGFCNjZjbUFmQVpXUzZhTjlXMHBIZzUzb1lfVFpxeWE4dnI3Zw?oc=5\" target=\"_blank\">Πλειστηριασμοί: Άλλαξε χέρια η μονάδα της \"Εκκοκκιστήρια Θράκης\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Παρατηρητής της Θράκης</font>",
+   "source": "Παρατηρητής της Θράκης",
+   "side": "thrace_greek",
+   "lang": "el",
+   "published": "2026-12-16T18:00:34+00:00",
+   "collected": "2026-12-17T09:57:43.502128+00:00",
+   "keywords_hit": [
+    "θράκη"
+   ],
+   "category": "Θράκη",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Πλειστηριασμοί: Άλλαξε χέρια η μονάδα της \"Εκκοκκιστήρια Θράκης\" Παρατηρητής της Θράκης",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Θράκη",
+     "lat": 41.1,
+     "lon": 25.5
+    }
    ]
   },
   {
@@ -1749,6 +2777,49 @@
    ]
   },
   {
+   "id": "15cfd616304e7312",
+   "title": "Επαφές Ερντογάν με Ινδονησία για τους S-400 - Defence-point.gr",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuOWZ1REd3YXROMkFJdUc0bzM1NGlQUjBFektHNVdVdGpaWlJfU1ZYV0c1ZUZQazM2eTBfd1FpYXJ6a25iOEl2VEtXdnl5MExNZlZMWkI2bUduRmFoU1BVeGZtaTk4R29KR1BKMFJvVXU0MDgzZHVIeDd4eDU?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBuOWZ1REd3YXROMkFJdUc0bzM1NGlQUjBFektHNVdVdGpaWlJfU1ZYV0c1ZUZQazM2eTBfd1FpYXJ6a25iOEl2VEtXdnl5MExNZlZMWkI2bUduRmFoU1BVeGZtaTk4R29KR1BKMFJvVXU0MDgzZHVIeDd4eDU?oc=5\" target=\"_blank\">Επαφές Ερντογάν με Ινδονησία για τους S-400</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Defence-point.gr</font>",
+   "source": "Defence Point",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-16T16:14:13+00:00",
+   "collected": "2026-12-17T09:57:41.119831+00:00",
+   "keywords_hit": [
+    "s-400",
+    "ερντογάν"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Επαφές Ερντογάν με Ινδονησία για τους S-400 Defence-point.gr",
+   "angle": null,
+   "corroborated_by": [
+    "SLpress",
+    "Πρώτο Θέμα"
+   ]
+  },
+  {
+   "id": "cd8c942020584fd7",
+   "title": "European court rules Denmark violated rights of Somali man it sought to deport - InfoMigrants",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmZLRjdQUzNDOGlLdDdrd0cxVmJ3UC1fNVhJRVVfbUl3Z19ON3BtdnJTZEFuR25aN1UxejBLSTRIcGFsVkFWdjRPTGlhTzVQZkZuVmN4d1hqR3ItWEdnMlFpdWRyOVB6WUoxVmxyOEFTV0ozWWlTcmZsRFFleUdVZVlfWWE0V0sxRUtyMjg5OENPRWRQVlpnTWFzWEZRd1Q3MnQ1MUFfWDYyQ21KdkZ2R05ycW9LdjBIT2xXWW9n?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmZLRjdQUzNDOGlLdDdrd0cxVmJ3UC1fNVhJRVVfbUl3Z19ON3BtdnJTZEFuR25aN1UxejBLSTRIcGFsVkFWdjRPTGlhTzVQZkZuVmN4d1hqR3ItWEdnMlFpdWRyOVB6WUoxVmxyOEFTV0ozWWlTcmZsRFFleUdVZVlfWWE0V0sxRUtyMjg5OENPRWRQVlpnTWFzWEZRd1Q3MnQ1MUFfWDYyQ21KdkZ2R05ycW9LdjBIT2xXWW9n?oc=5\" target=\"_blank\">European court rules Denmark violated rights of Somali man it sought to deport</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">InfoMigrants</font>",
+   "source": "InfoMigrants",
+   "side": "migration",
+   "lang": "en",
+   "published": "2026-12-16T16:14:09+00:00",
+   "collected": "2026-12-17T09:57:51.689796+00:00",
+   "keywords_hit": [
+    "migrant"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "European court rules Denmark violated rights of Somali man it sought to deport InfoMigrants",
+   "angle": null
+  },
+  {
    "id": "fc114cdaaa1b84e6",
    "title": "Jewish Family Flees Netherlands",
    "link": "https://www.osint613.com/post/jewish-family-flees-netherlands-30754",
@@ -1768,6 +2839,27 @@
    "angle": null,
    "corroborated_by": [
     "Brussels Signal"
+   ]
+  },
+  {
+   "id": "0d237a53d9a6be43",
+   "title": "Oil Market Report – January 2027 - IEA - International Energy Agency",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kckhKLUM2bkEtSGlsUnY2Q2Ewa1pPNldtenFXOVA2TDdVMFhfdHJPbEpwc3JoMDAtT3F1SzhoNjdHTVYySDMtc2xVOS0zRUg1REVpZjJ2cHRwcXBESmZaTG5EMDhkYVhJ?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kckhKLUM2bkEtSGlsUnY2Q2Ewa1pPNldtenFXOVA2TDdVMFhfdHJPbEpwc3JoMDAtT3F1SzhoNjdHTVYySDMtc2xVOS0zRUg1REVpZjJ2cHRwcXBESmZaTG5EMDhkYVhJ?oc=5\" target=\"_blank\">Oil Market Report – January 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IEA - International Energy Agency</font>",
+   "source": "IEA",
+   "side": "green_org",
+   "lang": "en",
+   "published": "2026-12-16T15:59:53+00:00",
+   "collected": "2026-12-17T09:58:07.288077+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Oil Market Report – January 2027 IEA - International Energy Agency",
+   "angle": null,
+   "corroborated_by": [
+    "European Environment Agency",
+    "Inside Climate News"
    ]
   },
   {
@@ -2049,6 +3141,31 @@
    "angle": null
   },
   {
+   "id": "37bcddbb91370df5",
+   "title": "Ερντογάν: Επαφές με την Ινδονησία για τους S-400 – Θετικά μηνύματα από Τραμπ για τα F-35 - slpress.gr",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdVlZMDRjU0xOTnk2UGU0VjgwaHR1RmRqUi1HRnFiY0pEVmVpdkxNTVZtSURjNjg0Y0pxUW9lTjZUN25NMzgxT2ttRkNIMGVmS3lUaUc5NERGOXM1TkVLdElER0pDWTZiZ21VaG5aR045UHpJanBhVWUwT0VUa1NKUlNocE16bmFrNzh6ZmMyOGFkQ1RrR1JPOTYyM181SWhhSUd5OGx1LXhUZjFzVl9sWNIBtgFBVV95cUxNU2pJSFo2WHdDbkZERGhYWXZXVEdjcGlWRkM2TE1kN2ktejR1eHp4Q0RXWlpGdHBfQkFvTWJMNHpzUFpMclZpRnJWMVNIclVTZmd6WFU4em92SGN6RGhhTjY3WlhvMnJkQVZxaVl2TFRGaEEyY2ZyNmRnN3RZVmllaUtPRUprUE5vb19wSjBMQjdIRGk1NEw5Q282SzNWb2NObWlWdTVfQmdVR0RLMlpsNDB1WmpRdw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNdVlZMDRjU0xOTnk2UGU0VjgwaHR1RmRqUi1HRnFiY0pEVmVpdkxNTVZtSURjNjg0Y0pxUW9lTjZUN25NMzgxT2ttRkNIMGVmS3lUaUc5NERGOXM1TkVLdElER0pDWTZiZ21VaG5aR045UHpJanBhVWUwT0VUa1NKUlNocE16bmFrNzh6ZmMyOGFkQ1RrR1JPOTYyM181SWhhSUd5OGx1LXhUZjFzVl9sWNIBtgFBVV95cUxNU2pJSFo2WHdDbkZERGhYWXZXVEdjcGlWRkM2TE1kN2ktejR1eHp4Q0RXWlpGdHBfQkFvTWJMNHpzUFpMclZpRnJWMVNIclVTZmd6WFU4em92SGN6RGhhTjY3WlhvMnJkQVZxaVl2TFRGaEEyY2ZyNmRnN3RZVmllaUtPRUprUE5vb19wSjBMQjdIRGk1NEw5Q282SzNWb2NObWlWdTVfQmdVR0RLMlpsNDB1WmpRdw?oc=5\" target=\"_blank\">Ερντογάν: Επαφές με την Ινδονησία για τους S-400 – Θετικά μηνύματα από Τραμπ για τα F-35</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">slpress.gr</font>",
+   "source": "SLpress",
+   "side": "greek_analysis",
+   "lang": "el",
+   "published": "2026-12-16T15:03:43+00:00",
+   "collected": "2026-12-17T09:57:57.042186+00:00",
+   "keywords_hit": [
+    "f-35",
+    "s-400",
+    "ερντογάν"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Ερντογάν: Επαφές με την Ινδονησία για τους S-400 – Θετικά μηνύματα από Τραμπ για τα F-35 slpress.gr",
+   "angle": null,
+   "corroborated_by": [
+    "Defence Point",
+    "Πρώτο Θέμα"
+   ]
+  },
+  {
    "id": "3527f9e4675e1c27",
    "title": "Saudis Slash Oil Production amid Houthi Attacks and Hormuz Threats",
    "link": "https://www.breitbart.com/middle-east/2026/12/16/saudis-slash-oil-production-amid-houthi-attacks-and-hormuz-threats/",
@@ -2138,6 +3255,27 @@
    "angle": null,
    "corroborated_by": [
     "Breitbart"
+   ]
+  },
+  {
+   "id": "0a717dda95fad1a7",
+   "title": "Παρουσία του Αρχηγού ΓΕΕΘΑ στην Εξόδιο Ακολουθία του Επίτιμου Αρχηγού ΓΕΕΘΑ Στρατηγού Γεώργιου Αντωνακόπουλου - Γενικό Επιτελείο Εθνικής Άμυνας (ΓΕΕΘΑ)",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOajRtYnI1NVRPMlJnUzU3WV8xNF9IRV9sT05tN3JDZW5MbVlLUnl5ajNwZy1WeEtoekZBWXBKUHhhRXgtVFdNdWh0WEFkNmRQcTJwS0pmVDhtSGNNNFB4ejVCa1Jab1hyZHFTUFFQd1pNRk9EaUdsaXFZZnFBWXpxamV3NTlyNmRpQU5MM0JTQWNPRGlXRG9WbXhWaHVzMnZLVzVKUmM0YUczY0xyZlpsU1hZSWxsSEhjZlpjMmZRQmdSakJqa0hXaEd2YzFTX21kZGNr?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOajRtYnI1NVRPMlJnUzU3WV8xNF9IRV9sT05tN3JDZW5MbVlLUnl5ajNwZy1WeEtoekZBWXBKUHhhRXgtVFdNdWh0WEFkNmRQcTJwS0pmVDhtSGNNNFB4ejVCa1Jab1hyZHFTUFFQd1pNRk9EaUdsaXFZZnFBWXpxamV3NTlyNmRpQU5MM0JTQWNPRGlXRG9WbXhWaHVzMnZLVzVKUmM0YUczY0xyZlpsU1hZSWxsSEhjZlpjMmZRQmdSakJqa0hXaEd2YzFTX21kZGNr?oc=5\" target=\"_blank\">Παρουσία του Αρχηγού ΓΕΕΘΑ στην Εξόδιο Ακολουθία του Επίτιμου Αρχηγού ΓΕΕΘΑ Στρατηγού Γεώργιου Αντωνακόπουλου</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Γενικό Επιτελείο Εθνικής Άμυνας (ΓΕΕΘΑ)</font>",
+   "source": "ΓΕΕΘΑ",
+   "side": "greek_official",
+   "lang": "el",
+   "published": "2026-12-16T14:26:24+00:00",
+   "collected": "2026-12-17T09:57:55.662556+00:00",
+   "keywords_hit": [],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Παρουσία του Αρχηγού ΓΕΕΘΑ στην Εξόδιο Ακολουθία του Επίτιμου Αρχηγού ΓΕΕΘΑ Στρατηγού Γεώργιου Αντωνακόπουλου Γενικό Επιτελείο Εθνικής Άμυνας (ΓΕΕΘΑ)",
+   "angle": null,
+   "corroborated_by": [
+    "Πρώτο Θέμα",
+    "Τα Νέα"
    ]
   },
   {
@@ -2548,6 +3686,35 @@
    "angle": null
   },
   {
+   "id": "d99ff06076b0ee50",
+   "title": "Θεόδωρος Πεχλιβάνης | Με το Ν και με το Β | Τετάρτη 16 Δεκεμβρίου 2026 - Παρατηρητής της Θράκης",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVEJKeU1XZG5ySFlpeXRyZ0tpUmRwbC1EYS1CR1QyR2plXzdxMEJOazR0OXMtZ2pWb0F3b09zZG9iTHVPaUFaS2NKSHNDeGtBN1dkZThkZmhYSWhoWnhjMWxuZkZjOXFfbkJzd2xwQ25nQ0JnOHlqUjFvSl9hQS11clNRSW5ZNTMzNUE1MmV5NXJNUG9LREJIcW44a0NQQnB2TFR1TU1VU01KZUIxYjE3ellR?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxOVEJKeU1XZG5ySFlpeXRyZ0tpUmRwbC1EYS1CR1QyR2plXzdxMEJOazR0OXMtZ2pWb0F3b09zZG9iTHVPaUFaS2NKSHNDeGtBN1dkZThkZmhYSWhoWnhjMWxuZkZjOXFfbkJzd2xwQ25nQ0JnOHlqUjFvSl9hQS11clNRSW5ZNTMzNUE1MmV5NXJNUG9LREJIcW44a0NQQnB2TFR1TU1VU01KZUIxYjE3ellR?oc=5\" target=\"_blank\">Θεόδωρος Πεχλιβάνης | Με το Ν και με το Β | Τετάρτη 16 Δεκεμβρίου 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Παρατηρητής της Θράκης</font>",
+   "source": "Παρατηρητής της Θράκης",
+   "side": "thrace_greek",
+   "lang": "el",
+   "published": "2026-12-16T13:09:34+00:00",
+   "collected": "2026-12-17T09:57:43.501669+00:00",
+   "keywords_hit": [
+    "θράκη"
+   ],
+   "category": "Θράκη",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Θεόδωρος Πεχλιβάνης | Με το Ν και με το Β | Τετάρτη 16 Δεκεμβρίου 2026 Παρατηρητής της Θράκης",
+   "angle": null,
+   "corroborated_by": [
+    "Evros News"
+   ],
+   "locations": [
+    {
+     "name": "Θράκη",
+     "lat": 41.1,
+     "lon": 25.5
+    }
+   ]
+  },
+  {
    "id": "1253e0b985befe22",
    "title": "Ισόβια 16 φορές στον Μαροκινό που το δικαστήριο αναγνώρισε ως πηδαλιούχο στο πολύνεκρο ναυάγιο της Χίου (βίντεο)",
    "link": "https://astraparis.gr/isovia-16-fores-ston-marokino-poy-to-dikastirio-anagnorise-os-pidalioycho-sto-polynekro-nayagio-tis-chioy-vinteo/",
@@ -2944,6 +4111,26 @@
    "angle": null
   },
   {
+   "id": "e36a5b3b8f9eeec7",
+   "title": "China installs over 100 GWh of EV batteries for the first time",
+   "link": "https://www.electrive.com/2026/12/16/china-installs-over-100-gwh-of-ev-batteries-for-the-first-time/",
+   "summary_raw": "<div><img alt=\"BYD bleibt trotz Marktanteilsverlusten Chinas zweitgrößter Antriebsbatteriehersteller.\" class=\"attachment-medium size-medium wp-post-image\" height=\"267\" src=\"https://www.electrive.com/media/2026/12/202612-byd-batterieproduktion-china-lfp-400x267.jpg\" style=\"margin-bottom: 15px;\" title=\"202612 byd batterieproduktion china lfp\" width=\"400\" /></div>In November, China installed EV batteries with a total energy content of 123.3 GWh. This marked the first time the monthly installation volume exceeded the 100 GWh threshold. The growth was primarily driven by lithium iron phosphate (LFP) batteries.",
+   "source": "Electrive (EU ηλεκτροκίνηση)",
+   "side": "green_emobility",
+   "lang": "en",
+   "published": "2026-12-16T11:45:00+00:00",
+   "collected": "2026-12-17T09:58:06.878808+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "In November, China installed EV batteries with a total energy content of 123.3 GWh. This marked the first time the monthly installation volume exceeded the 100 GWh threshold. The growth was primarily ",
+   "angle": null,
+   "corroborated_by": [
+    "Reuters Sustainability"
+   ]
+  },
+  {
    "id": "8456d2f6ca097c9c",
    "title": "Mitsotakis and Dendias Open Greece’s Largest Military Drone Factory at Malakasa",
    "link": "https://greekcitytimes.com/2026/12/16/greece-largest-military-drone-factory-malakasa/",
@@ -3265,6 +4452,25 @@
    "corroborated_by": [
     "ESG Today"
    ]
+  },
+  {
+   "id": "f6605c5f6e998bcc",
+   "title": "Libya, Jordan sign agreement on political and diplomatic cooperation - The Libya Observer",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQendGcWlYZ25jcUdic1BmdjNLMmhFalgzLWVnemxNcG4tYWRQTGNEM0tGMnpockxJcDJISmtRMEwxVXF6MlFEa0xBRHZXbEw0Y0R1ZnBVeDBReFBJVWt1VnlNbXJxX2pDR0QtUDk2TjBZQjY0X01BQUEwbnhyeXItTVZfQmNacXhma2VQc19aa3B4OFV6V2xuaHJ3?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQendGcWlYZ25jcUdic1BmdjNLMmhFalgzLWVnemxNcG4tYWRQTGNEM0tGMnpockxJcDJISmtRMEwxVXF6MlFEa0xBRHZXbEw0Y0R1ZnBVeDBReFBJVWt1VnlNbXJxX2pDR0QtUDk2TjBZQjY0X01BQUEwbnhyeXItTVZfQmNacXhma2VQc19aa3B4OFV6V2xuaHJ3?oc=5\" target=\"_blank\">Libya, Jordan sign agreement on political and diplomatic cooperation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Libya Observer</font>",
+   "source": "Libya Observer",
+   "side": "north_africa",
+   "lang": "en",
+   "published": "2026-12-16T10:50:27+00:00",
+   "collected": "2026-12-17T09:57:54.231885+00:00",
+   "keywords_hit": [
+    "libya"
+   ],
+   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Libya, Jordan sign agreement on political and diplomatic cooperation The Libya Observer",
+   "angle": null
   },
   {
    "id": "69d5c40c81296d99",
@@ -3925,6 +5131,25 @@
    ]
   },
   {
+   "id": "caa38e09a67702d3",
+   "title": "J.D. Vance Has a Math Problem - The Dispatch",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ3pXT1JxRUlvampOUllKLWtRZnFvbjkwQW1nQUxNYWVtclVvTHpFMjJPQzBVTmxjc29vbFc1VE1iUEhDTGpJejl3Y2NPMTlQRjdOSklaN3FFaUZaTXFMRmFHbVpZVTlmVE5OUUhLdDFBNm5BakF1N1MwbFhNRnlkYlNn?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPZ3pXT1JxRUlvampOUllKLWtRZnFvbjkwQW1nQUxNYWVtclVvTHpFMjJPQzBVTmxjc29vbFc1VE1iUEhDTGpJejl3Y2NPMTlQRjdOSklaN3FFaUZaTXFMRmFHbVpZVTlmVE5OUUhLdDFBNm5BakF1N1MwbFhNRnlkYlNn?oc=5\" target=\"_blank\">J.D. Vance Has a Math Problem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Dispatch</font>",
+   "source": "The Dispatch",
+   "side": "conservative_tt",
+   "lang": "en",
+   "published": "2026-12-16T06:02:22+00:00",
+   "collected": "2026-12-17T09:58:35.525606+00:00",
+   "keywords_hit": [
+    "vance"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "J.D. Vance Has a Math Problem The Dispatch",
+   "angle": null
+  },
+  {
    "id": "6484a2e266c058a0",
    "title": "Συναντήθηκαν ο πρώην και ο νυν Μουφτής Κομοτηνής - xronos.gr",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdGV0ZW9jTUdoTHBubDlKYkV0RmtGWE1ZR1VWOEZaWU52N0x3SlI5NkZVZWdmeU9YTWhUTHo0TWRhN2t2SmFaVjhTVXVpV1drNEdER2dzOUt5VG1FdEplYlJmZm80SDhWc3Etc0VZQmpUWG0yeUU1MnBzSkd2WjJHeDdB?oc=5",
@@ -4450,6 +5675,23 @@
     "OSINT613",
     "TRT World"
    ]
+  },
+  {
+   "id": "0d777daa146961c3",
+   "title": "ΥΠΕΝ: Εγκύκλιος για αυξημένη κάλυψη έως 70% σε μικρά οικόπεδα - ecopress",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EM2o2UWpiQ25zWFprSXBESUw5YXc5SWhfR29pS2VjWXlwcmN5azRrWmQ0R05uNDB5bXFTUVRMTnU3TjZGZkxKSzJFZjd3Sl9Mek9mZjluSllRWVBOS05JUWxoY1I1d0R1TWc?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5EM2o2UWpiQ25zWFprSXBESUw5YXc5SWhfR29pS2VjWXlwcmN5azRrWmQ0R05uNDB5bXFTUVRMTnU3TjZGZkxKSzJFZjd3Sl9Mek9mZjluSllRWVBOS05JUWxoY1I1d0R1TWc?oc=5\" target=\"_blank\">ΥΠΕΝ: Εγκύκλιος για αυξημένη κάλυψη έως 70% σε μικρά οικόπεδα</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ecopress</font>",
+   "source": "Ecopress",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-16T00:25:05+00:00",
+   "collected": "2026-12-17T09:58:04.603569+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "ΥΠΕΝ: Εγκύκλιος για αυξημένη κάλυψη έως 70% σε μικρά οικόπεδα ecopress",
+   "angle": null
   },
   {
    "id": "76346660782d5c44",
@@ -5735,6 +6977,28 @@
    "angle": null
   },
   {
+   "id": "01e5384e6d29ab72",
+   "title": "Saudi Arabia, US move ahead with $24B F-35 fighter jet sale: What to know - Al-Monitor",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUJvMEVWOE1CdVNDMFlBTjVTWGxkMWRvWWQ2MzJTNlYzdFZERjRIMTlkWERpdEFISFJ2cUJuai1TRjhSaHJmMmthLUUxcEJWWVkzMjQ0dGdKSl9CbTlBX0doTV9CbXNZc3M3YmVCUEZpTERNWkNaM2s1ZEVhSzZBaGc3VHFfSk1xeHZRNDVfOVF6dmc4UGROOXI2YWdiR0Noell5QzlBMGhWcTA?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUJvMEVWOE1CdVNDMFlBTjVTWGxkMWRvWWQ2MzJTNlYzdFZERjRIMTlkWERpdEFISFJ2cUJuai1TRjhSaHJmMmthLUUxcEJWWVkzMjQ0dGdKSl9CbTlBX0doTV9CbXNZc3M3YmVCUEZpTERNWkNaM2s1ZEVhSzZBaGc3VHFfSk1xeHZRNDVfOVF6dmc4UGROOXI2YWdiR0Noell5QzlBMGhWcTA?oc=5\" target=\"_blank\">Saudi Arabia, US move ahead with $24B F-35 fighter jet sale: What to know</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al-Monitor</font>",
+   "source": "Al-Monitor Turkey",
+   "side": "international",
+   "lang": "en",
+   "published": "2026-12-15T18:30:47+00:00",
+   "collected": "2026-12-17T09:57:48.102884+00:00",
+   "keywords_hit": [
+    "f-35"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Saudi Arabia, US move ahead with $24B F-35 fighter jet sale: What to know Al-Monitor",
+   "angle": null,
+   "corroborated_by": [
+    "Anadolu Agency (EN)"
+   ]
+  },
+  {
    "id": "1b8536a13a8d1512",
    "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
@@ -6326,6 +7590,49 @@
     "OSINT613",
     "TRT World"
    ]
+  },
+  {
+   "id": "6726865de6248f1b",
+   "title": "Trump says Turkey qualifies for F-35 jets after S-400 pledge - Al-Monitor",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGc2eWl6OGtyT2xaZVBlTFNxQjhQa1JmRHA0THR6REtrS2FJVmZaaTlwR19GenRDZmlrSDJubFphTXV3TnF3a2RweHd5eHQ2UXo4M2YxT0N1UjFWRXhVUlFvLVF3MmxyNmF6ZnlWLV9XRnNnLW11OGVYaGhVeVF2V0puYV9fUDR3QlpMVGt4SUtlYlVibE80dkFTRFhKa1gxdVJN?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQNGc2eWl6OGtyT2xaZVBlTFNxQjhQa1JmRHA0THR6REtrS2FJVmZaaTlwR19GenRDZmlrSDJubFphTXV3TnF3a2RweHd5eHQ2UXo4M2YxT0N1UjFWRXhVUlFvLVF3MmxyNmF6ZnlWLV9XRnNnLW11OGVYaGhVeVF2V0puYV9fUDR3QlpMVGt4SUtlYlVibE80dkFTRFhKa1gxdVJN?oc=5\" target=\"_blank\">Trump says Turkey qualifies for F-35 jets after S-400 pledge</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al-Monitor</font>",
+   "source": "Al-Monitor Turkey",
+   "side": "international",
+   "lang": "en",
+   "published": "2026-12-15T16:50:24+00:00",
+   "collected": "2026-12-17T09:57:48.102068+00:00",
+   "keywords_hit": [
+    "f-35",
+    "s-400"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Trump says Turkey qualifies for F-35 jets after S-400 pledge Al-Monitor",
+   "angle": null,
+   "corroborated_by": [
+    "Anadolu Agency (EN)",
+    "Turkish Minute"
+   ]
+  },
+  {
+   "id": "21ee73dcfa254488",
+   "title": "Trump says Eisenkot ‘equal with Netanyahu’ on Iran’s nuclear threat - Al-Monitor",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2R3MEZXWXFYcVZlYjBYdkxmaHJZSmdQNTJGMVVJWDRGWVQ3cldBX3BpVlAta1N6VWFWVVM5WmtfVUg1WXF0OXgzOGhTaHlnRk9wM1pPekxqT2YzQlpnR3FiblhEU1Mtc0wwV1lIRWJzeEQ1RzNCcnRJeDlneHZzSl9fenJjb1U4MEU4QVNya0h3WkRwYzdmNnpfd1dGa0pIMkg0?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxNT2R3MEZXWXFYcVZlYjBYdkxmaHJZSmdQNTJGMVVJWDRGWVQ3cldBX3BpVlAta1N6VWFWVVM5WmtfVUg1WXF0OXgzOGhTaHlnRk9wM1pPekxqT2YzQlpnR3FiblhEU1Mtc0wwV1lIRWJzeEQ1RzNCcnRJeDlneHZzSl9fenJjb1U4MEU4QVNya0h3WkRwYzdmNnpfd1dGa0pIMkg0?oc=5\" target=\"_blank\">Trump says Eisenkot ‘equal with Netanyahu’ on Iran’s nuclear threat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Al-Monitor</font>",
+   "source": "Al-Monitor Turkey",
+   "side": "international",
+   "lang": "en",
+   "published": "2026-12-15T16:49:42+00:00",
+   "collected": "2026-12-17T09:57:48.102296+00:00",
+   "keywords_hit": [
+    "nuclear"
+   ],
+   "category": "Διπλωματία",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Trump says Eisenkot ‘equal with Netanyahu’ on Iran’s nuclear threat Al-Monitor",
+   "angle": null
   },
   {
    "id": "2d8ab53054a1dfd5",
@@ -6988,6 +8295,28 @@
    "corroborated_by": [
     "Daily Signal",
     "The Dispatch"
+   ]
+  },
+  {
+   "id": "dad97fc33c743751",
+   "title": "A blunder for the ages? How Erdoğan’s S-400 gamble set Turkey’s air force back years - Turkish Minute",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWDhZX1NTWE9HN0JSUE8zaEZScDBrSzZVSDJhanAweFJ4Z0g4dndOWndmNF9NVThVSW5TSlBNd3RpRGRTWW50UklNZEZBWDc3aUJBaHgwUng2WmFiQmoxaER6TTRoTWVlVks0cWRvZDQzemhXbG51cEpLOWZxT1FDUDdjR0NCNV9CeWFmYlBJNFg0cjVPS2pQT0NGZTlyNEJ0N3NiYVBDLWV4OC0wQ3Bja1FKZmYzaS1JazRoaEJYRXfSAcYBQVVfeXFMUEtnRjJBVENfRE0wMjJEQlNMSWItLThGYzNTSXo3cW1KSDZNNmZWUUNKQmRybkp3RmNRWktIMm1qWDB6ckxmMkRwTE9TeEJSa01iU1BZZGx0RVNVSGVaRy1xeGpxR2U3LXF0NjBPRURwTE14VFBOZUhObkN6a0hpazVQMXFKNHFReEVDTG90Q1hmU2RhZ1NSbTc5WWg1TmlFNU4yNFF2d2twb00wVmRmQkdXVVBFZGxyUnR5bXVLYWcxdFRpX1N3?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWDhZX1NTWE9HN0JSUE8zaEZScDBrSzZVSDJhanAweFJ4Z0g4dndOWndmNF9NVThVSW5TSlBNd3RpRGRTWW50UklNZEZBWDc3aUJBaHgwUng2WmFiQmoxaER6TTRoTWVlVks0cWRvZDQzemhXbG51cEpLOWZxT1FDUDdjR0NCNV9CeWFmYlBJNFg0cjVPS2pQT0NGZTlyNEJ0N3NiYVBDLWV4OC0wQ3Bja1FKZmYzaS1JazRoaEJYRXfSAcYBQVVfeXFMUEtnRjJBVENfRE0wMjJEQlNMSWItLThGYzNTSXo3cW1KSDZNNmZWUUNKQmRybkp3RmNRWktIMm1qWDB6ckxmMkRwTE9TeEJSa01iU1BZZGx0RVNVSGVaRy1xeGpxR2U3LXF0NjBPRURwTE14VFBOZUhObkN6a0hpazVQMXFKNHFReEVDTG90Q1hmU2RhZ1NSbTc5WWg1TmlFNU4yNFF2d2twb00wVmRmQkdXVVBFZGxyUnR5bXVLYWcxdFRpX1N3?oc=5\" target=\"_blank\">A blunder for the ages? How Erdoğan’s S-400 gamble set Turkey’s air force back years</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Turkish Minute</font>",
+   "source": "Turkish Minute",
+   "side": "turkish_opposition",
+   "lang": "en",
+   "published": "2026-12-15T15:02:02+00:00",
+   "collected": "2026-12-17T09:57:38.383063+00:00",
+   "keywords_hit": [
+    "s-400"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "A blunder for the ages? How Erdoğan’s S-400 gamble set Turkey’s air force back years Turkish Minute",
+   "angle": null,
+   "corroborated_by": [
+    "Al-Monitor Turkey"
    ]
   },
   {
@@ -8663,6 +9992,23 @@
    ]
   },
   {
+   "id": "8b6476acd46c3f78",
+   "title": "Εκτός σχεδίου δόμηση: ώρα ευθύνης για τους μηχανικούς - ecopress",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fekZPT21qSjVXb0hYdWxPR0hyYU4zNVpTM1JYeEllaFBWMUh2anVnOURLd29IQXZ4MERNZk1icTVFNmItV1RuVHB2SEZPTnlzNjlwUzNmUlVEb0JIRE5uNFliNnhWSXpXZVZLNGpn?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE5fekZPT21qSjVXb0hYdWxPR0hyYU4zNVpTM1JYeEllaFBWMUh2anVnOURLd29IQXZ4MERNZk1icTVFNmItV1RuVHB2SEZPTnlzNjlwUzNmUlVEb0JIRE5uNFliNnhWSXpXZVZLNGpn?oc=5\" target=\"_blank\">Εκτός σχεδίου δόμηση: ώρα ευθύνης για τους μηχανικούς</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ecopress</font>",
+   "source": "Ecopress",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-15T01:36:03+00:00",
+   "collected": "2026-12-17T09:58:04.602261+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Εκτός σχεδίου δόμηση: ώρα ευθύνης για τους μηχανικούς ecopress",
+   "angle": null
+  },
+  {
    "id": "835629d3897367c1",
    "title": "Texas Chief Justice-Elect Maggie Ellis Aims to Strip Religious Freedoms from Judges",
    "link": "https://www.breitbart.com/politics/2026/12/14/maggie-ellis-texas-judges-wedding-religious-optout/",
@@ -8845,6 +10191,25 @@
     "OSINT613",
     "Telegram @clashreport"
    ]
+  },
+  {
+   "id": "20585b827214bea6",
+   "title": "Turkey loses ground in Made in Europe talks as Erdogan gov’t faces backlash over diplomatic failures - Nordic Monitor",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVQ3aDZyUFpZcWJ3NTFBXzNGRnhsdGtvRlFSMGJuYVEwM1B4MWVXbjBCb0JDRTJselFndXZSSHNnbGZRVFNYTlptbjdBN2NHUU1rOGtwb0FtclpUWUl5eVFINGlKOTZlaDVtQVJSQ1BLM0p4YnNPTEhDMC1Uc3Vwb0UxcDQ0b3JHRUc5eGVQV203UjBsb0dxSkZwSENkYXlTWGVTZy1INTNWcFMzWVcyck5TbXpWQWc2YlA0OEhmb0xDN2xHd1JTcW9hdGlGUDQ?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxNVVQ3aDZyUFpZcWJ3NTFBXzNGRnhsdGtvRlFSMGJuYVEwM1B4MWVXbjBCb0JDRTJselFndXZSSHNnbGZRVFNYTlptbjdBN2NHUU1rOGtwb0FtclpUWUl5eVFINGlKOTZlaDVtQVJSQ1BLM0p4YnNPTEhDMC1Uc3Vwb0UxcDQ0b3JHRUc5eGVQV203UjBsb0dxSkZwSENkYXlTWGVTZy1INTNWcFMzWVcyck5TbXpWQWc2YlA0OEhmb0xDN2xHd1JTcW9hdGlGUDQ?oc=5\" target=\"_blank\">Turkey loses ground in Made in Europe talks as Erdogan gov’t faces backlash over diplomatic failures</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nordic Monitor</font>",
+   "source": "Nordic Monitor",
+   "side": "international",
+   "lang": "en",
+   "published": "2026-12-14T23:01:36+00:00",
+   "collected": "2026-12-17T09:57:48.940104+00:00",
+   "keywords_hit": [
+    "erdogan"
+   ],
+   "category": "Διπλωματία",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Turkey loses ground in Made in Europe talks as Erdogan gov’t faces backlash over diplomatic failures Nordic Monitor",
+   "angle": null
   },
   {
    "id": "d33faf9401f82511",
@@ -10719,6 +12084,35 @@
    "angle": null,
    "corroborated_by": [
     "Daily Signal"
+   ]
+  },
+  {
+   "id": "e285d4342a68e45e",
+   "title": "Ιωάννης Κυριαζίδης | Με το Ν και με το Β | Δευτέρα 14 Δεκεμβρίου 2026 - Παρατηρητής της Θράκης",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkFQQWtEZElRdFdYb3dlWFAzTmxSY0lYUEtGeTNTYS1VX0pCU3BNdUpCU0ZXaS1YU090XzBySWRsT2x0UVVMcEctNzRMVmVFc2NVSzZfZ2RBc3pfeTI0eTR4MDN1eEF3QV91Nlc5ZVRZWmNsZ29kbWhydjhISXFMYVFYQzhfalhpODgzQ09uUjB4SkJrX0dPWjVQbjlqZllWNlQ4eEhn?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQVkFQQWtEZElRdFdYb3dlWFAzTmxSY0lYUEtGeTNTYS1VX0pCU3BNdUpCU0ZXaS1YU090XzBySWRsT2x0UVVMcEctNzRMVmVFc2NVSzZfZ2RBc3pfeTI0eTR4MDN1eEF3QV91Nlc5ZVRZWmNsZ29kbWhydjhISXFMYVFYQzhfalhpODgzQ09uUjB4SkJrX0dPWjVQbjlqZllWNlQ4eEhn?oc=5\" target=\"_blank\">Ιωάννης Κυριαζίδης | Με το Ν και με το Β | Δευτέρα 14 Δεκεμβρίου 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Παρατηρητής της Θράκης</font>",
+   "source": "Παρατηρητής της Θράκης",
+   "side": "thrace_greek",
+   "lang": "el",
+   "published": "2026-12-14T13:02:21+00:00",
+   "collected": "2026-12-17T09:57:43.502349+00:00",
+   "keywords_hit": [
+    "θράκη"
+   ],
+   "category": "Θράκη",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Ιωάννης Κυριαζίδης | Με το Ν και με το Β | Δευτέρα 14 Δεκεμβρίου 2026 Παρατηρητής της Θράκης",
+   "angle": null,
+   "corroborated_by": [
+    "Evros News"
+   ],
+   "locations": [
+    {
+     "name": "Θράκη",
+     "lat": 41.1,
+     "lon": 25.5
+    }
    ]
   },
   {
@@ -22554,1679 +23948,6 @@
    "corroborated_by": [
     "iefimerida"
    ]
-  },
-  {
-   "id": "ec9d255e2c363ebf",
-   "title": "EDITORIAL: Responsibility shifting: The next chapter",
-   "link": "https://ecre.org/editorial-responsibility-shifting-the-next-chapter/",
-   "summary_raw": "By Julie Lejeune Senior level negotiations are in full swing after the announcement on 16 November by Austria, Denmark, Germany, Greece and the Netherlands of their plans to make Rwanda a “return hub”. Discussions are taking place in various places and formats, building upon a set of carefully selected (and often skewed) assumptions, facts and [&#8230;]",
-   "source": "ECRE (European Council on Refugees)",
-   "side": "migration_ngo",
-   "lang": "en",
-   "published": "2026-12-10T09:44:11+00:00",
-   "collected": "2026-12-11T03:33:43.328147+00:00",
-   "keywords_hit": [
-    "greece"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "By Julie Lejeune Senior level negotiations are in full swing after the announcement on 16 November by Austria, Denmark, Germany, Greece and the Netherlands of their plans to make Rwanda a “return hub”",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    }
-   ]
-  },
-  {
-   "id": "33860ac40fdaa2d0",
-   "title": "Ρεκόρ τετραετίας για το ρεύμα στην Ελλάδα – Έρχονται νέες αυξήσεις στους λογαριασμούς",
-   "link": "https://www.zarpanews.gr/rekor-tetraetias-gia-to-reyma-stin-ellada-erchontai-nees-ayxiseis-stoys-logariasmoys/",
-   "summary_raw": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"373\" src=\"https://www.zarpanews.gr/wp-content/uploads/2025/07/timologio_reumatos-1-768x448.jpg\" style=\"display: block; margin-bottom: 5px; clear: both;\" width=\"640\" /><p>Η χονδρική τιμή ρεύματος για την Ελλάδα ανήλθε στα 391,27 €/MWh. Ολοταχώς για έβδομο μήνα αυξήσεων, δυσοίωνα τα μηνύματα για τον Ιανουάριο. Νέο ρεκόρ τετραετίας καταγράφηκε την Πέμπτη στη χονδρική τιμή ρεύματος για την Ελλάδα, φτάνοντας στα επίπεδα του φθινοπώρου του 2022, κατά την ενεργειακή κρίση που πυροδότησε ο πόλεμος στην Ουκρανία. Συγκεκριμένα, η τιμή [&#8230;]</p>\n<p>The post <a href=\"https://www.zarpanews.gr/rekor-tetraetias-gia-to-reyma-stin-ellada-erchontai-nees-ayxiseis-stoys-logariasmoys/\">Ρεκόρ τετραετίας για το ρεύμα στην Ελλάδα – Έρχονται νέες αυξήσεις στους λογαριασμούς</a> appeared first on <a href=\"https://www.zarpanews.gr\">zarpanews.gr</a>.</p>",
-   "source": "Zarpanews (Χανιά)",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-12-10T09:43:32+00:00",
-   "collected": "2026-12-10T09:44:29.437858+00:00",
-   "keywords_hit": [
-    "ενεργειακή κρίση"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Η χονδρική τιμή ρεύματος για την Ελλάδα ανήλθε στα 391,27 €/MWh. Ολοταχώς για έβδομο μήνα αυξήσεων, δυσοίωνα τα μηνύματα για τον Ιανουάριο. Νέο ρεκόρ τετραετίας καταγράφηκε την Πέμπτη στη χονδρική τιμ",
-   "angle": null
-  },
-  {
-   "id": "683bc58c71345afa",
-   "title": "Πούτιν: «Δεν έχουμε πρόθεση να επιτεθούμε στην Ευρώπη – Διαθέτουμε 650 εκτοξευτές πυρηνικών πυραύλων»",
-   "link": "https://www.tanea.gr/2026/12/10/world/poutin-den-exoume-prothesi-na-epitethoume-stin-eyropi-diathetoume-650-ektokseytes-pyrinikon-pyraylon/",
-   "summary_raw": "Ως πρωταρχικό στόχο της στρατιωτικής επιχείρησης ο Βλαντίμιρ Πούτιν προσδιόρισε την πλήρη κατάληψη της περιοχής του Ντονέτσκ, την οποία χαρακτήρισε «Λαϊκή Δημοκρατία του Ντονέτσκ»",
-   "source": "Τα Νέα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-12-10T09:40:17+00:00",
-   "collected": "2026-12-10T09:44:35.083714+00:00",
-   "keywords_hit": [
-    "πυρηνικ"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Ως πρωταρχικό στόχο της στρατιωτικής επιχείρησης ο Βλαντίμιρ Πούτιν προσδιόρισε την πλήρη κατάληψη της περιοχής του Ντονέτσκ, την οποία χαρακτήρισε «Λαϊκή Δημοκρατία του Ντονέτσκ»",
-   "angle": null
-  },
-  {
-   "id": "64d0dfe20fe1f661",
-   "title": "Earth faces a near-certain heat record in 2027 as El Niño intensifies, Met Office warns",
-   "link": "https://cyprus-mail.com/2026/12/10/earth-faces-a-near-certain-heat-record-in-2027-as-el-nino-intensifies-met-office-warns",
-   "summary_raw": "Next year will almost certainly be Earth’s hottest year, and by a “large margin,” Britain’s weather office said on Thursday, with the El Nino weather pattern adding to the impact of human-caused climate change. Publishing a global analysis on Thursday, Britain’s Met Office said 2027 would “very likely” be the warmest year on record, estimating [&#8230;]",
-   "source": "Cyprus Mail",
-   "side": "cypriot_media",
-   "lang": "en",
-   "published": "2026-12-10T09:38:15+00:00",
-   "collected": "2026-12-10T09:43:52.121398+00:00",
-   "keywords_hit": [
-    "climate"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Next year will almost certainly be Earth’s hottest year, and by a “large margin,” Britain’s weather office said on Thursday, with the El Nino weather pattern adding to the impact of human-caused clima",
-   "angle": null,
-   "corroborated_by": [
-    "Inside Climate News",
-    "Reuters Sustainability",
-    "in-cyprus (Philenews)"
-   ]
-  },
-  {
-   "id": "c1f04f977b26fc19",
-   "title": "Putin:  In 1945, the Americans dropped two nuclear bombs on Hiroshima and Nagasaki. They stood at about 20 kilotons.  Russian tactical nuclear weapons, if we take their yield, and …",
-   "link": "https://t.me/ClashReport/109702",
-   "summary_raw": "Putin:  In 1945, the Americans dropped two nuclear bombs on Hiroshima and Nagasaki. They stood at about 20 kilotons.  Russian tactical nuclear weapons, if we take their yield, and I would like to spell it out for everyone, their yield exceeds many times over the nuclear weapons dropped by the Americans.   Some types of our weapons are more powerful by 40 times.",
-   "source": "Telegram @clashreport",
-   "side": "telegram_osint",
-   "lang": "en",
-   "published": "2026-12-10T09:38:05+00:00",
-   "collected": "2026-12-10T09:45:20.795869+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Putin: In 1945, the Americans dropped two nuclear bombs on Hiroshima and Nagasaki. They stood at about 20 kilotons. Russian tactical nuclear weapons, if we take their yield, and I would like to spell ",
-   "angle": null,
-   "corroborated_by": [
-    "Al-Monitor Turkey",
-    "Telegram @OSINTLive"
-   ]
-  },
-  {
-   "id": "82840299491dba87",
-   "title": "Putin:  The United States can run the British nuclear forces directly.",
-   "link": "https://t.me/ClashReport/109701",
-   "summary_raw": "Putin:  The United States can run the British nuclear forces directly.",
-   "source": "Telegram @clashreport",
-   "side": "telegram_osint",
-   "lang": "en",
-   "published": "2026-12-10T09:36:09+00:00",
-   "collected": "2026-12-10T09:45:20.795737+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Putin: The United States can run the British nuclear forces directly.",
-   "angle": null
-  },
-  {
-   "id": "b816df62f5e7b196",
-   "title": "Putin:  Only dabblers can say that a French nuclear shield can replace the American one.  They may have a shield, but it hardly has a lot of nuclear weapons behind it.   So they're…",
-   "link": "https://t.me/ClashReport/109700",
-   "summary_raw": "Putin:  Only dabblers can say that a French nuclear shield can replace the American one.  They may have a shield, but it hardly has a lot of nuclear weapons behind it.   So they're incapable of replacing the United States.",
-   "source": "Telegram @clashreport",
-   "side": "telegram_osint",
-   "lang": "en",
-   "published": "2026-12-10T09:35:29+00:00",
-   "collected": "2026-12-10T09:45:20.795670+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Putin: Only dabblers can say that a French nuclear shield can replace the American one. They may have a shield, but it hardly has a lot of nuclear weapons behind it. So they're incapable of replacing ",
-   "angle": null
-  },
-  {
-   "id": "885a04701b4f2a6b",
-   "title": "WarMonitor RT @YourAnonCentral: Swedish Patriot crews took over air defence of Poland’s Rzeszów-Jasionka airport from the Netherlands. The airport is a NATO hub for military and hu…",
-   "link": "https://t.me/OSINTLive/601123",
-   "summary_raw": "WarMonitor RT @YourAnonCentral: Swedish Patriot crews took over air defence of Poland’s Rzeszów-Jasionka airport from the Netherlands. The airport is a NATO hub for military and humanitarian aid to Ukraine. It is Sweden’s first Patriot deployment to defend allied airspace abroad. https://x.com/i/article/2130924128983224320 tweet",
-   "source": "Telegram @OSINTLive",
-   "side": "telegram_x_mirror",
-   "lang": "en",
-   "published": "2026-12-10T09:34:55+00:00",
-   "collected": "2026-12-10T09:45:23.157341+00:00",
-   "keywords_hit": [
-    "patriot"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "WarMonitor RT @YourAnonCentral: Swedish Patriot crews took over air defence of Poland’s Rzeszów-Jasionka airport from the Netherlands. The airport is a NATO hub for military and humanitarian aid to Uk",
-   "angle": null
-  },
-  {
-   "id": "3f88baccb79f27e4",
-   "title": "WarMonitor RT @DI313_: ⚡🇬🇧🇷🇺 A Russian spy ship has reportedly been spotted off the Scottish coast, mapping cables near Faslane, Britain's nuclear submarine base.  Analysts warn th…",
-   "link": "https://t.me/OSINTLive/601120",
-   "summary_raw": "WarMonitor RT @DI313_: ⚡🇬🇧🇷🇺 A Russian spy ship has reportedly been spotted off the Scottish coast, mapping cables near Faslane, Britain's nuclear submarine base.  Analysts warn the Baltic Sea could become the first battleground between NATO and Russia.  The claim says the ship stayed for three days, collecting data on the routes of Britain's nuclear submarines.  The claim says the Royal Navy has now sent warships to shadow it. tweet",
-   "source": "Telegram @OSINTLive",
-   "side": "telegram_x_mirror",
-   "lang": "en",
-   "published": "2026-12-10T09:34:51+00:00",
-   "collected": "2026-12-10T09:45:23.156917+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "WarMonitor RT @DI313_: ⚡🇬🇧🇷🇺 A Russian spy ship has reportedly been spotted off the Scottish coast, mapping cables near Faslane, Britain's nuclear submarine base. Analysts warn the Baltic Sea could be",
-   "angle": null,
-   "corroborated_by": [
-    "Al-Monitor Turkey",
-    "Telegram @clashreport"
-   ]
-  },
-  {
-   "id": "06bdcc464c6d51c9",
-   "title": "Putin:  Russia has around 650 launchers for nuclear missiles, while the U.S. has 800.   That is parity.",
-   "link": "https://t.me/ClashReport/109699",
-   "summary_raw": "Putin:  Russia has around 650 launchers for nuclear missiles, while the U.S. has 800.   That is parity.",
-   "source": "Telegram @clashreport",
-   "side": "telegram_osint",
-   "lang": "en",
-   "published": "2026-12-10T09:34:16+00:00",
-   "collected": "2026-12-10T09:45:20.795567+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Putin: Russia has around 650 launchers for nuclear missiles, while the U.S. has 800. That is parity.",
-   "angle": null
-  },
-  {
-   "id": "c994cf26cbb2f396",
-   "title": "EU agrees digital euro with holding cap and mandatory acceptance for most businesses",
-   "link": "https://brusselssignal.eu/2026/12/eu-agrees-digital-euro-with-holding-cap-and-mandatory-acceptance-for-most-businesses/",
-   "summary_raw": "ECB President Christine Lagarde said on social media she was \"very pleased with the political agreement reached on the future of the euro\".\n<p><a href=\"https://brusselssignal.eu/2026/12/eu-agrees-digital-euro-with-holding-cap-and-mandatory-acceptance-for-most-businesses/\" rel=\"nofollow\">Source</a></p>",
-   "source": "Brussels Signal",
-   "side": "conservative_eu",
-   "lang": "en",
-   "published": "2026-12-10T09:32:05+00:00",
-   "collected": "2026-12-11T03:34:14.580161+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "ECB President Christine Lagarde said on social media she was \"very pleased with the political agreement reached on the future of the euro\". Source",
-   "angle": null
-  },
-  {
-   "id": "68bec32d00ecaf71",
-   "title": "Βελόπουλος κατά Τοψίδη: Επίθεση στον Περιφερειάρχη στη Βουλή – “Θα κόψουμε τα χέρια των κλεφτών και απατεώνων”",
-   "link": "https://www.evros-news.gr/2026/12/10/velopoulos-epithesi-ston-perifereiarchi-ch-topsidi-sti-vouli-tha-kopsoume-ta-cheria-ton-klefton-kai-apateonon/",
-   "summary_raw": "&#160; Επίθεση στον Περιφερειάρχη Ανατολικής Μακεδονίας και Θράκης έκανε την Τρίτη 8 Δεκεμβρίου στην Βουλή ο Πρόεδρος της &#8220;Ελληνικής Λύσης&#8221; Κυριάκος Βελόπουλος, για τις απ&#8217; [&#8230;]",
-   "source": "Evros News",
-   "side": "thrace_greek",
-   "lang": "el",
-   "published": "2026-12-10T09:30:15+00:00",
-   "collected": "2026-12-10T09:43:49.405962+00:00",
-   "keywords_hit": [
-    "θράκη"
-   ],
-   "category": "Θράκη",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Επίθεση στον Περιφερειάρχη Ανατολικής Μακεδονίας και Θράκης έκανε την Τρίτη 8 Δεκεμβρίου στην Βουλή ο Πρόεδρος της “Ελληνικής Λύσης” Κυριάκος Βελόπουλος, για τις απ’ […]",
-   "angle": null,
-   "corroborated_by": [
-    "Παρατηρητής της Θράκης",
-    "Πενταπόσταγμα"
-   ],
-   "locations": [
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "3b45008dff49d5af",
-   "title": "Τουρκία: Θετικά μηνύματα από τις ΗΠΑ για τα F-35 και τις κυρώσεις CAATSA - Τι λέει για τους S-400",
-   "link": "https://www.protothema.gr/world/article/1924833/tourkia-thetika-minumata-apo-tis-ipa-gia-ta-f-35-kai-tis-kuroseis-caatsa-ti-leei-gia-tous-s-400/?utm_source=rss",
-   "summary_raw": "Το τουρκικό υπουργείο Άμυνας ζητά από τους ενδιαφερόμενους να μην δίνουν βάση σε μη αξιόπιστες πηγές για το θέμα των S-400 - Τριμερής συνάντηση Τουρκίας, Κατάρ και Βρετανίας για τα Eurofighter",
-   "source": "Πρώτο Θέμα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-12-10T09:26:00+00:00",
-   "collected": "2026-12-10T09:44:30.752647+00:00",
-   "keywords_hit": [
-    "f-35",
-    "s-400"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": true,
-   "summary_el": "Το τουρκικό υπουργείο Άμυνας ζητά από τους ενδιαφερόμενους να μην δίνουν βάση σε μη αξιόπιστες πηγές για το θέμα των S-400 - Τριμερής συνάντηση Τουρκίας, Κατάρ και Βρετανίας για τα Eurofighter",
-   "angle": null,
-   "corroborated_by": [
-    "SLpress",
-    "ΓΕΕΘΑ",
-    "Καθημερινή"
-   ]
-  },
-  {
-   "id": "eda0d51d54f978e0",
-   "title": "Next year seen as Earth’s hottest yet, UK weather office says",
-   "link": "https://en.philenews.com/international/next-year-seen-as-earths-hottest-yet-uk-weather-office-says/",
-   "summary_raw": "Next year will almost certainly be Earth&#8217;s hottest year, and by a &#8220;large margin,&#8221; Britain&#8217;s weather office said on Thursday, with the El Nino weather pattern adding to the impact of human-caused climate change. Publishing a global analysis on Thursday, Britain&#8217;s Met Office said 2027 would &#8220;very likely&#8221; be the warmest year on record, estimating [&#8230;]",
-   "source": "in-cyprus (Philenews)",
-   "side": "cypriot_media",
-   "lang": "en",
-   "published": "2026-12-10T09:21:28+00:00",
-   "collected": "2026-12-10T09:43:53.064943+00:00",
-   "keywords_hit": [
-    "climate"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Next year will almost certainly be Earth’s hottest year, and by a “large margin,” Britain’s weather office said on Thursday, with the El Nino weather pattern adding to the impact of human-caused clima",
-   "angle": null,
-   "corroborated_by": [
-    "Cyprus Mail",
-    "Reuters Sustainability"
-   ]
-  },
-  {
-   "id": "59206038616a6af2",
-   "title": "Νέα παράταση του προγράμματος «e-Astypalea» – Άνοιξε η πλατφόρμα υποβολής αιτήσεων!",
-   "link": "https://www.dimokratiki.gr/10-12-2026/nea-paratasi-tou-programmatos-e-astypalea-anixe-i-platforma-ypovolis-etiseon/?utm_source=rss&utm_medium=rss&utm_campaign=nea-paratasi-tou-programmatos-e-astypalea-anixe-i-platforma-ypovolis-etiseon",
-   "summary_raw": "<p>Ο Δήμος Αστυπάλαιας ενημερώνει τους κατοίκους και τους επαγγελματίες του νησιού ότι, με τη δημοσίευση της νέας Κοινής Υπουργικής Απόφασης, παρατείνεται το πρόγραμμα επιδότησης «e-Astypalea», προσφέροντας ιδιαίτερα υψηλά οικονομικά κίνητρα για τη μετάβαση στην ηλεκτροκίνηση. Από σήμερα, Τετάρτη 9 Δεκεμβρίου 2026, η ηλεκτρονική πλατφόρμα του προγράμματος είναι και πάλι ανοιχτή και οι ενδιαφερόμενοι μπορούν να...&#160; <a class=\"excerpt-read-more\" href=\"https://www.dimokratiki.gr/10-12-2026/nea-paratasi-tou-programmatos-e-astypalea-anixe-i-platforma-ypovolis-etiseon/\" style=\"font-size: 12px;\" title=\"Νέα παράταση του προγράμματος «e-Astypalea» – Άνοιξε η πλατφόρμα υποβολής αιτήσεων!\"><i class=\"icon-arrow-right-square-fill\"></i></a></p>\n<p><a href=\"https://www.dimokratiki.gr/10-12-2026/nea-paratasi-tou-programmatos-e-astypalea-anixe-i-platforma-ypovolis-etiseon/\">Νέα παράταση του προγράμματος «e-Astypalea» – Άνοιξε η πλατφόρμα υποβολής αιτήσεων!</a></p>",
-   "source": "Δημοκρατική Ρόδου",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-12-10T09:16:12+00:00",
-   "collected": "2026-12-10T09:44:27.036619+00:00",
-   "keywords_hit": [
-    "ηλεκτροκίνη"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Ο Δήμος Αστυπάλαιας ενημερώνει τους κατοίκους και τους επαγγελματίες του νησιού ότι, με τη δημοσίευση της νέας Κοινής Υπουργικής Απόφασης, παρατείνεται το πρόγραμμα επιδότησης «e-Astypalea», προσφέρον",
-   "angle": null
-  },
-  {
-   "id": "10abda621dc6f4b7",
-   "title": "Συνάντηση Δένδια – Πάλμα σήμερα στην Κύπρο",
-   "link": "https://www.pentapostagma.gr/politiki/7402517_synantisi-dendia-palma-simera-stin-kypro",
-   "summary_raw": "Ο Νίκος Δένδιας επισκέπτεται την Κύπρο, συναντά τον Βασίλη Πάλμα και συμμετέχει σε εκδήλωση για την άμυνα και τις...",
-   "source": "Πενταπόσταγμα",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-12-10T09:10:57+00:00",
-   "collected": "2026-12-10T09:44:04.093937+00:00",
-   "keywords_hit": [
-    "δένδιας"
-   ],
-   "category": "Κυπριακό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Ο Νίκος Δένδιας επισκέπτεται την Κύπρο, συναντά τον Βασίλη Πάλμα και συμμετέχει σε εκδήλωση για την άμυνα και τις...",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κύπρος",
-     "lat": 34.9,
-     "lon": 33.2
-    }
-   ]
-  },
-  {
-   "id": "c892b36ee5e549ae",
-   "title": "Τουρκικές διεκδικήσεις για τη μειονότητα της Θράκης! Τι προβλέπει η Συνθήκη της Λωζάννης",
-   "link": "https://www.pentapostagma.gr/ethnika-themata/7402516_toyrkikes-diekdikiseis-gia-ti-meionotita-tis-thrakis-ti-problepei-i",
-   "summary_raw": "Στο επίκεντρο τουρκικού δημοσιεύματος οι μουφτήδες, τα μειονοτικά σχολεία, τα βακούφια και τα Δωδεκάνησα",
-   "source": "Πενταπόσταγμα",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-12-10T09:04:48+00:00",
-   "collected": "2026-12-10T09:44:04.094048+00:00",
-   "keywords_hit": [
-    "θράκη",
-    "μειονότητα",
-    "μουφτ",
-    "λωζάν"
-   ],
-   "category": "Θράκη",
-   "severity": 5,
-   "turkish_narrative": true,
-   "summary_el": "Στο επίκεντρο τουρκικού δημοσιεύματος οι μουφτήδες, τα μειονοτικά σχολεία, τα βακούφια και τα Δωδεκάνησα",
-   "angle": null,
-   "corroborated_by": [
-    "Evros News",
-    "Παρατηρητής της Θράκης"
-   ],
-   "locations": [
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "ff52ae4d8d94e9c8",
-   "title": "Γιώργος Χατζημάρκος: Τρεις νέες δομές, ενισχύουν τον στρατηγικό σχεδιασμό για την τουριστική ανάπτυξη και τη βιωσιμότητα των νησιών",
-   "link": "https://www.dimokratiki.gr/10-12-2026/giorgos-chatzimarkos-tris-nees-domes-enischyoun-ton-stratigiko-schediasmo-gia-tin-touristiki-anaptyxi-ke-ti-viosimotita-ton-nision/?utm_source=rss&utm_medium=rss&utm_campaign=giorgos-chatzimarkos-tris-nees-domes-enischyoun-ton-stratigiko-schediasmo-gia-tin-touristiki-anaptyxi-ke-ti-viosimotita-ton-nision",
-   "summary_raw": "<p>Τρία νέα, σύγχρονα εργαλεία ενεργοποιήθηκαν από τον Αναπτυξιακό Οργανισμό Κ2 της Περιφέρειας Νοτίου Αιγαίου όπως αναφέρει σε ανάρτηση του ο Περιφερειάρχης Νοτίου Αιγαίου και πρόεδρος της ΕΝΠΕ κ Γιώργος Χατζημαρκος. Πρόκειται για τρεις νέες δομές, που ενισχύουν τον στρατηγικό σχεδιασμό για την τουριστική ανάπτυξη, τη βιωσιμότητα των νησιών και την εξωστρέφεια της τοπικής οικονομίας. «Η...&#160; <a class=\"excerpt-read-more\" href=\"https://www.dimokratiki.gr/10-12-2026/giorgos-chatzimarkos-tris-nees-domes-enischyoun-ton-stratigiko-schediasmo-gia-tin-touristiki-anaptyxi-ke-ti-viosimotita-ton-nision/\" style=\"font-size: 12px;\" title=\"Γιώργος Χατζημάρκος: Τρεις νέες δομές, ενισχύουν τον στρατηγικό σχεδιασμό για την τουριστική ανάπτυξη και τη βιωσιμότητα των νησιών\"><i class=\"icon-arrow-right-square-fill\"></i></a></p>\n<p><a href=\"https://www.dimokratiki.gr/10-12-2026/giorgos-chatzimarkos-tris-nees-domes-enischyoun-ton-stratigiko-schediasmo-gia-tin-touristiki-anaptyxi-ke-ti-viosimotita-ton-nision/\">Γιώργος Χατζημάρκος: Τρεις νέες δομές, ενισχύουν τον στρατηγικό σχεδιασμό για την τουριστική ανάπτυξη και τη βιωσιμότητα των νησιών</a></p>",
-   "source": "Δημοκρατική Ρόδου",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-12-10T09:04:44+00:00",
-   "collected": "2026-12-10T09:44:27.037697+00:00",
-   "keywords_hit": [
-    "αιγαίο"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Τρία νέα, σύγχρονα εργαλεία ενεργοποιήθηκαν από τον Αναπτυξιακό Οργανισμό Κ2 της Περιφέρειας Νοτίου Αιγαίου όπως αναφέρει σε ανάρτηση του ο Περιφερειάρχης Νοτίου Αιγαίου και πρόεδρος της ΕΝΠΕ κ Γιώργο",
-   "angle": null
-  },
-  {
-   "id": "e088d9dedc105c39",
-   "title": "Δήμαρχος Ορεστιάδας: Δεν υπάρχει δημογραφική θωράκιση χωρίς ισχυρές δημόσιες υπηρεσίες στα σύνορα - E-evros",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRl82RUM3dnV2YVNyVE5JU0xILThTZVA0d3lDTGJGVWNFUnpreThwcHVzalBKVTRjcFN5ODhBSVZCRTRnNExMUFI4RWVaOEVIQlZhWU1tYW0xOUE5dUt0UFh0MF9udXAySXo1WlY2emoxTnNpZ1kwS2daQ0dtLVdkSDJlbUZvZ256Z0d1cHAwMGVsNm9YM2w2d0NLT1JmY0RJaDVRbHoxNEVIMVJaYzVxY2JzNkIyTDhzbFdHNVZVVXF3emtvbW5rZ183TVpLZ3pVR1AxZXpqOUlmaUU?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRl82RUM3dnV2YVNyVE5JU0xILThTZVA0d3lDTGJGVWNFUnpreThwcHVzalBKVTRjcFN5ODhBSVZCRTRnNExMUFI4RWVaOEVIQlZhWU1tYW0xOUE5dUt0UFh0MF9udXAySXo1WlY2emoxTnNpZ1kwS2daQ0dtLVdkSDJlbUZvZ256Z0d1cHAwMGVsNm9YM2w2d0NLT1JmY0RJaDVRbHoxNEVIMVJaYzVxY2JzNkIyTDhzbFdHNVZVVXF3emtvbW5rZ183TVpLZ3pVR1AxZXpqOUlmaUU?oc=5\" target=\"_blank\">Δήμαρχος Ορεστιάδας: Δεν υπάρχει δημογραφική θωράκιση χωρίς ισχυρές δημόσιες υπηρεσίες στα σύνορα</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">E-evros</font>",
-   "source": "e-Evros",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-12-10T08:59:02+00:00",
-   "collected": "2026-12-10T09:44:29.899906+00:00",
-   "keywords_hit": [
-    "evros"
-   ],
-   "category": "Θράκη",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Δήμαρχος Ορεστιάδας: Δεν υπάρχει δημογραφική θωράκιση χωρίς ισχυρές δημόσιες υπηρεσίες στα σύνορα E-evros",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ορεστιάδα",
-     "lat": 41.5,
-     "lon": 26.53
-    }
-   ]
-  },
-  {
-   "id": "964c9ca3c12dc7df",
-   "title": "Erdogan urges 'unimpeded' aid to Gaza, calls for global action against human rights violations",
-   "link": "https://www.aa.com.tr/en/turkiye/erdogan-urges-unimpeded-aid-to-gaza-calls-for-global-action-against-human-rights-violations/4154121",
-   "summary_raw": "'Türkiye will continue to stand firmly as the voice of the oppressed and the conscience of humanity,' President Erdogan says in message marking World Human Rights Day",
-   "source": "Anadolu Agency (EN)",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-12-10T08:56:20+00:00",
-   "collected": "2026-12-10T09:43:37.945194+00:00",
-   "keywords_hit": [
-    "erdogan"
-   ],
-   "category": "Διπλωματία",
-   "severity": 3,
-   "turkish_narrative": true,
-   "summary_el": "'Türkiye will continue to stand firmly as the voice of the oppressed and the conscience of humanity,' President Erdogan says in message marking World Human Rights Day",
-   "angle": null,
-   "corroborated_by": [
-    "Greek City Times"
-   ]
-  },
-  {
-   "id": "401abc00717db3a6",
-   "title": "Next year seen as Earth's hottest yet, UK weather office says - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaldfVWhELWRGbE8zZHdwT0tfMTl0ZHhFVWRPTC1icWNFQjEzSW52WmJld0t2VGZ1NXFJTE55Z2dtb0xhQzVUaTI2WkFldExNZzE0X1RXQ196UjhETl9qSWtnOEtycjhoR0dVZ0NtSzJJRVdPZkZORTA3WDhJYXZIT0cxREhwVVdpZkRUNWFPNlJybmttM1ZMVThleWhhSFZBeEtKM1BIN1VMdU5iM0VjM0d4TG1GRmVfSXRySGdUdkhhNlFHOVFUV2dSbw?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxNaldfVWhELWRGbE8zZHdwT0tfMTl0ZHhFVWRPTC1icWNFQjEzSW52WmJld0t2VGZ1NXFJTE55Z2dtb0xhQzVUaTI2WkFldExNZzE0X1RXQ196UjhETl9qSWtnOEtycjhoR0dVZ0NtSzJJRVdPZkZORTA3WDhJYXZIT0cxREhwVVdpZkRUNWFPNlJybmttM1ZMVThleWhhSFZBeEtKM1BIN1VMdU5iM0VjM0d4TG1GRmVfSXRySGdUdkhhNlFHOVFUV2dSbw?oc=5\" target=\"_blank\">Next year seen as Earth's hottest yet, UK weather office says</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Reuters</font>",
-   "source": "Reuters Sustainability",
-   "side": "green_intl",
-   "lang": "en",
-   "published": "2026-12-10T08:53:19+00:00",
-   "collected": "2026-12-10T09:44:17.342693+00:00",
-   "keywords_hit": [],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Next year seen as Earth's hottest yet, UK weather office says Reuters",
-   "angle": null,
-   "corroborated_by": [
-    "Cyprus Mail",
-    "in-cyprus (Philenews)"
-   ]
-  },
-  {
-   "id": "662cedf33cc7d46f",
-   "title": "Απάντηση Τραμπ στους ΝΥΤ: «Είμαστε κοντά στη νίκη στον πόλεμο με το Ιράν»",
-   "link": "https://www.tanea.gr/2026/12/10/world/apantisi-tramp-stous-nyt-eimaste-konta-sti-niki-ston-polemo-me-to-iran/",
-   "summary_raw": "Σε ανάρτησή του στο Truth Social, κατά τη διάρκεια της νύχτας, κατηγόρησε την αντιπολίτευση ότι ζητά την επιστροφή των αμερικανικών στρατευμάτων, υποστηρίζοντας ότι μια τέτοια εξέλιξη θα άφηνε ανοιχτό το ενδεχόμενο απόκτησης πυρηνικών όπλων από την Τεχεράνη",
-   "source": "Τα Νέα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-12-10T08:48:12+00:00",
-   "collected": "2026-12-10T09:44:35.085415+00:00",
-   "keywords_hit": [
-    "πυρηνικ"
-   ],
-   "category": "Διπλωματία",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Σε ανάρτησή του στο Truth Social, κατά τη διάρκεια της νύχτας, κατηγόρησε την αντιπολίτευση ότι ζητά την επιστροφή των αμερικανικών στρατευμάτων, υποστηρίζοντας ότι μια τέτοια εξέλιξη θα άφηνε ανοιχτό",
-   "angle": null
-  },
-  {
-   "id": "9b2bcff532f68d7a",
-   "title": "Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines",
-   "link": "https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines/",
-   "summary_raw": "<p>Hanwha Ocean, Lockheed Martin, and ONEX signed a trilateral agreement to support future Hellenic Navy submarine requirements and local MRO in Greece.</p>\n<p>The post <a href=\"https://www.navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines/\">Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines</a> appeared first on <a href=\"https://www.navalnews.com\">Naval News</a>.</p>",
-   "source": "Naval News",
-   "side": "defense_intl",
-   "lang": "en",
-   "published": "2026-12-10T08:41:49+00:00",
-   "collected": "2026-12-10T09:43:56.018879+00:00",
-   "keywords_hit": [
-    "greece"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Hanwha Ocean, Lockheed Martin, and ONEX signed a trilateral agreement to support future Hellenic Navy submarine requirements and local MRO in Greece. The post Hanwha Ocean, Lockheed Martin, and ONEX T",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    }
-   ]
-  },
-  {
-   "id": "4e823afb8436b234",
-   "title": "Βόμβα χιλίων μεγατόνων από Γ. Κασουλίδη",
-   "link": "https://www.philenews.com/kipros/paraskinio/article/1806659/vomva-chilion-megatonon-apo-g-kasoulidi/",
-   "summary_raw": "<p>Μπουρλότο και πάλι στον ΔΗΣΥ. Δεν λεν να ησυχάσουν… ούτε μια ανάσα δεν προλαβαίνουν να πάρουν και μια νέα πυρηνική βόμβα σκάει… εκ των έσω. Αυτή τη φορά πυρπολητής ήταν ο τέως υπουργός των Εξωτερικών Γιαννάκης Κασουλίδης. Στην εκδήλωση που διοργάνωσε το ΑΚΕΛ για να τιμήσει τον Άντρο Κυπριανού και τι δεν είπε για την [&#8230;]</p>\n<p>Το άρθρο <a href=\"https://www.philenews.com/kipros/paraskinio/article/1806659/vomva-chilion-megatonon-apo-g-kasoulidi/\">Βόμβα χιλίων μεγατόνων από Γ. Κασουλίδη</a> εμφανίστηκε πρώτα στο <a href=\"https://www.philenews.com\">Philenews</a>.</p>",
-   "source": "Philenews",
-   "side": "cypriot_media",
-   "lang": "el",
-   "published": "2026-12-10T08:31:00+00:00",
-   "collected": "2026-12-10T09:44:08.705021+00:00",
-   "keywords_hit": [
-    "πυρηνικ"
-   ],
-   "category": "Κυπριακό",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Μπουρλότο και πάλι στον ΔΗΣΥ. Δεν λεν να ησυχάσουν… ούτε μια ανάσα δεν προλαβαίνουν να πάρουν και μια νέα πυρηνική βόμβα σκάει… εκ των έσω. Αυτή τη φορά πυρπολητής ήταν ο τέως υπουργός των Εξωτερικών ",
-   "angle": null
-  },
-  {
-   "id": "0f9c0634411592ef",
-   "title": "MARESCO Unveils MAR-01, Greece’s First Domestically Developed AUV",
-   "link": "https://www.navalnews.com/naval-news/2026/12/maresco-unveils-mar-01-greeces-first-domestically-developed-auv/",
-   "summary_raw": "<p>Greek company MARESCO unveiled its MAR-01 multi-mission autonomous underwater vehicle (AUV) at EURONAVAL 2026, marking the first public presentation of the domestically developed system. MARESCO has completed the development and construction of the MAR-01 and is currently conducting sea trials, which the company describes as highly successful. The vehicle attracted interest from visitors and industry ...</p>\n<p>The post <a href=\"https://www.navalnews.com/naval-news/2026/12/maresco-unveils-mar-01-greeces-first-domestically-developed-auv/\">MARESCO Unveils MAR-01, Greece&#8217;s First Domestically Developed AUV</a> appeared first on <a href=\"https://www.navalnews.com\">Naval News</a>.</p>",
-   "source": "Naval News",
-   "side": "defense_intl",
-   "lang": "en",
-   "published": "2026-12-10T08:26:04+00:00",
-   "collected": "2026-12-10T09:43:56.019132+00:00",
-   "keywords_hit": [
-    "greece",
-    "greek"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Greek company MARESCO unveiled its MAR-01 multi-mission autonomous underwater vehicle (AUV) at EURONAVAL 2026, marking the first public presentation of the domestically developed system. MARESCO has c",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    }
-   ]
-  },
-  {
-   "id": "0e4dac91606b9b4d",
-   "title": "Ankara’s last bid for F-35s",
-   "link": "https://www.ekathimerini.com/politics/foreign-policy/1324034/ankaras-last-bid-for-f-35s/",
-   "summary_raw": "Turkey is pinning its hopes on a meeting between US President Donald Trump and Turkish President Recep Tayyip Erdogan next week to secure a return to the F-35 fighter jet program, as Ankara seeks to resolve the dispute over its Russian-made S-400 air defense systems.",
-   "source": "Kathimerini (EN)",
-   "side": "greek_media",
-   "lang": "en",
-   "published": "2026-12-10T08:24:02+00:00",
-   "collected": "2026-12-10T09:43:39.660709+00:00",
-   "keywords_hit": [
-    "f-35",
-    "s-400",
-    "erdogan"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Turkey is pinning its hopes on a meeting between US President Donald Trump and Turkish President Recep Tayyip Erdogan next week to secure a return to the F-35 fighter jet program, as Ankara seeks to r",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Άγκυρα",
-     "lat": 39.93,
-     "lon": 32.86
-    }
-   ]
-  },
-  {
-   "id": "8ceae57010e37113",
-   "title": "Υποψήφιο για ευρωπαϊκό βραβείο το έργο για τη διάσωση των Μαυρόγυπων της Δαδιάς - E-evros",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVzBsbWlMMGUyN0djSUdteDI2QnhleElDMXpIdlZMRnEzLVNrT29nSlU0ZFdUbmxOTUppUC03aDhjMG5VaTQ5WHBhcjQ5dnRjTDNGS253djNKMlVSRGxkSldyanNIcUdfQUg0dkV6cGN6bl82UDF2Ti0zVXRWdF8xQzl6TEJ0dERZS01fZHF4U2ZDWTMxV2JmWlVEUGEwNW90ZEZBZ3FDb0g3ZVRJMENndjE1eVg4TUxmdWhCdk5XdEI1aWZPMHc?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPVzBsbWlMMGUyN0djSUdteDI2QnhleElDMXpIdlZMRnEzLVNrT29nSlU0ZFdUbmxOTUppUC03aDhjMG5VaTQ5WHBhcjQ5dnRjTDNGS253djNKMlVSRGxkSldyanNIcUdfQUg0dkV6cGN6bl82UDF2Ti0zVXRWdF8xQzl6TEJ0dERZS01fZHF4U2ZDWTMxV2JmWlVEUGEwNW90ZEZBZ3FDb0g3ZVRJMENndjE1eVg4TUxmdWhCdk5XdEI1aWZPMHc?oc=5\" target=\"_blank\">Υποψήφιο για ευρωπαϊκό βραβείο το έργο για τη διάσωση των Μαυρόγυπων της Δαδιάς</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">E-evros</font>",
-   "source": "e-Evros",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-12-10T08:23:44+00:00",
-   "collected": "2026-12-10T09:44:29.901702+00:00",
-   "keywords_hit": [
-    "evros"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Υποψήφιο για ευρωπαϊκό βραβείο το έργο για τη διάσωση των Μαυρόγυπων της Δαδιάς E-evros",
-   "angle": null
-  },
-  {
-   "id": "8e3e7d1f3587e6b0",
-   "title": "Greenland seeks permanent NATO mission as Washington sets no date for new bases",
-   "link": "https://brusselssignal.eu/2026/12/greenland-seeks-permanent-nato-mission-as-washington-sets-no-date-for-new-bases/",
-   "summary_raw": "Nuuk wants allied troops stationed on the Arctic island under NATO's Arctic Sentry, three months after a security pact that has yet to produce the two US bases it allows.\n<p><a href=\"https://brusselssignal.eu/2026/12/greenland-seeks-permanent-nato-mission-as-washington-sets-no-date-for-new-bases/\" rel=\"nofollow\">Source</a></p>",
-   "source": "Brussels Signal",
-   "side": "conservative_eu",
-   "lang": "en",
-   "published": "2026-12-10T08:21:01+00:00",
-   "collected": "2026-12-11T03:34:14.580389+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Nuuk wants allied troops stationed on the Arctic island under NATO's Arctic Sentry, three months after a security pact that has yet to produce the two US bases it allows. Source",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart"
-   ]
-  },
-  {
-   "id": "1398ddab4f81e591",
-   "title": "Κρήτη: «Ως εδώ» από 44 οργανώσεις για την ανθρωπιστική κρίση με πρόσφυγες και μετανάστες",
-   "link": "https://www.efsyn.gr/ellada/1527471/kriti-os-edo-apo-44-organoseis-gia-tin-anthropistiki-krisi-me-prosfyges-kai-metanastes/",
-   "summary_raw": "«Οι θάνατοι στη θάλασσα, η εγκατάλειψη ανθρώπων σε ακατάλληλους χώρους και η μετατροπή προσφύγων σε κατηγορούμενους δεν μπορούν να αποτελούν μια αποδεκτή ευρωπαϊκή και ελληνική κανονικότητα», αναφέρουν 44 οργανώσεις σε κοινή δήλωσή τους.",
-   "source": "Εφημερίδα των Συντακτών",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-12-10T08:18:29+00:00",
-   "collected": "2026-12-10T09:44:36.944046+00:00",
-   "keywords_hit": [
-    "πρόσφυγ"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "«Οι θάνατοι στη θάλασσα, η εγκατάλειψη ανθρώπων σε ακατάλληλους χώρους και η μετατροπή προσφύγων σε κατηγορούμενους δεν μπορούν να αποτελούν μια αποδεκτή ευρωπαϊκή και ελληνική κανονικότητα», αναφέρου",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    }
-   ]
-  },
-  {
-   "id": "1423755150d8337f",
-   "title": "Έβρος: «Παίρνει μορφή» ο νέος μουσειακός χώρος στον Ταφικό Τύμβο Μικρής Δοξιπάρας-Ζώνης",
-   "link": "https://www.ertnews.gr/perifereiakoi-stathmoi/orestiada/evros-pairnei-morfi-o-neos-mouseiakos-xoros-ston-tafiko-tymvo-mikris-doksiparas-zonis/",
-   "summary_raw": "<img alt=\"timbos-2\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"748\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/12/timbos-2.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"1328\" /><p>Σε εξέλιξη βρίσκονται οι εργασίες για την «Προστασία και ανάδειξη του Ταφικού Τύμβου της Μικρής Δοξιπάρας-Ζώνης» (Φάση Β΄) και ο νέος μουσειακός χώρος «παίρνει σιγά σιγά μορφή», όπως αναφέρει η Εφορεία Αρχαιοτήτων Έβρου. Η κατασκευή του θολωτού υπόσκαφου κελύφους, που θα προστατεύει το σύνολο των ευρημάτων και θα στεγάζει την έκθεση, συνεχίζεται υπό την επίβλεψη ... <a class=\"read-more\" href=\"https://www.ertnews.gr/perifereiakoi-stathmoi/orestiada/evros-pairnei-morfi-o-neos-mouseiakos-xoros-ston-tafiko-tymvo-mikris-doksiparas-zonis/\" title=\"Έβρος: «Παίρνει μορφή» ο νέος μουσειακός χώρος στον Ταφικό Τύμβο Μικρής Δοξιπάρας-Ζώνης\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-12-10T08:16:57+00:00",
-   "collected": "2026-12-10T09:43:41.501721+00:00",
-   "keywords_hit": [
-    "evros",
-    "έβρος"
-   ],
-   "category": "Θράκη",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Σε εξέλιξη βρίσκονται οι εργασίες για την «Προστασία και ανάδειξη του Ταφικού Τύμβου της Μικρής Δοξιπάρας-Ζώνης» (Φάση Β΄) και ο νέος μουσειακός χώρος «παίρνει σιγά σιγά μορφή», όπως αναφέρει η Εφορεί",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Έβρος",
-     "lat": 41.12,
-     "lon": 26.35
-    }
-   ]
-  },
-  {
-   "id": "88550d4b61e91462",
-   "title": "NEW: Greece has told NATO it will not make a new contribution to PURL, the fund that buys U.S. weapons for Ukraine, despite pressure from Washington.   READ MORE",
-   "link": "https://t.me/ClashReport/109686",
-   "summary_raw": "NEW: Greece has told NATO it will not make a new contribution to PURL, the fund that buys U.S. weapons for Ukraine, despite pressure from Washington.   READ MORE",
-   "source": "Telegram @clashreport",
-   "side": "telegram_osint",
-   "lang": "en",
-   "published": "2026-12-10T08:13:16+00:00",
-   "collected": "2026-12-10T09:45:20.794585+00:00",
-   "keywords_hit": [
-    "greece"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "NEW: Greece has told NATO it will not make a new contribution to PURL, the fund that buys U.S. weapons for Ukraine, despite pressure from Washington. READ MORE",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    },
-    {
-     "name": "Ουάσιγκτον",
-     "lat": 38.91,
-     "lon": -77.04
-    }
-   ]
-  },
-  {
-   "id": "fceb4ffacb3503bd",
-   "title": "Η καλλιγραφία των led και η ανορθογραφία του Μουτζούρη",
-   "link": "https://astraparis.gr/i-kalligrafia-ton-led-kai-i-anorthografia-toy-moytzoyri/",
-   "summary_raw": "<div style=\"margin-bottom: 20px;\"><img alt=\"\" class=\"attachment-post-thumbnail size-post-thumbnail wp-post-image\" height=\"532\" src=\"https://astraparis.gr/wp-content/uploads/2020/01/moutzouris_0045.jpg\" width=\"814\" /></div>\n<p>Ουδέποτε έχουμε εκφρασθεί κι ούτε θα το κάνουμε γιατί π.χ. η Λέσβος απολαμβάνει μεγαλύτερες χρηματοδοτήσεις από τη Χίο ή την Σάμο, ελέω της εντοπιότητας του περιφερειάρχη Βορείου Αιγαίου κ. Κώστα Μουτζούρη. Όταν, όμως, ο τελευταίος έρχεται και προκαλεί προφανώς πρέπει να του καταλογίζονται τα δέοντα. Έρχεται, λοιπόν, σήμερα &#8211; Πέμπτη 10 Δεκεμβρίου 2026 &#8211; και [&#8230;]</p>\n<p>The post <a href=\"https://astraparis.gr/i-kalligrafia-ton-led-kai-i-anorthografia-toy-moytzoyri/\">Η καλλιγραφία των led και η ανορθογραφία του Μουτζούρη</a> appeared first on <a href=\"https://astraparis.gr\">Αστραπάρης</a>.</p>",
-   "source": "Astraparis (Χίος)",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-12-10T08:09:02+00:00",
-   "collected": "2026-12-10T09:44:22.706967+00:00",
-   "keywords_hit": [
-    "αιγαίο"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Ουδέποτε έχουμε εκφρασθεί κι ούτε θα το κάνουμε γιατί π.χ. η Λέσβος απολαμβάνει μεγαλύτερες χρηματοδοτήσεις από τη Χίο ή την Σάμο, ελέω της εντοπιότητας του περιφερειάρχη Βορείου Αιγαίου κ. Κώστα Μουτ",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Λέσβος",
-     "lat": 39.1,
-     "lon": 26.55
-    },
-    {
-     "name": "Χίος",
-     "lat": 38.37,
-     "lon": 26.13
-    },
-    {
-     "name": "Σάμος",
-     "lat": 37.75,
-     "lon": 26.98
-    },
-    {
-     "name": "Αιγαίο",
-     "lat": 39.0,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "3c2d54b4076977e5",
-   "title": "Νέα Αριστερά: Η κυβέρνηση έχει ρίξει βορά στο ακροδεξιό ακροατήριο την έννοια των ανθρώπινων δικαιωμάτων",
-   "link": "https://www.efsyn.gr/politiki/1527462/nea-aristera-i-kyvernisi-ehei-rixei-vora-sto-akrodexio-akroatirio-tin-ennoia-ton-anthropinon-dikaiomaton/",
-   "summary_raw": "«Τα ανθρώπινα δικαιώματα δεν είναι μία αφηρημένη έννοια. Μετριούνται σε ό,τι βρίσκει ένα παιδί όταν μπαίνει στην τάξη, ένας πρόσφυγας όταν πατά στην ακτή, ένας κρατούμενος όταν αρρωστήσει», τονίζει η Νέα Αριστερά.",
-   "source": "Εφημερίδα των Συντακτών",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-12-10T08:08:00+00:00",
-   "collected": "2026-12-10T09:44:36.944193+00:00",
-   "keywords_hit": [
-    "πρόσφυγ"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "«Τα ανθρώπινα δικαιώματα δεν είναι μία αφηρημένη έννοια. Μετριούνται σε ό,τι βρίσκει ένα παιδί όταν μπαίνει στην τάξη, ένας πρόσφυγας όταν πατά στην ακτή, ένας κρατούμενος όταν αρρωστήσει», τονίζει η ",
-   "angle": null
-  },
-  {
-   "id": "d3a0b1aaefd72ec9",
-   "title": "Global EV sales hit 2026 record of 2.26M in November as Europe offsets China slump",
-   "link": "https://www.aa.com.tr/en/economy/global-ev-sales-hit-2026-record-of-226m-in-november-as-europe-offsets-china-slump/4153982",
-   "summary_raw": "Battery electric vehicles drive 11% annual growth while plug-in hybrids stumble, industry data shows",
-   "source": "Anadolu Agency (EN)",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-12-10T08:04:04+00:00",
-   "collected": "2026-12-10T09:43:37.945727+00:00",
-   "keywords_hit": [
-    "electric vehicle"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Battery electric vehicles drive 11% annual growth while plug-in hybrids stumble, industry data shows",
-   "angle": null,
-   "corroborated_by": [
-    "Electrive (EU ηλεκτροκίνηση)"
-   ]
-  },
-  {
-   "id": "f63d730d26dcca17",
-   "title": "Η Περιφέρεια ζητά να σταματήσουν οι μεταφορές αιτούντων άσυλο από την Κρήτη - StoNisi.gr",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTcyZmxUYnRRak5ONkJGSFU5ZXZPckRtYnBiZFBYZzBONXlaLVFJNHgwSWdWVnh2eE8tdmZveTdmYzVqSTlHdGc2VkFpdUp2WTd1TWZXeUJJdEtNWW9pTkRIdVhva3hSeDZHM2FVOXllWHVSZUItejhFX243YjVkMWc5VG5OaGNPbmlRend0dFdGbTRuVnZlbUw1bEd5Y0VOcXZCWVRNdTh5dHI2bEUw?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTcyZmxUYnRRak5ONkJGSFU5ZXZPckRtYnBiZFBYZzBONXlaLVFJNHgwSWdWVnh2eE8tdmZveTdmYzVqSTlHdGc2VkFpdUp2WTd1TWZXeUJJdEtNWW9pTkRIdVhva3hSeDZHM2FVOXllWHVSZUItejhFX243YjVkMWc5VG5OaGNPbmlRend0dFdGbTRuVnZlbUw1bEd5Y0VOcXZCWVRNdTh5dHI2bEUw?oc=5\" target=\"_blank\">Η Περιφέρεια ζητά να σταματήσουν οι μεταφορές αιτούντων άσυλο από την Κρήτη</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">StoNisi.gr</font>",
-   "source": "Στο Νησί (Λέσβος)",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-12-10T08:03:02+00:00",
-   "collected": "2026-12-13T17:53:51.152254+00:00",
-   "keywords_hit": [
-    "άσυλο"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Η Περιφέρεια ζητά να σταματήσουν οι μεταφορές αιτούντων άσυλο από την Κρήτη StoNisi.gr",
-   "angle": null,
-   "corroborated_by": [
-    "Cretalive"
-   ],
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    }
-   ]
-  },
-  {
-   "id": "87b8fec5ec5c3a96",
-   "title": "Η Περιφέρεια Βορείου Αιγαίου καταγγέλλει την κυβέρνηση: «Σταματήστε τώρα τις μεταφορές από την Κρήτη - Lesvosnews.net",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTmVkbmFremx2cWJ0ZzR4cmw1ajdYT2Q3dW1VTWVTVmRWQUJLM2szcmd6RXFXUHpJcXUyV28yYTlaRWgtUFk2LUFvZ09ycDNjWHJPckh1anZ0OVpwcmxucDhIZVJ3OWtDV2YwTHk4NEJqeFlQT1FTMkhVazY1TXFxUUNsZFJSVzNMSXU1eWZLWnU0cy1OMjFPZVhzdXlWdkt1dEREY3pyZ0VtS2VmYTRhRWN3UDJxQTVSODlzeTZTTVJCTlVo?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOTmVkbmFremx2cWJ0ZzR4cmw1ajdYT2Q3dW1VTWVTVmRWQUJLM2szcmd6RXFXUHpJcXUyV28yYTlaRWgtUFk2LUFvZ09ycDNjWHJPckh1anZ0OVpwcmxucDhIZVJ3OWtDV2YwTHk4NEJqeFlQT1FTMkhVazY1TXFxUUNsZFJSVzNMSXU1eWZLWnU0cy1OMjFPZVhzdXlWdkt1dEREY3pyZ0VtS2VmYTRhRWN3UDJxQTVSODlzeTZTTVJCTlVo?oc=5\" target=\"_blank\">Η Περιφέρεια Βορείου Αιγαίου καταγγέλλει την κυβέρνηση: «Σταματήστε τώρα τις μεταφορές από την Κρήτη</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Lesvosnews.net</font>",
-   "source": "Lesvos News",
-   "side": "migration_local",
-   "lang": "el",
-   "published": "2026-12-10T08:02:29+00:00",
-   "collected": "2026-12-11T03:34:02.393439+00:00",
-   "keywords_hit": [
-    "αιγαίο"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Η Περιφέρεια Βορείου Αιγαίου καταγγέλλει την κυβέρνηση: «Σταματήστε τώρα τις μεταφορές από την Κρήτη Lesvosnews.net",
-   "angle": null,
-   "corroborated_by": [
-    "Cretalive"
-   ],
-   "locations": [
-    {
-     "name": "Λέσβος",
-     "lat": 39.1,
-     "lon": 26.55
-    },
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    },
-    {
-     "name": "Αιγαίο",
-     "lat": 39.0,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "1e6957227196f272",
-   "title": "Microplastics and ‘forever chemicals’ increasingly detected in food, says UN report",
-   "link": "https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report",
-   "summary_raw": "<p>Pollutants enter food chain through soil and water before being absorbed by crops and consumed by livestock</p><p>Tiny plastic fragments, “forever chemicals” and traces of the metals used in phones and batteries are being increasingly detected in food, according to a UN report.</p><p>The pollutants are entering the food chain through contaminated soil and water, where they are absorbed by crops, consumed by livestock, and accumulated in fish and shellfish that end up on the dinner table, according to the report by the Food and Agriculture Organization (FAO).</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/microplastics-and-forever-chemicals-increasingly-detected-in-food-says-un-report\">Continue reading...</a>",
-   "source": "Guardian Environment",
-   "side": "green_intl",
-   "lang": "en",
-   "published": "2026-12-10T08:00:22+00:00",
-   "collected": "2026-12-10T09:44:18.236481+00:00",
-   "keywords_hit": [],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Pollutants enter food chain through soil and water before being absorbed by crops and consumed by livestock Tiny plastic fragments, “forever chemicals” and traces of the metals used in phones and batt",
-   "angle": null
-  },
-  {
-   "id": "2a958192493a206a",
-   "title": "Lebanon stands up to Hezbollah — and lifts Trump’s Middle East dream - The Foundation for Defense of Democracies",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOXpEN3FzamZjazVHZ1MwV29oYmpQUDMteDQtRDhIY0JnMGJvUmRnSl9CSV9jcTdzelh3R0ROOEw3c3lwUlVES3MzQVRtU0pBQXU0OVZwZEhCX0Nsb0FqZGF6dWtvZEJ1SElzOEZBTVhibjZMbXhoVFVVQmJnOEtwOFc3RDVIMGJQa0ZzUEtkQlMyRzVmV0t5Yy1WZw?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxOOXpEN3FzamZjazVHZ1MwV29oYmpQUDMteDQtRDhIY0JnMGJvUmRnSl9CSV9jcTdzelh3R0ROOEw3c3lwUlVES3MzQVRtU0pBQXU0OVZwZEhCX0Nsb0FqZGF6dWtvZEJ1SElzOEZBTVhibjZMbXhoVFVVQmJnOEtwOFc3RDVIMGJQa0ZzUEtkQlMyRzVmV0t5Yy1WZw?oc=5\" target=\"_blank\">Lebanon stands up to Hezbollah — and lifts Trump’s Middle East dream</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Foundation for Defense of Democracies</font>",
-   "source": "Foundation for Defense of Democracies",
-   "side": "conservative_tt",
-   "lang": "en",
-   "published": "2026-12-10T08:00:00+00:00",
-   "collected": "2026-12-11T20:59:05.930160+00:00",
-   "keywords_hit": [
-    "trump"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Lebanon stands up to Hezbollah — and lifts Trump’s Middle East dream The Foundation for Defense of Democracies",
-   "angle": null,
-   "corroborated_by": [
-    "American Enterprise Institute",
-    "Brussels Signal",
-    "Daily Signal",
-    "Manhattan Institute",
-    "The American Conservative",
-    "The Dispatch"
-   ]
-  },
-  {
-   "id": "1fa9bbc1e4369c30",
-   "title": "44 Percent More Attacks on Christians in Europe: Discrimination Reaches the Courtroom, Too - ordoiuris.pl",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmlFV185cEtteW5KUGMtdHJVd09TcEtUamk3ekVHQUQ2enFnY1ViVTVRZG14MGRYOUozc2IxMjhWbWFseFlDY2NtTTRBdnZqd1dJaHVKeXE4dURXdXUzLWkySGN4N00xaU50ZzJuNzF2d1Z1U0RjUGt4VW9MZ242bUNyVkE4S3BPMGllUHBKeEVZWWRZcHpOWEVfYkhuNmR1T2dpOW9hU3lKLWhkWUFMMTQ5cTY3cEF2MkZHLV9MRQ?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmlFV185cEtteW5KUGMtdHJVd09TcEtUamk3ekVHQUQ2enFnY1ViVTVRZG14MGRYOUozc2IxMjhWbWFseFlDY2NtTTRBdnZqd1dJaHVKeXE4dURXdXUzLWkySGN4N00xaU50ZzJuNzF2d1Z1U0RjUGt4VW9MZ242bUNyVkE4S3BPMGllUHBKeEVZWWRZcHpOWEVfYkhuNmR1T2dpOW9hU3lKLWhkWUFMMTQ5cTY3cEF2MkZHLV9MRQ?oc=5\" target=\"_blank\">44 Percent More Attacks on Christians in Europe: Discrimination Reaches the Courtroom, Too</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ordoiuris.pl</font>",
-   "source": "Ordo Iuris",
-   "side": "conservative_natcon",
-   "lang": "en",
-   "published": "2026-12-10T08:00:00+00:00",
-   "collected": "2026-12-16T01:17:56.729696+00:00",
-   "keywords_hit": [
-    "christian"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "44 Percent More Attacks on Christians in Europe: Discrimination Reaches the Courtroom, Too ordoiuris.pl",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart",
-    "Brussels Signal",
-    "Hudson Institute"
-   ]
-  },
-  {
-   "id": "c9465aee22da2697",
-   "title": "Bayraktar: KIZILELMA Millete 1 Kuruş Yük Olmadı",
-   "link": "https://www.savunmasanayist.com/bayraktar-kizilelma-millete-1-kurus-yuk-olmadi/",
-   "summary_raw": "<p>BAYKAR Genel Müdürü Haluk Bayraktar, Türk savunma sanayiinde yüzde 80 yerliliğe ulaşıldığını belirtti, milli teknolojilerin stratejik önemini vurguladı. Savunma harcamalarında asıl önemli unsurun bütçenin büyüklüğünden ziyade kaynağın nereye aktarıldığı olduğunu belirten Bayraktar, Türkiye&#8217;nin kendi teknolojisini geliştirmesinin stratejik önemine dikkat çekti. Bayraktar, savunmada en pahalı ve en değerli sistemin ihtiyaç duyulduğu anda satılmayan, elde edilemeyen sistem &#8230;</p>\n<p>The post <a href=\"https://www.savunmasanayist.com/bayraktar-kizilelma-millete-1-kurus-yuk-olmadi/\" rel=\"nofollow\">Bayraktar: KIZILELMA Millete 1 Kuruş Yük Olmadı</a> first appeared on <a href=\"https://www.savunmasanayist.com\" rel=\"nofollow\">SavunmaSanayiST</a>.</p>",
-   "source": "SavunmaSanayiST",
-   "side": "turkish_defense",
-   "lang": "tr",
-   "published": "2026-12-10T07:45:34+00:00",
-   "collected": "2026-12-10T09:44:08.181364+00:00",
-   "keywords_hit": [
-    "bayraktar",
-    "kizilelma"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 2,
-   "turkish_narrative": true,
-   "summary_el": "BAYKAR Genel Müdürü Haluk Bayraktar, Türk savunma sanayiinde yüzde 80 yerliliğe ulaşıldığını belirtti, milli teknolojilerin stratejik önemini vurguladı. Savunma harcamalarında asıl önemli unsurun bütç",
-   "angle": null
-  },
-  {
-   "id": "626da6a94f067251",
-   "title": "F-35: Στενά περιθώρια για την Αγκυρα",
-   "link": "https://www.kathimerini.gr/politics/564644011/f-35-stena-perithoria-gia-tin-agkyra/",
-   "summary_raw": "Στη συνάντηση Τραμπ – Ερντογάν στο G20 επενδύει η Τουρκία για τα F-35.",
-   "source": "Καθημερινή",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-12-10T07:45:27+00:00",
-   "collected": "2026-12-10T09:44:32.369484+00:00",
-   "keywords_hit": [
-    "f-35",
-    "ερντογάν"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Στη συνάντηση Τραμπ – Ερντογάν στο G20 επενδύει η Τουρκία για τα F-35.",
-   "angle": null,
-   "corroborated_by": [
-    "SLpress",
-    "Πρώτο Θέμα"
-   ]
-  },
-  {
-   "id": "e43e2b72abdc6952",
-   "title": "Guterres to meet Cypriot leaders in New York as term nears end",
-   "link": "https://www.ekathimerini.com/politics/foreign-policy/1324088/guterres-to-meet-cypriot-leaders-in-new-york-as-term-nears-end/",
-   "summary_raw": "UN Secretary-General Antonio Guterres will meet Thursday with Cyprus President Nikos Christodoulides and Turkish Cypriot leader Tufan Erhurman in New York in an effort to revive stalled reunification talks.",
-   "source": "Kathimerini (EN)",
-   "side": "greek_media",
-   "lang": "en",
-   "published": "2026-12-10T07:45:24+00:00",
-   "collected": "2026-12-10T09:43:39.660904+00:00",
-   "keywords_hit": [
-    "christodoulides"
-   ],
-   "category": "Κυπριακό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "UN Secretary-General Antonio Guterres will meet Thursday with Cyprus President Nikos Christodoulides and Turkish Cypriot leader Tufan Erhurman in New York in an effort to revive stalled reunification ",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κύπρος",
-     "lat": 34.9,
-     "lon": 33.2
-    }
-   ]
-  },
-  {
-   "id": "628bacd7840b0493",
-   "title": "South Korea, Czech Republic vow to press ahead with $17.5B nuclear power project",
-   "link": "https://www.aa.com.tr/en/world/south-korea-czech-republic-vow-to-press-ahead-with-175b-nuclear-power-project/4153949",
-   "summary_raw": "Both sides reiterates commitment to project despite failure of talks between South Korean operator and construction consortium",
-   "source": "Anadolu Agency (EN)",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-12-10T07:42:44+00:00",
-   "collected": "2026-12-10T09:43:37.945990+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Both sides reiterates commitment to project despite failure of talks between South Korean operator and construction consortium",
-   "angle": null
-  },
-  {
-   "id": "ffe20876800a4304",
-   "title": "Athens and Rome Seek Active Role in Shaping EU Decisions",
-   "link": "https://greekcitytimes.com/2026/12/10/athens-and-rome-seek-active-role-in-shaping-eu-decisions/",
-   "summary_raw": "<p><img alt=\"Athens and Rome Seek Active Role in Shaping EU Decisions\" class=\"attachment-full size-full wp-post-image\" height=\"675\" src=\"https://greekcitytimes.com/wp-content/uploads/2026/12/GrItaly_upscale.jpg\" style=\"float: right; margin: 0 0 10px 10px;\" width=\"1200\" />Greek Prime Minister Kyriakos Mitsotakis meets Giorgia Meloni in Rome ahead of crucial EU budget talks and discussions on Ukraine and Libya.</p>\n<p>The post <a href=\"https://greekcitytimes.com/2026/12/10/athens-and-rome-seek-active-role-in-shaping-eu-decisions/\">Athens and Rome Seek Active Role in Shaping EU Decisions</a> appeared first on <a href=\"https://greekcitytimes.com\">Greek City Times</a>.</p>",
-   "source": "Greek City Times",
-   "side": "greek_diaspora",
-   "lang": "en",
-   "published": "2026-12-10T07:38:31+00:00",
-   "collected": "2026-12-10T09:44:04.224951+00:00",
-   "keywords_hit": [
-    "libya"
-   ],
-   "category": "Διπλωματία",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Greek Prime Minister Kyriakos Mitsotakis meets Giorgia Meloni in Rome ahead of crucial EU budget talks and discussions on Ukraine and Libya. The post Athens and Rome Seek Active Role in Shaping EU Dec",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Αθήνα",
-     "lat": 37.98,
-     "lon": 23.73
-    }
-   ]
-  },
-  {
-   "id": "df4592c9c5cd2954",
-   "title": "National Review: H «Γαλάζια Πατρίδα» της Τουρκίας απειλεί τα συμφέροντα των ΗΠΑ – Συστάσεις στην Ουάσινγκτον για ενίσχυση της συνεργασίας με Ελλάδα, Κύπρο και Ισραήλ",
-   "link": "https://www.tanea.gr/2026/12/10/world/national-review-h-galazia-patrida-tis-tourkias-apeilei-ta-symferonta-ton-ipa-systaseis-stin-ouasingkton-gia-enisxysi-synergasias-me-ellada-kypro-kai-israil/",
-   "summary_raw": "Το γεγονός ότι η Άγκυρα έχει πλέον επιρροή και στις δύο κυβερνήσεις της Λιβύης δεν περνά απαρατήρητο - Προβληματισμός και για την ρωσική παρουσία στην αφρικανική ήπειρο",
-   "source": "Τα Νέα",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-12-10T07:35:40+00:00",
-   "collected": "2026-12-10T09:44:35.087593+00:00",
-   "keywords_hit": [
-    "γαλάζια πατρίδα",
-    "λιβύη"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Το γεγονός ότι η Άγκυρα έχει πλέον επιρροή και στις δύο κυβερνήσεις της Λιβύης δεν περνά απαρατήρητο - Προβληματισμός και για την ρωσική παρουσία στην αφρικανική ήπειρο",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    },
-    {
-     "name": "Κύπρος",
-     "lat": 34.9,
-     "lon": 33.2
-    },
-    {
-     "name": "Άγκυρα",
-     "lat": 39.93,
-     "lon": 32.86
-    }
-   ]
-  },
-  {
-   "id": "5826ffff76842eef",
-   "title": "Προσωρινή Εγκατάσταση του ΑΚΑ Ιωαννίνων στον ΕΔΠΦΑΑ Κατσικά",
-   "link": "https://migration.gov.gr/prosorini-egkatastasi-toy-aka-ioanninon-ston-edpfaa-katsika/?utm_source=rss&utm_medium=rss&utm_campaign=prosorini-egkatastasi-toy-aka-ioanninon-ston-edpfaa-katsika",
-   "summary_raw": "<p>Σας ενημερώνουμε ότι το Αυτοτελές Κλιμάκιο Ασύλου Ιωαννίνων, της Διεύθυνσης Περιφερειακών Υπηρεσιών της Υπηρεσίας Ασύλου, θα λειτουργεί προσωρινά εντός της Ελεγχόμενης Δομής Προσωρινής Φιλοξενίας Αιτούντων Άσυλο (ΕΔΠΦΑΑ) Κατσικά, της Διεύθυνσης Δομών Βορείου Ελλάδος, της Υπηρεσίας Υποδοχής και Ταυτοποίησης. Η αυτοπρόσωπη εξυπηρέτηση των ενδιαφερομένων θα γίνεται αποκλειστικά κατόπιν προγραμματισμένου ραντεβού. Η επικοινωνία με το ΑΚΑ Ιωαννίνων [&#8230;]</p>\nThe post <a href=\"https://migration.gov.gr/prosorini-egkatastasi-toy-aka-ioanninon-ston-edpfaa-katsika/\">Προσωρινή Εγκατάσταση του ΑΚΑ Ιωαννίνων στον ΕΔΠΦΑΑ Κατσικά</a> first appeared on <a href=\"https://migration.gov.gr\">Υπουργείο Μετανάστευσης και Ασύλου</a>.",
-   "source": "Υπουργείο Μετανάστευσης",
-   "side": "greek_official",
-   "lang": "el",
-   "published": "2026-12-10T07:34:56+00:00",
-   "collected": "2026-12-10T09:44:03.256680+00:00",
-   "keywords_hit": [
-    "άσυλο"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Σας ενημερώνουμε ότι το Αυτοτελές Κλιμάκιο Ασύλου Ιωαννίνων, της Διεύθυνσης Περιφερειακών Υπηρεσιών της Υπηρεσίας Ασύλου, θα λειτουργεί προσωρινά εντός της Ελεγχόμενης Δομής Προσωρινής Φιλοξενίας Αιτο",
-   "angle": null
-  },
-  {
-   "id": "24949d08363254d6",
-   "title": "Democrats Near Deal to Cut Iran War Funds",
-   "link": "https://www.osint613.com/post/democrats-near-deal-cut-iran-war-funds-30348",
-   "summary_raw": "Senior Democrats are close to an agreement with the White House on a proposal to cut off funding for the war with Iran, according to N12. A U.S.-Israel security cooperation bill failed in the Senate, which also blocked an attempt to cancel the nuclear deal with Saudi Arabia.",
-   "source": "OSINT613",
-   "side": "osint_middle_east",
-   "lang": "en",
-   "published": "2026-12-10T07:31:01+00:00",
-   "collected": "2026-12-10T09:44:43.728584+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Διπλωματία",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Senior Democrats are close to an agreement with the White House on a proposal to cut off funding for the war with Iran, according to N12. A U.S.-Israel security cooperation bill failed in the Senate, ",
-   "angle": null,
-   "corroborated_by": [
-    "Greek City Times"
-   ]
-  },
-  {
-   "id": "685ef18a814f38dc",
-   "title": "Από την Κρήτη ώς το Αιγαίο",
-   "link": "https://www.efsyn.gr/stiles/1527442/apo-tin-kriti-os-to-aigaio/",
-   "summary_raw": "Η Κρήτη σήμερα ζει ένα έργο που το Αιγαίο έχει ξαναδεί. Μόνο που αυτή τη φορά η κυβέρνηση δεν μπορεί να επικαλεστεί ούτε το απρόβλεπτο ούτε την έλλειψη εμπειρίας. Εχει προηγηθεί το 2015 και όσα ακολούθησαν στα νησιά του Βορειοανατολικού Αιγαίου",
-   "source": "Εφημερίδα των Συντακτών",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-12-10T07:27:21+00:00",
-   "collected": "2026-12-10T09:44:36.945571+00:00",
-   "keywords_hit": [
-    "αιγαίο"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Η Κρήτη σήμερα ζει ένα έργο που το Αιγαίο έχει ξαναδεί. Μόνο που αυτή τη φορά η κυβέρνηση δεν μπορεί να επικαλεστεί ούτε το απρόβλεπτο ούτε την έλλειψη εμπειρίας. Εχει προηγηθεί το 2015 και όσα ακολού",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    },
-    {
-     "name": "Αιγαίο",
-     "lat": 39.0,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "ae3c7c14740f9441",
-   "title": "#Turkey   Turkey is in advanced talks to sell its S-400 systems to an unnamed country, but the draft deal has not been signed; officials say the buyer is neither the UAE nor Saudi …",
-   "link": "https://t.me/OSINTdefender/20944",
-   "summary_raw": "#Turkey   Turkey is in advanced talks to sell its S-400 systems to an unnamed country, but the draft deal has not been signed; officials say the buyer is neither the UAE nor Saudi Arabia. President Trump has said Turkey will receive F-35s, but delivery depends on Turkey relinquishing the systems and the United States verifying that requirement.  Subscribe to @OSINTdefender Chat room",
-   "source": "Telegram @OSINTdefender",
-   "side": "telegram_osint",
-   "lang": "en",
-   "published": "2026-12-10T07:22:39+00:00",
-   "collected": "2026-12-10T09:45:21.590994+00:00",
-   "keywords_hit": [
-    "s-400"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "#Turkey Turkey is in advanced talks to sell its S-400 systems to an unnamed country, but the draft deal has not been signed; officials say the buyer is neither the UAE nor Saudi Arabia. President Trum",
-   "angle": null,
-   "corroborated_by": [
-    "Al-Monitor Turkey"
-   ]
-  },
-  {
-   "id": "27259cd850c19577",
-   "title": "Libyan army chief discusses EU support for military unification - The Libya Observer",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZkpPNTFlblF2RHVubVZMN0JWeXExUWNIa1VpQWRNcjVEZkM4MHc5Zjc1QWNNRjhnX0lKSFV2bm1na05TUHJyMWZzcEo0RW1qT1Q3U2NRd3UtYnRzXzFLeEI0bk1HNHJyMXpVZmNJXzVJbkQ4MDVVOUFCQWNXR2Rybjd5cW45Y0VhNTFudm9jTndZNks5UmUw?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNZkpPNTFlblF2RHVubVZMN0JWeXExUWNIa1VpQWRNcjVEZkM4MHc5Zjc1QWNNRjhnX0lKSFV2bm1na05TUHJyMWZzcEo0RW1qT1Q3U2NRd3UtYnRzXzFLeEI0bk1HNHJyMXpVZmNJXzVJbkQ4MDVVOUFCQWNXR2Rybjd5cW45Y0VhNTFudm9jTndZNks5UmUw?oc=5\" target=\"_blank\">Libyan army chief discusses EU support for military unification</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Libya Observer</font>",
-   "source": "Libya Observer",
-   "side": "north_africa",
-   "lang": "en",
-   "published": "2026-12-10T07:02:14+00:00",
-   "collected": "2026-12-11T03:33:45.423972+00:00",
-   "keywords_hit": [
-    "libya"
-   ],
-   "category": "Διπλωματία",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Libyan army chief discusses EU support for military unification The Libya Observer",
-   "angle": null
-  },
-  {
-   "id": "e202791de1e88fc3",
-   "title": "Libya begins installation of Medusa submarine cable off Misrata coast - The Libya Observer",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQREYxcjJrY0FJSVVNRHNxWFljZ2pxRmJQdlhYNW9KRWU2Sjd4b2NhazBuZDJxTHNsNFBNeXk3aWUtcnRXd1ZfUkw2S2JfMVlEQTVRWV9XaGp5Y0NLeENPcXJ3V2ZXT2NRdGpIUDVBMnNJZ2dLbFhZRE5ITVYtV3czbmFsZ0xCYmFWVGVOZHUxdWdDWFFNbzJlSTd4WQ?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQREYxcjJrY0FJSVVNRHNxWFljZ2pxRmJQdlhYNW9KRWU2Sjd4b2NhazBuZDJxTHNsNFBNeXk3aWUtcnRXd1ZfUkw2S2JfMVlEQTVRWV9XaGp5Y0NLeENPcXJ3V2ZXT2NRdGpIUDVBMnNJZ2dLbFhZRE5ITVYtV3czbmFsZ0xCYmFWVGVOZHUxdWdDWFFNbzJlSTd4WQ?oc=5\" target=\"_blank\">Libya begins installation of Medusa submarine cable off Misrata coast</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Libya Observer</font>",
-   "source": "Libya Observer",
-   "side": "north_africa",
-   "lang": "en",
-   "published": "2026-12-10T06:55:34+00:00",
-   "collected": "2026-12-11T20:58:23.907751+00:00",
-   "keywords_hit": [
-    "libya"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Libya begins installation of Medusa submarine cable off Misrata coast The Libya Observer",
-   "angle": null
-  },
-  {
-   "id": "5eed2cd28bbb3951",
-   "title": "Op-ed urges US to oppose Turkey’s ‘Blue Homeland’ claims",
-   "link": "https://www.ekathimerini.com/politics/foreign-policy/1324084/op-ed-urges-us-to-oppose-turkeys-blue-homeland-claims/",
-   "summary_raw": "The United States should reject Turkey’s maritime claims in the Eastern Mediterranean and make clear that it will oppose efforts to enforce them, a retired US Navy vice admiral and a defense policy analyst argued in a December 6 op-ed published online by National Review, a conservative American magazine.",
-   "source": "Kathimerini (EN)",
-   "side": "greek_media",
-   "lang": "en",
-   "published": "2026-12-10T06:42:39+00:00",
-   "collected": "2026-12-10T09:43:39.661548+00:00",
-   "keywords_hit": [
-    "blue homeland"
-   ],
-   "category": "Αιγαίο-ΑΟΖ",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "The United States should reject Turkey’s maritime claims in the Eastern Mediterranean and make clear that it will oppose efforts to enforce them, a retired US Navy vice admiral and a defense policy an",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ανατολική Μεσόγειος",
-     "lat": 34.0,
-     "lon": 30.0
-    }
-   ]
-  },
-  {
-   "id": "f1689d5df49e7a9f",
-   "title": "Saudi Arabia welcomes US Senate vote advancing civil nuclear cooperation deal",
-   "link": "https://www.aa.com.tr/en/middle-east/saudi-arabia-welcomes-us-senate-vote-advancing-civil-nuclear-cooperation-deal/4153867",
-   "summary_raw": "Riyadh says agreement will support energy security, create opportunities for American businesses and workers",
-   "source": "Anadolu Agency (EN)",
-   "side": "turkish_state",
-   "lang": "en",
-   "published": "2026-12-10T06:36:28+00:00",
-   "collected": "2026-12-10T09:43:37.946601+00:00",
-   "keywords_hit": [
-    "nuclear",
-    "energy security"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Riyadh says agreement will support energy security, create opportunities for American businesses and workers",
-   "angle": null
-  },
-  {
-   "id": "55b41f551108fa5a",
-   "title": "East Med emerges as a US strategic priority with congressional backing",
-   "link": "https://www.ekathimerini.com/politics/foreign-policy/1324083/east-med-emerges-as-a-us-strategic-priority-with-congressional-backing/",
-   "summary_raw": "The Eastern Mediterranean is set to become a formal priority of US foreign policy under a provision in the agreed House-Senate text of the National Defense Authorization Act (NDAA) for fiscal year 2027.",
-   "source": "Kathimerini (EN)",
-   "side": "greek_media",
-   "lang": "en",
-   "published": "2026-12-10T06:19:15+00:00",
-   "collected": "2026-12-10T09:43:39.661651+00:00",
-   "keywords_hit": [
-    "east med"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "The Eastern Mediterranean is set to become a formal priority of US foreign policy under a provision in the agreed House-Senate text of the National Defense Authorization Act (NDAA) for fiscal year 202",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ανατολική Μεσόγειος",
-     "lat": 34.0,
-     "lon": 30.0
-    }
-   ]
-  },
-  {
-   "id": "bc65e17d090e7c7c",
-   "title": "Digital euro deal shows globalism is alive and well in Brussels",
-   "link": "https://brusselssignal.eu/2026/12/digital-euro-deal-shows-globalism-is-alive-and-well-in-brussels/",
-   "summary_raw": "EU negotiators sealed a central bank digital currency in the name of European sovereignty, the same principle Washington had invoked to outlaw one.\n<p><a href=\"https://brusselssignal.eu/2026/12/digital-euro-deal-shows-globalism-is-alive-and-well-in-brussels/\" rel=\"nofollow\">Source</a></p>",
-   "source": "Brussels Signal",
-   "side": "conservative_eu",
-   "lang": "en",
-   "published": "2026-12-10T06:10:16+00:00",
-   "collected": "2026-12-11T03:34:14.580587+00:00",
-   "keywords_hit": [
-    "sovereignty",
-    "globalism"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "EU negotiators sealed a central bank digital currency in the name of European sovereignty, the same principle Washington had invoked to outlaw one. Source",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart"
-   ]
-  },
-  {
-   "id": "0ade01348600ed19",
-   "title": "Μητροπολίτης και Μουφτής στέλνουν μήνυμα αμοιβαίου σεβασμού και ειρηνικής συνύπαρξης - xronos.gr",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOE1Gd18wc1NsSnlZeUFjbFdwSHlqRlJRWkVqMks4bUxBUzh0RUVWQ3dHOVJ2N3RwOTgzR0RWYTNkRTdyczVlV1Zud1Q5NWNoMnZ6QUp3a3B6LTRpakozczgybUpIWjR4cXdDeThBTmNVWUNaaEVNUjhDME8taDNSN0h4NWY5M2ZTWnFuVkZORldodGRqa0ZPZzU4VGllWFBWTERXSE5IOGRVdFVaVy1KLQ?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPOE1Gd18wc1NsSnlZeUFjbFdwSHlqRlJRWkVqMks4bUxBUzh0RUVWQ3dHOVJ2N3RwOTgzR0RWYTNkRTdyczVlV1Zud1Q5NWNoMnZ6QUp3a3B6LTRpakozczgybUpIWjR4cXdDeThBTmNVWUNaaEVNUjhDME8taDNSN0h4NWY5M2ZTWnFuVkZORldodGRqa0ZPZzU4VGllWFBWTERXSE5IOGRVdFVaVy1KLQ?oc=5\" target=\"_blank\">Μητροπολίτης και Μουφτής στέλνουν μήνυμα αμοιβαίου σεβασμού και ειρηνικής συνύπαρξης</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">xronos.gr</font>",
-   "source": "Χρόνος (Κομοτηνή)",
-   "side": "thrace_greek",
-   "lang": "el",
-   "published": "2026-12-10T06:05:33+00:00",
-   "collected": "2026-12-10T09:43:45.482873+00:00",
-   "keywords_hit": [
-    "μουφτ"
-   ],
-   "category": "Θράκη",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Μητροπολίτης και Μουφτής στέλνουν μήνυμα αμοιβαίου σεβασμού και ειρηνικής συνύπαρξης xronos.gr",
-   "angle": null
-  },
-  {
-   "id": "08d450040b3be069",
-   "title": "Προκήρυξη Διαγωνισμού Επιλογής Σπουδαστών/τριών Ανωτάτων Στρατιωτικών Εκπαιδευτικών Ιδρυμάτων (ΑΣΕΙ) και των Ανωτάτων Σχολών Μονίμων Υπαξιωματικών (ΑΣΜΥ) Ακαδημαϊκού Έτους 2027-2028 - Γενικό Επιτελείο Εθνικής Άμυνας (ΓΕΕΘΑ)",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQMF9QaU52Wk9fbk5Lck5ULUl0ZTlhWmNyd0FKZDB4U0szX0N4SmRvUEFGNVhqU0dsYThDeVVTYnJPSEVBUUNkaXgwQzZKX2pDaFgwZ0NFNWhKd2NyS0R2RUZQQy02UVdzNDlGUFJiTGpCcTJ5aWxnUnV5akRPZDNNR0pWS2VlYUQ2OXpDRzhLdlRpdHVSVEIwSE9XUjJ5ZGhiZ1lNajlUaUZobU96V2k4b3NrNjBKWjFrbnZEWEp5QjkxejNzbmJuaVE0dXVDb0ExazJYWGNxU0Nnd1FEZEpfMlFmeWZvOE1qMEx2Uzh6NHBZXzM5aWZKY1NNLUFobi1MaUEwcWhkRjZjb3RlUGNCTnI3a1VjWTh6d1Q3czlzRFZ4al9JcDA5Zw?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiqAJBVV95cUxQMF9QaU52Wk9fbk5Lck5ULUl0ZTlhWmNyd0FKZDB4U0szX0N4SmRvUEFGNVhqU0dsYThDeVVTYnJPSEVBUUNkaXgwQzZKX2pDaFgwZ0NFNWhKd2NyS0R2RUZQQy02UVdzNDlGUFJiTGpCcTJ5aWxnUnV5akRPZDNNR0pWS2VlYUQ2OXpDRzhLdlRpdHVSVEIwSE9XUjJ5ZGhiZ1lNajlUaUZobU96V2k4b3NrNjBKWjFrbnZEWEp5QjkxejNzbmJuaVE0dXVDb0ExazJYWGNxU0Nnd1FEZEpfMlFmeWZvOE1qMEx2Uzh6NHBZXzM5aWZKY1NNLUFobi1MaUEwcWhkRjZjb3RlUGNCTnI3a1VjWTh6d1Q3czlzRFZ4al9JcDA5Zw?oc=5\" target=\"_blank\">Προκήρυξη Διαγωνισμού Επιλογής Σπουδαστών/τριών Ανωτάτων Στρατιωτικών Εκπαιδευτικών Ιδρυμάτων (ΑΣΕΙ) και των Ανωτάτων Σχολών Μονίμων Υπαξιωματικών (ΑΣΜΥ) Ακαδημαϊκού Έτους 2027-2028</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Γενικό Επιτελείο Εθνικής Άμυνας (ΓΕΕΘΑ)</font>",
-   "source": "ΓΕΕΘΑ",
-   "side": "greek_official",
-   "lang": "el",
-   "published": "2026-12-10T06:00:31+00:00",
-   "collected": "2026-12-11T03:33:47.202080+00:00",
-   "keywords_hit": [],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Προκήρυξη Διαγωνισμού Επιλογής Σπουδαστών/τριών Ανωτάτων Στρατιωτικών Εκπαιδευτικών Ιδρυμάτων (ΑΣΕΙ) και των Ανωτάτων Σχολών Μονίμων Υπαξιωματικών (ΑΣΜΥ) Ακαδημαϊκού Έτους 2027-2028 Γενικό Επιτελείο Ε",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "Καθημερινή"
-   ]
-  },
-  {
-   "id": "9f11cccbe9d73a5a",
-   "title": "The small-boats crisis is a national-security emergency",
-   "link": "https://www.spiked-online.com/2026/12/10/the-small-boats-crisis-is-a-national-security-emergency/",
-   "summary_raw": "<p>The post <a href=\"https://www.spiked-online.com/2026/12/10/the-small-boats-crisis-is-a-national-security-emergency/\">The small-boats crisis is a national-security emergency</a> appeared first on <a href=\"https://www.spiked-online.com\">spiked</a>.</p>",
-   "source": "Spiked",
-   "side": "conservative_uk",
-   "lang": "en",
-   "published": "2026-12-10T05:55:35+00:00",
-   "collected": "2026-12-10T09:44:42.924478+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "The post The small-boats crisis is a national-security emergency appeared first on spiked .",
-   "angle": null
-  },
-  {
-   "id": "16282c466d567b00",
-   "title": "Με τον πρόεδρο του Ευρωπαϊκού Λαϊκού Κόμματος στο Συμβούλιο της Ευρώπης συναντήθηκε ο Ευριπίδης Στυλιανίδης - Παρατηρητής της Θράκης",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbmZycENZOHRVcFJ3U1h1YjRVZUMwWkVOanNKeEVYc0E1UHREMnRFWTVyTTJjeXQyLTVxZWpEblZHdkFQbm1KZUVvclJjVFZMWml4SnkyYU0ybWJxbDJ4aTlEa1FVSmJQOWFwRmo0cHExVzUtZVVNdHZMV19KSzN5X3BwTThJMEtyUVRmdThnU3R6M3pJcUFFSGExbEYwY0pjSHNvaHFpc3h3VzJEYTJXb1pjeFJ2Z2NSWU9tNUVNVFVlaXQtcW5mR1EteHc4SUpLeFY1ck10clAtNlRzeEFHVFhDbHo?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbmZycENZOHRVcFJ3U1h1YjRVZUMwWkVOanNKeEVYc0E1UHREMnRFWTVyTTJjeXQyLTVxZWpEblZHdkFQbm1KZUVvclJjVFZMWml4SnkyYU0ybWJxbDJ4aTlEa1FVSmJQOWFwRmo0cHExVzUtZVVNdHZMV19KSzN5X3BwTThJMEtyUVRmdThnU3R6M3pJcUFFSGExbEYwY0pjSHNvaHFpc3h3VzJEYTJXb1pjeFJ2Z2NSWU9tNUVNVFVlaXQtcW5mR1EteHc4SUpLeFY1ck10clAtNlRzeEFHVFhDbHo?oc=5\" target=\"_blank\">Με τον πρόεδρο του Ευρωπαϊκού Λαϊκού Κόμματος στο Συμβούλιο της Ευρώπης συναντήθηκε ο Ευριπίδης Στυλιανίδης</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Παρατηρητής της Θράκης</font>",
-   "source": "Παρατηρητής της Θράκης",
-   "side": "thrace_greek",
-   "lang": "el",
-   "published": "2026-12-10T05:49:00+00:00",
-   "collected": "2026-12-10T09:43:46.013133+00:00",
-   "keywords_hit": [
-    "θράκη"
-   ],
-   "category": "Θράκη",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Με τον πρόεδρο του Ευρωπαϊκού Λαϊκού Κόμματος στο Συμβούλιο της Ευρώπης συναντήθηκε ο Ευριπίδης Στυλιανίδης Παρατηρητής της Θράκης",
-   "angle": null,
-   "corroborated_by": [
-    "Evros News",
-    "Πενταπόσταγμα"
-   ],
-   "locations": [
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "ad3823bd333ecbb6",
-   "title": "Yunan ordusundan Leopard tankı modernizasyonu",
-   "link": "https://www.defenceturk.net/yunan-ordusundan-leopard-tanki-modernizasyonu",
-   "summary_raw": "<p>Yunan ordusunun Leopard 2A4 tanklarının yarı ömür modernizasyon programının 2027&#8217;de başlaması planlanıyor. Defence Review GR&#8217;nin haberine göre Yunan ordusunun Leopard 2A4 tanklarının yarı ömür modernizasyon (MLM) programının 2027&#8217;de başlaması planlanıyor. Habere göre Yunanistan Genelkurmay Başkanlığı, Avusturya modernizasyon paketini (Leopard 2A4NV) esas alarak mevcut filonun sınırlı bir modernizasyonunu tercih etti. Program iki aşamada ilerleyecek. İlk aşama [&#8230;]</p>\n<p>The post <a href=\"https://www.defenceturk.net/yunan-ordusundan-leopard-tanki-modernizasyonu\">Yunan ordusundan Leopard tankı modernizasyonu</a> appeared first on <a href=\"https://www.defenceturk.net\">DefenceTurk</a>.</p>",
-   "source": "DefenceTurk",
-   "side": "turkish_defense",
-   "lang": "tr",
-   "published": "2026-12-10T05:15:42+00:00",
-   "collected": "2026-12-10T09:44:08.330060+00:00",
-   "keywords_hit": [
-    "yunanistan",
-    "yunan"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Yunan ordusunun Leopard 2A4 tanklarının yarı ömür modernizasyon programının 2027’de başlaması planlanıyor. Defence Review GR’nin haberine göre Yunan ordusunun Leopard 2A4 tanklarının yarı ömür moderni",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    }
-   ]
-  },
-  {
-   "id": "2819f2ec93651882",
-   "title": "Zelensky’s Nuclear Request Makes the World a More Dangerous Place - The American Conservative",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGpBOExaSjBBVlQ4UDM2Z2FLSkZmdm9uT3MwbGRla2Q4TEd6bGYtemlSdVRQYjVfMTFFaWp6eEtKMjBIWFpnakZpOXU0WWhhUU0wWUtYRF9xaWFOZzVXX1R0anRvQXZRdGZ1dURGcE01UHlsZENVZnVUMy1CVE11T3g5UmY1QmJkTC1PY2tFQXQ0TllOdmw2c1lCQUU0OHIyR0pLUEtiLWY?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRGpBOExaSjBBVlQ4UDM2Z2FLSkZmdm9uT3MwbGRla2Q4TEd6bGYtemlSdVRQYjVfMTFFaWp6eEtKMjBIWFpnakZpOXU0WWhhUU0wWUtYRF9xaWFOZzVXX1R0anRvQXZRdGZ1dURGcE01UHlsZENVZnVUMy1CVE11T3g5UmY1QmJkTC1PY2tFQXQ0TllOdmw2c1lCQUU0OHIyR0pLUEtiLWY?oc=5\" target=\"_blank\">Zelensky’s Nuclear Request Makes the World a More Dangerous Place</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The American Conservative</font>",
-   "source": "The American Conservative",
-   "side": "conservative_class",
-   "lang": "en",
-   "published": "2026-12-10T05:05:00+00:00",
-   "collected": "2026-12-11T03:34:39.196400+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Zelensky’s Nuclear Request Makes the World a More Dangerous Place The American Conservative",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart",
-    "Brussels Signal",
-    "Daily Signal",
-    "UnHerd"
-   ]
-  },
-  {
-   "id": "e1920717c6b43ae3",
-   "title": "‘Dolls’ heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
-   "link": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
-   "summary_raw": "<p>Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the ocean</p><p>Walking vast stretches of Portugal’s coastline, Andreas Noe would sometimes go hours without seeing another person. He occasionally encountered the bodies of stranded whales and dolphins, but mostly it was the seemingly endless plastic water bottles that caught his eye.</p><p>Known as <a href=\"https://explore.thetrashtraveler.org/\">the Trash Traveller</a>, the 38-year-old began a seven-year odyssey walking and cycling along Portugal’s coastline by working with communities to clear up the rubbish washing up on beaches. But one day he had an encounter that shifted his focus to a broader mission: what needs to change to protect the ocean in the first place?</p> <a href=\"https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller\">Continue reading...</a>",
-   "source": "Guardian Environment",
-   "side": "green_intl",
-   "lang": "en",
-   "published": "2026-12-10T05:00:18+00:00",
-   "collected": "2026-12-16T01:17:02.144983+00:00",
-   "keywords_hit": [],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Andreas Noe, AKA the Trash Traveller, hopes his epic mission will send a message to the world about protecting the ocean Walking vast stretches of Portugal’s coastline, Andreas Noe would sometimes go ",
-   "angle": null,
-   "corroborated_by": [
-    "Electrive (EU ηλεκτροκίνηση)"
-   ]
-  },
-  {
-   "id": "aaab6d0a179f31df",
-   "title": "Sheehy: Mistake with Iran Was 'Calling a Truce When We Were Five Yards From' Win",
-   "link": "https://www.breitbart.com/clips/2026/12/09/sheehy-mistake-with-iran-was-calling-a-truce-when-we-were-five-yards-from-win/",
-   "summary_raw": "<p>During an interview aired on Wednesday&#8217;s broadcast of Newsmax TV&#8217;s &#8220;Carl Higbie Frontline,&#8221; Sen. Tim Sheehy (R-MT) stated that the mistake with Iran &#8220;was calling a truce when we were five yards from finishing them off, when we had our</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2026/12/09/sheehy-mistake-with-iran-was-calling-a-truce-when-we-were-five-yards-from-win/\" rel=\"nofollow\">Sheehy: Mistake with Iran Was &#8216;Calling a Truce When We Were Five Yards From&#8217; Win</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-10T04:58:17+00:00",
-   "collected": "2026-12-11T03:34:17.112153+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "During an interview aired on Wednesday’s broadcast of Newsmax TV’s “Carl Higbie Frontline,” Sen. Tim Sheehy (R-MT) stated that the mistake with Iran “was calling a truce when we were five yards from f",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "73a01602857a3fa3",
-   "title": "Νερό και οικοσυστήματα: Μεγάλο έλλειμμα διακυβέρνησης και ευθύνης - ecopress",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50TTVtMmtEdkU2X1RuakRZV0hzTndNZUtsVkxoN3FLU1JSX1dBOWZPV0JkZ1hnRmtZU0VMaWJjR1ZRWUZ3T0VIcVB5amZEZFBWa0tUNld5V0MxQ2Y5WkU0dG0wRzlSSmdn?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE50TTVtMmtEdkU2X1RuakRZV0hzTndNZUtsVkxoN3FLU1JSX1dBOWZPV0JkZ1hnRmtZU0VMaWJjR1ZRWUZ3T0VIcVB5amZEZFBWa0tUNld5V0MxQ2Y5WkU0dG0wRzlSSmdn?oc=5\" target=\"_blank\">Νερό και οικοσυστήματα: Μεγάλο έλλειμμα διακυβέρνησης και ευθύνης</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ecopress</font>",
-   "source": "Ecopress",
-   "side": "green_greek",
-   "lang": "el",
-   "published": "2026-12-10T04:29:29+00:00",
-   "collected": "2026-12-14T07:59:21.584976+00:00",
-   "keywords_hit": [],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Νερό και οικοσυστήματα: Μεγάλο έλλειμμα διακυβέρνησης και ευθύνης ecopress",
-   "angle": null
-  },
-  {
-   "id": "2aed08d3cb2e226e",
-   "title": "Israel To Rebuild European Ties and Challenge Erdogan",
-   "link": "https://greekcitytimes.com/2026/12/10/israel-to-rebuild-european-ties-and-challenge-erdogan/",
-   "summary_raw": "<p><img alt=\"Israel To Rebuild European Ties and Challenge Erdogan\" class=\"attachment-full size-full wp-post-image\" height=\"813\" src=\"https://greekcitytimes.com/wp-content/uploads/2026/12/israel.webp\" style=\"float: right; margin: 0 0 10px 10px;\" width=\"1200\" />Shay Gal urges Israel's incoming government to rebuild European ties, support Ukraine and challenge Turkey's policies towards Greece and Cyprus.</p>\n<p>The post <a href=\"https://greekcitytimes.com/2026/12/10/israel-to-rebuild-european-ties-and-challenge-erdogan/\">Israel To Rebuild European Ties and Challenge Erdogan</a> appeared first on <a href=\"https://greekcitytimes.com\">Greek City Times</a>.</p>",
-   "source": "Greek City Times",
-   "side": "greek_diaspora",
-   "lang": "en",
-   "published": "2026-12-10T03:52:25+00:00",
-   "collected": "2026-12-10T09:44:04.226441+00:00",
-   "keywords_hit": [
-    "erdogan"
-   ],
-   "category": "Διπλωματία",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Shay Gal urges Israel's incoming government to rebuild European ties, support Ukraine and challenge Turkey's policies towards Greece and Cyprus. The post Israel To Rebuild European Ties and Challenge ",
-   "angle": null,
-   "corroborated_by": [
-    "Anadolu Agency (EN)",
-    "OSINT613"
-   ],
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    },
-    {
-     "name": "Κύπρος",
-     "lat": 34.9,
-     "lon": 33.2
-    }
-   ]
-  },
-  {
-   "id": "8231b953ae94ad3c",
-   "title": "Exclusive–Bessent Offers Stat-Filled Breakdown Detailing Energy Price Recovery Americans Can Expect",
-   "link": "https://www.breitbart.com/politics/2026/12/09/exclusive-bessent-offers-stat-filled-breakdown-detailing-energy-price-recovery-americans-can-expect/",
-   "summary_raw": "<p>WASHINGTON—Treasury Secretary Scott Bessent sat down with Breitbart News for an exclusive on-camera interview on Wednesday, in which an array of topics was discussed, including falling energy prices.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/12/09/exclusive-bessent-offers-stat-filled-breakdown-detailing-energy-price-recovery-americans-can-expect/\" rel=\"nofollow\">Exclusive–Bessent Offers Stat-Filled Breakdown Detailing Energy Price Recovery Americans Can Expect</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-10T03:39:29+00:00",
-   "collected": "2026-12-10T09:44:43.314751+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "WASHINGTON—Treasury Secretary Scott Bessent sat down with Breitbart News for an exclusive on-camera interview on Wednesday, in which an array of topics was discussed, including falling energy prices. ",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "b1e26881de2209da",
-   "title": "Protector: Έρχονται στην Ελλάδα τα τρία νέα περιπολικά του Πολεμικού Ναυτικού – Από τη Σαλαμίνα στο Ανατολικό Αιγαίο",
-   "link": "https://www.onalert.gr/enoples-dynameis/gen/protector-erxontai-stin-ellada-ta-tria-nea-peripolika-tou-polemikou-naytikou-apo-ti-salamina-sto-anatoliko-aigaio/839055/",
-   "summary_raw": "Μετά τα Island, τα αμερικανικά Marine Protector κλείνουν τον κύκλο των περιπολικών μισού αιώνα - Τι εργασίες θα γίνουν στα Ναυπηγεία Σαλαμίνας",
-   "source": "OnAlert",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-12-10T03:07:00+00:00",
-   "collected": "2026-12-10T09:43:44.951301+00:00",
-   "keywords_hit": [
-    "αιγαίο"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Μετά τα Island, τα αμερικανικά Marine Protector κλείνουν τον κύκλο των περιπολικών μισού αιώνα - Τι εργασίες θα γίνουν στα Ναυπηγεία Σαλαμίνας",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    },
-    {
-     "name": "Αιγαίο",
-     "lat": 39.0,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "4faf474550d99865",
-   "title": "ECB staff challenge Lagarde over Davos job and memoir plugs",
-   "link": "https://brusselssignal.eu/2026/12/ecb-staff-challenge-lagarde-over-davos-job-and-memoir-plugs/",
-   "summary_raw": "The outgoing European Central Bank President faces fresh ethics questions from her own employees as she prepares to swap Frankfurt for the World Economic Forum.\n<p><a href=\"https://brusselssignal.eu/2026/12/ecb-staff-challenge-lagarde-over-davos-job-and-memoir-plugs/\" rel=\"nofollow\">Source</a></p>",
-   "source": "Brussels Signal",
-   "side": "conservative_eu",
-   "lang": "en",
-   "published": "2026-12-10T03:00:52+00:00",
-   "collected": "2026-12-11T03:34:14.581031+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "The outgoing European Central Bank President faces fresh ethics questions from her own employees as she prepares to swap Frankfurt for the World Economic Forum. Source",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart",
-    "Daily Signal",
-    "The American Conservative"
-   ]
-  },
-  {
-   "id": "405bbbbadcb98ec3",
-   "title": "The world just got its first taste of life at 2C of warming",
-   "link": "https://grist.org/extreme-weather/world-climate-2c-warming-el-nino-november/",
-   "summary_raw": "",
-   "source": "Grist",
-   "side": "green_intl",
-   "lang": "en",
-   "published": "2026-12-10T03:00:00+00:00",
-   "collected": "2026-12-12T11:12:20.724418+00:00",
-   "keywords_hit": [],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "",
-   "angle": null
-  },
-  {
-   "id": "48049d2535cd6fd1",
-   "title": "Trump Rejects Democrats’ Calls to End Iran Conflict: ‘We’re in the Process of Winning’",
-   "link": "https://www.breitbart.com/politics/2026/12/09/trump-rejects-democrats-calls-end-iran-conflict-winning/",
-   "summary_raw": "<p>President Donald Trump rejected Democrats’ calls to withdraw American troops and end the campaign against Iran Wednesday evening, declaring that the United States is on the path to victory and vowing that the Islamic Republic will never acquire a nuclear weapon.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/12/09/trump-rejects-democrats-calls-end-iran-conflict-winning/\" rel=\"nofollow\">Trump Rejects Democrats’ Calls to End Iran Conflict: ‘We’re in the Process of Winning’</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-10T02:49:53+00:00",
-   "collected": "2026-12-11T03:34:17.111510+00:00",
-   "keywords_hit": [
-    "nuclear",
-    "trump"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "President Donald Trump rejected Democrats’ calls to withdraw American troops and end the campaign against Iran Wednesday evening, declaring that the United States is on the path to victory and vowing ",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal",
-    "Foundation for Defense of Democracies",
-    "The American Conservative"
-   ]
-  },
-  {
-   "id": "848b3b5e0c3ff64d",
-   "title": "Οικισμοί: ποιές ιδιοκτησίες και πως κινδυνεύουν να χάσουν την οικοδομησιμότητά τους - ecopress",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15b0tlQ2lWbkJtZHNxdXNrS3BNRFdWNUppZjZJdmprWGdGcFVXQXhveUNFbHZLUVoxdnFMSG94R0l4TzZURGstTGR0dFQ0TEJHVDBJYWlVakJ0RkVpSExuV09fVlM0V3YtWVE?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE15b0tlQ2lWbkJtZHNxdXNrS3BNRFdWNUppZjZJdmprWGdGcFVXQXhveUNFbHZLUVoxdnFMSG94R0l4TzZURGstTGR0dFQ0TEJHVDBJYWlVakJ0RkVpSExuV09fVlM0V3YtWVE?oc=5\" target=\"_blank\">Οικισμοί: ποιές ιδιοκτησίες και πως κινδυνεύουν να χάσουν την οικοδομησιμότητά τους</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ecopress</font>",
-   "source": "Ecopress",
-   "side": "green_greek",
-   "lang": "el",
-   "published": "2026-12-10T02:34:11+00:00",
-   "collected": "2026-12-10T09:44:16.602496+00:00",
-   "keywords_hit": [],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Οικισμοί: ποιές ιδιοκτησίες και πως κινδυνεύουν να χάσουν την οικοδομησιμότητά τους ecopress",
-   "angle": null
   }
  ]
 }
