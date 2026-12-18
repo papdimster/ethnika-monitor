@@ -1,7 +1,124 @@
 {
- "updated": "2026-12-17T21:19:53.879920+00:00",
- "count": 1072,
+ "updated": "2026-12-18T00:46:37.730832+00:00",
+ "count": 1060,
  "items": [
+  {
+   "id": "87d5e0379809f452",
+   "title": "How France lost its soul",
+   "link": "https://unherd.com/2026/12/how-france-lost-its-soul/?edition=us",
+   "summary_raw": "Extremists will decide the Republic’s fate",
+   "source": "UnHerd",
+   "side": "conservative_uk",
+   "lang": "en",
+   "published": "2026-12-18T00:02:13+00:00",
+   "collected": "2026-12-18T00:45:10.617470+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Extremists will decide the Republic’s fate",
+   "angle": null
+  },
+  {
+   "id": "c42f9e1b1cb61b63",
+   "title": "Christopher Rodriguez needed a dad",
+   "link": "https://unherd.com/2026/12/christopher-rodriguez-needed-a-dad/?edition=us",
+   "summary_raw": "Fatherlessness is the common denominator in youth crime",
+   "source": "UnHerd",
+   "side": "conservative_uk",
+   "lang": "en",
+   "published": "2026-12-18T00:00:36+00:00",
+   "collected": "2026-12-18T00:45:10.617569+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Fatherlessness is the common denominator in youth crime",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
+   ]
+  },
+  {
+   "id": "22665e2cdfa92970",
+   "title": "New climate fund approves first tranche of $84m for five countries",
+   "link": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+   "summary_raw": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+   "source": "Al Jazeera English",
+   "side": "international",
+   "lang": "en",
+   "published": "2026-12-17T23:59:52+00:00",
+   "collected": "2026-12-18T00:44:22.948363+00:00",
+   "keywords_hit": [
+    "climate"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+   "angle": null
+  },
+  {
+   "id": "74dbdc268eba7c65",
+   "title": "British ‘Trauma Courts’ Are a Miscarriage of Justice",
+   "link": "https://www.dailysignal.com/2026/12/17/british-trauma-courts-are-a-miscarriage-of-justice/",
+   "summary_raw": "Summary One of the hallmarks of classical liberalism is a belief in the equality of man before the law. As Enlightenment thinker Cesare Beccaria argued, “punishments are to be estimated, not by the sensibility of the criminal, but by the injury done to society.” Lamentably, the Western nations that inherited the intellectual traditions of thinkers...",
+   "source": "Daily Signal",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-17T23:25:00+00:00",
+   "collected": "2026-12-18T00:45:11.423308+00:00",
+   "keywords_hit": [
+    "tradition",
+    "classical liberalism"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Summary One of the hallmarks of classical liberalism is a belief in the equality of man before the law. As Enlightenment thinker Cesare Beccaria argued, “punishments are to be estimated, not by the se",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
+   ]
+  },
+  {
+   "id": "869750908e3d7504",
+   "title": "Open Source Intel The U.S. Air Force successfully blast tested a 3D printed concrete bunker that can shelter 12 troops from drone and missile attacks.  5 days to build.  https://x.…",
+   "link": "https://t.me/OSINTLive/603747",
+   "summary_raw": "Open Source Intel The U.S. Air Force successfully blast tested a 3D printed concrete bunker that can shelter 12 troops from drone and missile attacks.  5 days to build.  https://x.com/FaytuksNetwork/status/2133696203351044367/video/1 tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2026-12-17T22:59:27+00:00",
+   "collected": "2026-12-18T00:45:48.838848+00:00",
+   "keywords_hit": [
+    "crete"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Open Source Intel The U.S. Air Force successfully blast tested a 3D printed concrete bunker that can shelter 12 troops from drone and missile attacks. 5 days to build. https://x.com/FaytuksNetwork/sta",
+   "angle": null
+  },
+  {
+   "id": "90e644c3fc301ed3",
+   "title": "Migrant death rate in Central Mediterranean highest since 2021, NGOs warn",
+   "link": "https://www.aa.com.tr/en/world/migrant-death-rate-in-central-mediterranean-highest-since-2021-ngos-warn/4163263",
+   "summary_raw": "Organizations cite delayed rescues, violent interceptions and increasing restrictions on civilian search-and-rescue operations as key factors",
+   "source": "Anadolu Agency (EN)",
+   "side": "turkish_state",
+   "lang": "en",
+   "published": "2026-12-17T21:30:33+00:00",
+   "collected": "2026-12-18T00:43:59.004860+00:00",
+   "keywords_hit": [
+    "migrant"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Organizations cite delayed rescues, violent interceptions and increasing restrictions on civilian search-and-rescue operations as key factors",
+   "angle": null
+  },
   {
    "id": "66ffce490a70fdce",
    "title": "Yeryüzü Avukatları Derneği, Yunanistan’ın Batı Trakya Türk Azınlığı'na yönelik hak ihlallerine ilişkin raporunu açıkladı",
@@ -57,6 +174,45 @@
      "lon": 22.0
     }
    ]
+  },
+  {
+   "id": "4bc1e5435df23480",
+   "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+   "link": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+   "summary_raw": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+   "source": "Al Jazeera English",
+   "side": "international",
+   "lang": "en",
+   "published": "2026-12-17T21:18:33+00:00",
+   "collected": "2026-12-18T00:44:22.948867+00:00",
+   "keywords_hit": [
+    "deportation"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
+   "angle": null
+  },
+  {
+   "id": "ce13823097042d39",
+   "title": "EXCLUSIVE: Big 3 Credit Rating Agencies in the Hot Seat Over Climate, ESG",
+   "link": "https://www.dailysignal.com/2026/12/17/exclusive-big-three-credit-rating-agencies-in-the-hot-seat-over-climate-esg/",
+   "summary_raw": "Summary FIRST ON THE DAILY SIGNAL—Top credit rating agencies face an investigation into potential unfair trade practices and undisclosed conflicts of interest related to their climate commitments. Austin Knudsen, Montana&#8217;s Republican attorney general, sent civil investigative demands to Fitch Ratings, Moody&#8217;s Ratings, and S&#38;P Global Ratings Wednesday, citing potential violations of state and federal law...",
+   "source": "Daily Signal",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-17T21:07:11+00:00",
+   "collected": "2026-12-18T00:45:11.425495+00:00",
+   "keywords_hit": [
+    "climate",
+    "esg"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Summary FIRST ON THE DAILY SIGNAL—Top credit rating agencies face an investigation into potential unfair trade practices and undisclosed conflicts of interest related to their climate commitments. Aus",
+   "angle": null
   },
   {
    "id": "234020fca1690992",
@@ -387,6 +543,28 @@
    ]
   },
   {
+   "id": "638c38277adb7212",
+   "title": "Britain's Prime Minister Has Never Won a General Election, But That Isn't Stopping Him Trying to Abolish The 700-Year-Old House of Lords",
+   "link": "https://www.breitbart.com/europe/2026/12/17/no-mandate-isnt-stopping-burnham-from-abolishing-half-of-parliament/",
+   "summary_raw": "<p>A constitutional \"wrecking ball\" has triggered a rare intervention from the King and threatens unintended yet foreseeable consequences.</p>\n<p>The post <a href=\"https://www.breitbart.com/europe/2026/12/17/no-mandate-isnt-stopping-burnham-from-abolishing-half-of-parliament/\" rel=\"nofollow\">Britain&#8217;s Prime Minister Has Never Won a General Election, But That Isn&#8217;t Stopping Him Trying to Abolish The 700-Year-Old House of Lords</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-17T18:38:28+00:00",
+   "collected": "2026-12-18T00:45:11.273638+00:00",
+   "keywords_hit": [
+    "constitutional"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "A constitutional \"wrecking ball\" has triggered a rare intervention from the King and threatens unintended yet foreseeable consequences. The post Britain’s Prime Minister Has Never Won a General Electi",
+   "angle": null,
+   "corroborated_by": [
+    "Spiked"
+   ]
+  },
+  {
    "id": "92cec7d2ce25b61c",
    "title": "US Senate approves tighter ban on cars from China",
    "link": "https://www.electrive.com/2026/12/17/us-senate-approves-tighter-ban-on-cars-from-china/",
@@ -489,6 +667,28 @@
    "turkish_narrative": false,
    "summary_el": "Defence Minister Nikos Dendias says he is negotiating with the Finance Ministry on how to share about €100 million in savings among Armed Forces families. The post Dendias Signals €100 Million Bonus P",
    "angle": null
+  },
+  {
+   "id": "6f020f0207c3173d",
+   "title": "Lutnick Says Alleged Chinese Spy Indictment Coming",
+   "link": "https://www.dailysignal.com/2026/12/17/lutnick-says-alleged-chinese-spy-indictment-coming/",
+   "summary_raw": "Summary Commerce Secretary Howard Lutnick said he expects that former Megaspeed executive Alice Huang will be indicted “very soon” for her alleged role in diverting advanced technology to China.&#160; Lutnick appeared before the Senate Banking Committee Thursday to answer questions about how his department handled export controls on advanced artificial intelligence chips.&#160;&#160; “I expect Alice...",
+   "source": "Daily Signal",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-17T18:05:10+00:00",
+   "collected": "2026-12-18T00:45:11.426307+00:00",
+   "keywords_hit": [
+    "vance"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Summary Commerce Secretary Howard Lutnick said he expects that former Megaspeed executive Alice Huang will be indicted “very soon” for her alleged role in diverting advanced technology to China. Lutni",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
+   ]
   },
   {
    "id": "8c78059174fe6c95",
@@ -614,6 +814,26 @@
     "iefimerida",
     "ΕΡΤ News",
     "Χρόνος (Κομοτηνή)"
+   ]
+  },
+  {
+   "id": "ba97f10b6da48af3",
+   "title": "You Can’t Subsidize Your Way to Affordability",
+   "link": "https://www.dailysignal.com/2026/12/17/subsidies-wont-solve-affordability/",
+   "summary_raw": "Summary For young Americans, homeownership is increasingly becoming a milestone of middle age rather than early adulthood. This past year, the median age of a first-time home buyer hit an all-time high of 40 years old, seven years older than in 2021. First-time buyers now account for only 21% of the housing market, the lowest...",
+   "source": "Daily Signal",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-17T17:20:47+00:00",
+   "collected": "2026-12-18T00:45:11.426544+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Summary For young Americans, homeownership is increasingly becoming a milestone of middle age rather than early adulthood. This past year, the median age of a first-time home buyer hit an all-time hig",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
    ]
   },
   {
@@ -1113,6 +1333,26 @@
    "corroborated_by": [
     "Daily Signal",
     "Institute for Family Studies"
+   ]
+  },
+  {
+   "id": "97eca69bd0bb7c52",
+   "title": "Buy or wait? What an energy crisis means for car markets - IEA - International Energy Agency",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVDJSMUsxUlNOaEdORGMtTXlWRWVVN2xjdGdYQ2hFT2pjQWMzdTkxaWRNX3ZGNG5FcjJMLTEwX0YwRXVKVjZvZVRHN0Nad3I2a1FtaUFVLWQwaUVxVmlHQjYzamU3WU9WYjJ6U1d5NXIwbFkwYVVKdE16Z2ViNWZvbEVfd1htTHA4Mnh3Sl84b2RPZw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQVDJSMUsxUlNOaEdORGMtTXlWRWVVN2xjdGdYQ2hFT2pjQWMzdTkxaWRNX3ZGNG5FcjJMLTEwX0YwRXVKVjZvZVRHN0Nad3I2a1FtaUFVLWQwaUVxVmlHQjYzamU3WU9WYjJ6U1d5NXIwbFkwYVVKdE16Z2ViNWZvbEVfd1htTHA4Mnh3Sl84b2RPZw?oc=5\" target=\"_blank\">Buy or wait? What an energy crisis means for car markets</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IEA - International Energy Agency</font>",
+   "source": "IEA",
+   "side": "green_org",
+   "lang": "en",
+   "published": "2026-12-17T15:05:12+00:00",
+   "collected": "2026-12-18T00:44:29.746816+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Buy or wait? What an energy crisis means for car markets IEA - International Energy Agency",
+   "angle": null,
+   "corroborated_by": [
+    "European Environment Agency"
    ]
   },
   {
@@ -2057,6 +2297,27 @@
    "corroborated_by": [
     "Breitbart"
    ]
+  },
+  {
+   "id": "7c7566a73daadf91",
+   "title": "155 Somali Migrants Return Home from Libya",
+   "link": "https://libyareview.com/70433/155-somali-migrants-return-home-from-libya/",
+   "summary_raw": "<p>Somalia has repatriated 155 citizens stranded in Libya, as part of ongoing efforts to assist vulnerable migrants and support their reintegration into society. Somalia’s National Commission for Refugees and Internally Displaced Persons (NCRI) announced on Wednesday that the returnees had been brought home in an operation coordinated by the Somali government, with support from the [&#8230;]</p>\n<p>The post <a href=\"https://libyareview.com/70433/155-somali-migrants-return-home-from-libya/\">155 Somali Migrants Return Home from Libya</a> appeared first on <a href=\"https://libyareview.com\">LibyaReview</a>.</p>",
+   "source": "Libya Review",
+   "side": "north_africa",
+   "lang": "en",
+   "published": "2026-12-17T11:55:48+00:00",
+   "collected": "2026-12-18T00:44:15.862153+00:00",
+   "keywords_hit": [
+    "migrant",
+    "libya",
+    "refugee"
+   ],
+   "category": "Μεταναστευτικό",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Somalia has repatriated 155 citizens stranded in Libya, as part of ongoing efforts to assist vulnerable migrants and support their reintegration into society. Somalia’s National Commission for Refugee",
+   "angle": null
   },
   {
    "id": "612e380f87417533",
@@ -3527,6 +3788,26 @@
    "turkish_narrative": false,
    "summary_el": "Democrats refused to back the annual defence package without limits on President Donald Trump's war against Iran, while 15 Republicans also voted against it. Source",
    "angle": null
+  },
+  {
+   "id": "2e76fcc45bfec129",
+   "title": "CNN's Miller: Federal Charges of Subway Crime an 'Indictment of New York City's Criminal Justice System'",
+   "link": "https://www.breitbart.com/clips/2026/12/16/cnns-miller-federal-charges-of-subway-crime-indictment-of-new-york-citys-criminal-justice-system/",
+   "summary_raw": "<p>On Wednesday&#8217;s broadcast of &#8220;CNN News Central,&#8221; CNN Chief Law Enforcement and Intelligence Analyst John Miller said that the federal government bringing charges against two individuals over alleged attacks in the New York City subway is &#8220;an indictment of New</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2026/12/16/cnns-miller-federal-charges-of-subway-crime-indictment-of-new-york-citys-criminal-justice-system/\" rel=\"nofollow\">CNN&#8217;s Miller: Federal Charges of Subway Crime an &#8216;Indictment of New York City&#8217;s Criminal Justice System&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2026-12-17T04:48:38+00:00",
+   "collected": "2026-12-18T00:45:11.281931+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "On Wednesday’s broadcast of “CNN News Central,” CNN Chief Law Enforcement and Intelligence Analyst John Miller said that the federal government bringing charges against two individuals over alleged at",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
   },
   {
    "id": "41c00fbdd7598620",
@@ -24444,575 +24725,6 @@
    "corroborated_by": [
     "Anadolu Agency (EN)",
     "in-cyprus (Philenews)"
-   ]
-  },
-  {
-   "id": "c735d7b87bf0d983",
-   "title": "Trump Calls New Israeli PM Eisenkot, Seeks Early Meeting Amid Iran Threat",
-   "link": "https://www.breitbart.com/politics/2026/12/10/trump-calls-new-israeli-pm-eisenkot-seeks-early-meeting-amid-iran-threat/",
-   "summary_raw": "<p>President Donald Trump called newly sworn-in Israeli Prime Minister Gadi Eisenkot Thursday to congratulate him on taking office, amid reports that the president is seeking an early meeting with Israel’s new leader as concerns mount over emerging threats from Iran.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/12/10/trump-calls-new-israeli-pm-eisenkot-seeks-early-meeting-amid-iran-threat/\" rel=\"nofollow\">Trump Calls New Israeli PM Eisenkot, Seeks Early Meeting Amid Iran Threat</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-11T00:28:19+00:00",
-   "collected": "2026-12-13T17:54:06.384100+00:00",
-   "keywords_hit": [
-    "trump"
-   ],
-   "category": "Διπλωματία",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "President Donald Trump called newly sworn-in Israeli Prime Minister Gadi Eisenkot Thursday to congratulate him on taking office, amid reports that the president is seeking an early meeting with Israel",
-   "angle": null,
-   "corroborated_by": [
-    "Telegram @OSINTLive"
-   ]
-  },
-  {
-   "id": "c23c00eb3741a2d8",
-   "title": "Can this Oxford-educated Spaniard save Europe?",
-   "link": "https://unherd.com/2026/12/can-this-oxford-educated-spaniard-save-europe/?edition=us",
-   "summary_raw": "Cayetana Álvarez de Toledo wants to reverse Brexit",
-   "source": "UnHerd",
-   "side": "conservative_uk",
-   "lang": "en",
-   "published": "2026-12-11T00:02:02+00:00",
-   "collected": "2026-12-11T03:34:16.220825+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Cayetana Álvarez de Toledo wants to reverse Brexit",
-   "angle": null,
-   "corroborated_by": [
-    "Brussels Signal"
-   ]
-  },
-  {
-   "id": "0a9e77989ab7adc7",
-   "title": "Mamdani’s righteous war on Amazon tyranny",
-   "link": "https://unherd.com/2026/12/mamdanis-righteous-war-on-amazon-tyranny/?edition=us",
-   "summary_raw": "The mega-retailer can’t have it both ways on gig work",
-   "source": "UnHerd",
-   "side": "conservative_uk",
-   "lang": "en",
-   "published": "2026-12-11T00:01:09+00:00",
-   "collected": "2026-12-12T11:12:35.404685+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "The mega-retailer can’t have it both ways on gig work",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart"
-   ]
-  },
-  {
-   "id": "cbf5ebe9de71f716",
-   "title": "F-16 Loss May Have Involved Radar Lock By Another U.S. Fighter",
-   "link": "https://www.twz.com/air/f-16-loss-over-may-have-involved-radar-lock-by-another-us-fighter",
-   "summary_raw": "<p>Operating amid Iranian missile and drone threats, electronic warfare, and highly congested skies comes with many risks.</p>\n<p>The post <a href=\"https://www.twz.com/air/f-16-loss-over-may-have-involved-radar-lock-by-another-us-fighter\">F-16 Loss May Have Involved Radar Lock By Another U.S. Fighter</a> appeared first on <a href=\"https://www.twz.com\">TWZ</a>.</p>",
-   "source": "The War Zone",
-   "side": "defense_intl",
-   "lang": "en",
-   "published": "2026-12-10T23:48:32+00:00",
-   "collected": "2026-12-11T03:33:40.552034+00:00",
-   "keywords_hit": [
-    "f-16"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Operating amid Iranian missile and drone threats, electronic warfare, and highly congested skies comes with many risks. The post F-16 Loss May Have Involved Radar Lock By Another U.S. Fighter appeared",
-   "angle": null,
-   "corroborated_by": [
-    "Breaking Defense"
-   ]
-  },
-  {
-   "id": "f69efc3555d5875a",
-   "title": "Dallas City Council Approves Christmas Display Restrictions Despite Religious Liberty Concerns",
-   "link": "https://www.dailysignal.com/2026/12/10/dallas-christmas-display-ordinance-religious-liberty/",
-   "summary_raw": "On Wednesday, the Dallas City Council voted to approve an ordinance&#160;amending the city&#8217;s definition of a special event&#160;to include certain temporary outdoor displays that require emergency traffic regulations. The ordinance amends Chapter 42A&#160;of the Dallas City Code&#160;to include &#8220;temporary outdoor displays or exhibitions with a special&#160;condition that requires an emergency traffic regulation in accordance with...",
-   "source": "Daily Signal",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-10T23:40:00+00:00",
-   "collected": "2026-12-11T03:34:17.252342+00:00",
-   "keywords_hit": [
-    "religious liberty"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "On Wednesday, the Dallas City Council voted to approve an ordinance amending the city’s definition of a special event to include certain temporary outdoor displays that require emergency traffic regul",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart"
-   ]
-  },
-  {
-   "id": "4b757f871d00cf84",
-   "title": "Netanyahu:  There is one country, whose name I will not mention, that has nuclear weapons, but its regime is not Islamist. It is a military regime.  Do you know which one? Never mi…",
-   "link": "https://t.me/ClashReport/109887",
-   "summary_raw": "Netanyahu:  There is one country, whose name I will not mention, that has nuclear weapons, but its regime is not Islamist. It is a military regime.  Do you know which one? Never mind. You can check afterward.  In Iran, it is the opposite. There is an Islamist regime that does not have nuclear weapons, but it is developing them now.",
-   "source": "Telegram @clashreport",
-   "side": "telegram_osint",
-   "lang": "en",
-   "published": "2026-12-10T23:21:51+00:00",
-   "collected": "2026-12-11T03:34:52.482221+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Διπλωματία",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Netanyahu: There is one country, whose name I will not mention, that has nuclear weapons, but its regime is not Islamist. It is a military regime. Do you know which one? Never mind. You can check afte",
-   "angle": null,
-   "corroborated_by": [
-    "in-cyprus (Philenews)"
-   ]
-  },
-  {
-   "id": "85acf6ec8652098b",
-   "title": "VIDEO: Leftist Jewish Twist of Maccabee History Doesn’t Spoil White House Hanukkah Celebration",
-   "link": "https://www.dailysignal.com/2026/12/10/leftist-jewish-twist-maccabee-history-white-house-hanukkah/",
-   "summary_raw": "Summary Leave it to the Left to devolve from calling President Donald Trump a Nazi to placing Hanukkah on the chopping block as the latest holiday that apparently needs to be canceled.   But then again, the party of “punching Nazis” tried convincing Americans to vote for a candidate with a Nazi tattoo, after spending the...",
-   "source": "Daily Signal",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-10T23:20:00+00:00",
-   "collected": "2026-12-11T03:34:17.252603+00:00",
-   "keywords_hit": [
-    "trump"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Summary Leave it to the Left to devolve from calling President Donald Trump a Nazi to placing Hanukkah on the chopping block as the latest holiday that apparently needs to be canceled. But then again,",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart",
-    "Foundation for Defense of Democracies"
-   ]
-  },
-  {
-   "id": "fab7095795fdeeb1",
-   "title": "Future of U.N. Hangs in Balance as Secretary-General Candidates Fail to Convince Countries",
-   "link": "https://www.breitbart.com/politics/2026/12/10/future-u-n-hangs-balance-as-secretary-general-candidates-fail-to-convince-countries/",
-   "summary_raw": "<p>The U.N. Security Council is expected to hold a record eleventh straw poll to replace outgoing U.N. Secretary-General Antonio Guterres.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2026/12/10/future-u-n-hangs-balance-as-secretary-general-candidates-fail-to-convince-countries/\" rel=\"nofollow\">Future of U.N. Hangs in Balance as Secretary-General Candidates Fail to Convince Countries</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-10T23:06:04+00:00",
-   "collected": "2026-12-11T03:34:17.105169+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "The U.N. Security Council is expected to hold a record eleventh straw poll to replace outgoing U.N. Secretary-General Antonio Guterres. The post Future of U.N. Hangs in Balance as Secretary-General Ca",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "7916deb86f9a9f84",
-   "title": "ΥΠΕΝ: συμμαχία πέντε χωρών για ευρωπαϊκή απάντηση στην ενεργειακή κρίση - ecopress",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5YOWlSd1hNSl93dkVMZUlYWmJ0LU9EdXBIaFd4Y3R2YW1pVGJCM1M3WEZOOU5aRW4zaWdXR3h2VHhQSlFSMGUzSzVQRXVRVkNnYkt4V0pFWlhJSzkyTDlnbjNpTWZRQW1PaFcwcg?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5YOWlSd1hNSl93dkVMZUlYWmJ0LU9EdXBIaFd4Y3R2YW1pVGJCM1M3WEZOOU5aRW4zaWdXR3h2VHhQSlFSMGUzSzVQRXVRVkNnYkt4V0pFWlhJSzkyTDlnbjNpTWZRQW1PaFcwcg?oc=5\" target=\"_blank\">ΥΠΕΝ: συμμαχία πέντε χωρών για ευρωπαϊκή απάντηση στην ενεργειακή κρίση</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ecopress</font>",
-   "source": "Ecopress",
-   "side": "green_greek",
-   "lang": "el",
-   "published": "2026-12-10T23:03:05+00:00",
-   "collected": "2026-12-12T11:12:19.304061+00:00",
-   "keywords_hit": [
-    "ενεργειακή κρίση"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "ΥΠΕΝ: συμμαχία πέντε χωρών για ευρωπαϊκή απάντηση στην ενεργειακή κρίση ecopress",
-   "angle": null
-  },
-  {
-   "id": "a7700970ec0c8c15",
-   "title": "Turkey revives military pact with Serbia despite warnings over Kosovo and Bosnia - Nordic Monitor",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNjA1NlNidkRWZFJrV05RODNZdjJZM3FuMWxqbzE2Zm85UmtsTVUwUXk1akFXaFZDN1ZnekFtRDlseTkzWThYMEJNN081STVfTG9TaUx4TlMzZkQ5bTZobzR3N3o1dnZuZmxlV3MtSTR0WS1lSnpHZkhKWlZCb2NsMjhjSS1JZF9BZTMzcXQ0VEt6bTl2aVZ1TVAwTHNHSjRXcWl1Nlk4TUdkN0JodHZROW9qUXZwZjZaZjJvekNIWGpSVU5GenRR?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPNjA1NlNidkRWZFJrV05RODNZdjJZM3FuMWxqbzE2Zm85UmtsTVUwUXk1akFXaFZDN1ZnekFtRDlseTkzWThYMEJNN081STVfTG9TaUx4TlMzZkQ5bTZobzR3N3o1dnZuZmxlV3MtSTR0WS1lSnpHZkhKWlZCb2NsMjhjSS1JZF9BZTMzcXQ0VEt6bTl2aVZ1TVAwTHNHSjRXcWl1Nlk4TUdkN0JodHZROW9qUXZwZjZaZjJvekNIWGpSVU5GenRR?oc=5\" target=\"_blank\">Turkey revives military pact with Serbia despite warnings over Kosovo and Bosnia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Nordic Monitor</font>",
-   "source": "Nordic Monitor",
-   "side": "international",
-   "lang": "en",
-   "published": "2026-12-10T23:01:27+00:00",
-   "collected": "2026-12-11T20:58:17.932073+00:00",
-   "keywords_hit": [],
-   "category": "Διπλωματία",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Turkey revives military pact with Serbia despite warnings over Kosovo and Bosnia Nordic Monitor",
-   "angle": null
-  },
-  {
-   "id": "1338196a0fb20de8",
-   "title": "Δύο προτάσεις Χριστοδουλίδη ενώπιον Γκουτέρες – Τι θα προτείνει ο ΓΓ στο διάδοχό του",
-   "link": "https://www.philenews.com/politiki/article/1807304/dio-protasis-christodoulidi-enopion-gkouteres-ti-tha-protini-o-ng-sto-diadocho-tou/",
-   "summary_raw": "<p>Νέα Υόρκη/Αποστολή Δύο προτάσεις που αφορούν την ουσία του Κυπριακού και τα μέτρα οικοδόμησης εμπιστοσύνης έθεσε ενώπιον του Γενικού Γραμματέα ο Πρόεδρος Νίκος Χριστοδουλίδης στην συνάντηση που είχαν πριν από λίγο εδώ στη Νέα Υόρκη. Ο Γκουτέρες θα παρουσιάσει συγκεκριμένο πλάνο ενώπιον του διαδόχου του με στόχο την επανέναρξη διαπραγματεύσεων. Πηγές που μίλησαν στο philenews [&#8230;]</p>\n<p>Το άρθρο <a href=\"https://www.philenews.com/politiki/article/1807304/dio-protasis-christodoulidi-enopion-gkouteres-ti-tha-protini-o-ng-sto-diadocho-tou/\">Δύο προτάσεις Χριστοδουλίδη ενώπιον Γκουτέρες – Τι θα προτείνει ο ΓΓ στο διάδοχό του</a> εμφανίστηκε πρώτα στο <a href=\"https://www.philenews.com\">Philenews</a>.</p>",
-   "source": "Philenews",
-   "side": "cypriot_media",
-   "lang": "el",
-   "published": "2026-12-10T23:01:10+00:00",
-   "collected": "2026-12-11T03:33:50.477797+00:00",
-   "keywords_hit": [
-    "χριστοδουλίδης"
-   ],
-   "category": "Κυπριακό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Νέα Υόρκη/Αποστολή Δύο προτάσεις που αφορούν την ουσία του Κυπριακού και τα μέτρα οικοδόμησης εμπιστοσύνης έθεσε ενώπιον του Γενικού Γραμματέα ο Πρόεδρος Νίκος Χριστοδουλίδης στην συνάντηση που είχαν ",
-   "angle": null
-  },
-  {
-   "id": "d06b9e56fb08b97e",
-   "title": "Affordability? Conservative Shareholders Target the Hidden Costs of Corporate ESG Agendas",
-   "link": "https://www.dailysignal.com/2026/12/10/affordability-conservative-shareholders-target-the-hidden-costs-of-corporate-esg-agendas/",
-   "summary_raw": "Summary Democrats won on a message of affordability in the midterms, but conservative shareholder activists argue that corporate environmental, social, and governance policies championed by the Left have made life more expensive. Now, conservatives are challenging those commitments through shareholder proposals, arguing that companies can reduce costs for consumers by prioritizing financial returns over political...",
-   "source": "Daily Signal",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-10T23:00:00+00:00",
-   "collected": "2026-12-11T03:34:17.252858+00:00",
-   "keywords_hit": [
-    "esg"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Summary Democrats won on a message of affordability in the midterms, but conservative shareholder activists argue that corporate environmental, social, and governance policies championed by the Left h",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart",
-    "The American Conservative",
-    "UnHerd"
-   ]
-  },
-  {
-   "id": "7fa19cda86daad89",
-   "title": "Southern California Will Make 90 Percent of Water Cuts State Needs to Meet Colorado River Plan",
-   "link": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts/",
-   "summary_raw": "LAS VEGAS—The Metropolitan Water District of Southern California announced Wednesday it will shoulder more than 90 percent of California&#8217;s cuts in water allocations from the Colorado River over the next two years.&#160; The announcement at the annual Colorado River Users Association Conference in Las Vegas represented the final major piece of the puzzle needed for [&#8230;]",
-   "source": "Inside Climate News",
-   "side": "green_intl",
-   "lang": "en",
-   "published": "2026-12-10T22:44:27+00:00",
-   "collected": "2026-12-11T20:58:38.965567+00:00",
-   "keywords_hit": [],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "LAS VEGAS—The Metropolitan Water District of Southern California announced Wednesday it will shoulder more than 90 percent of California’s cuts in water allocations from the Colorado River over the ne",
-   "angle": null,
-   "corroborated_by": [
-    "ESG Today",
-    "Guardian Environment"
-   ]
-  },
-  {
-   "id": "74d124e34e11b2af",
-   "title": "Επτά μέτωπα απαξίωσης της εντός και εκτός σχεδίου ιδιωτικής περιουσίας - ecopress",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvMDRVZ3lHdkN6bmY5dm82ZHpfSEszb1JtdnhhWGJhNUJ0SEc5dnFadzlYVW56a0k3LU1ua0drSDhMbWlwV2w5SkJnNEhtblI4U1BkQWxFLVRaS0JUUWVNZDRLMEVXeC12ZGlJ?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTFBvMDRVZ3lHdkN6bmY5dm82ZHpfSEszb1JtdnhhWGJhNUJ0SEc5dnFadzlYVW56a0k3LU1ua0drSDhMbWlwV2w5SkJnNEhtblI4U1BkQWxFLVRaS0JUUWVNZDRLMEVXeC12ZGlJ?oc=5\" target=\"_blank\">Επτά μέτωπα απαξίωσης της εντός και εκτός σχεδίου ιδιωτικής περιουσίας</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">ecopress</font>",
-   "source": "Ecopress",
-   "side": "green_greek",
-   "lang": "el",
-   "published": "2026-12-10T22:42:56+00:00",
-   "collected": "2026-12-14T07:59:21.582308+00:00",
-   "keywords_hit": [],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Επτά μέτωπα απαξίωσης της εντός και εκτός σχεδίου ιδιωτικής περιουσίας ecopress",
-   "angle": null
-  },
-  {
-   "id": "9bf4bc216195e534",
-   "title": "Congressman Urges US, G20 Leaders to Stop Taking ‘Arms-Length’ Approach in Defending Religious Freedom",
-   "link": "https://www.dailysignal.com/2026/12/10/congressman-urges-us-g20-leaders-to-stop-taking-arms-length-approach-in-defending-religious-freedom/",
-   "summary_raw": "Summary The leaders of the world&#8217;s largest economies must do more to promote religious freedom, Rep. Chris Smith said Wednesday.&#160; The New Jersey Republican spoke at the G20 Religion Forum, a global interfaith event, at the Museum of the Bible in Washington, D.C.&#160;The forum was held ahead of next week&#8217;s G20 summit in Miami, which...",
-   "source": "Daily Signal",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-10T22:40:00+00:00",
-   "collected": "2026-12-11T03:34:17.253142+00:00",
-   "keywords_hit": [
-    "religious freedom",
-    "faith",
-    "religious freedom"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Summary The leaders of the world’s largest economies must do more to promote religious freedom, Rep. Chris Smith said Wednesday. The New Jersey Republican spoke at the G20 Religion Forum, a global int",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart",
-    "Brussels Signal",
-    "Patriots for Europe Foundation"
-   ]
-  },
-  {
-   "id": "1a2494e0bd9925a2",
-   "title": "Canada Opens Spy Agency Months After Reestablishing Defense Ties with China",
-   "link": "https://www.breitbart.com/national-security/2026/12/10/canada-opens-spy-agency-months-after-reestablishing-defense-ties-with-china/",
-   "summary_raw": "<p>Canada has launched an overseas intelligence agency, Prime Minister Mark Carney announced Thursday, as part of a \"broader investment in the country’s intelligence-gathering capabilities\" and comes \"as the country steps up efforts to reinforce its sovereignty, and to stay secure and independent amid a rupture in its relationship with the United States under President Trump,\" the New York Times reported. The move also comes just months after the country opened military talks with China for the first time in eight years in September.</p>\n<p>The post <a href=\"https://www.breitbart.com/national-security/2026/12/10/canada-opens-spy-agency-months-after-reestablishing-defense-ties-with-china/\" rel=\"nofollow\">Canada Opens Spy Agency Months After Reestablishing Defense Ties with China</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-10T22:34:36+00:00",
-   "collected": "2026-12-11T03:34:17.105927+00:00",
-   "keywords_hit": [
-    "intelligence agency",
-    "sovereignty",
-    "trump"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Canada has launched an overseas intelligence agency, Prime Minister Mark Carney announced Thursday, as part of a \"broader investment in the country’s intelligence-gathering capabilities\" and comes \"as",
-   "angle": null,
-   "corroborated_by": [
-    "Brussels Signal",
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "739e3710cfd1bf88",
-   "title": "The “Text, History, and Tradition” Test’s Terrible, Horrible, No Good, Very Bad Day - Cato Institute",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOThNNnRkdjV4YnIyZnE2RjVjalhKd1ZVRG5xbEZ1bzhtbHkyaTdmUWl0QzFBOFp6VG8xWjVueHl1TXpiVlhidjlXdXpvNXRzam4wU29FSTlZWmVuZjVacDJyc1pNOTJFUk9kdFNoM2xjNk45YlBBTDAwZW9KeGdCamJBQ0VVMkJlM1I5QUxMb2pVNXRuNEJSVA?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNOThNNnRkdjV4YnIyZnE2RjVjalhKd1ZVRG5xbEZ1bzhtbHkyaTdmUWl0QzFBOFp6VG8xWjVueHl1TXpiVlhidjlXdXpvNXRzam4wU29FSTlZWmVuZjVacDJyc1pNOTJFUk9kdFNoM2xjNk45YlBBTDAwZW9KeGdCamJBQ0VVMkJlM1I5QUxMb2pVNXRuNEJSVA?oc=5\" target=\"_blank\">The “Text, History, and Tradition” Test’s Terrible, Horrible, No Good, Very Bad Day</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Cato Institute</font>",
-   "source": "Cato Institute",
-   "side": "conservative_lib",
-   "lang": "en",
-   "published": "2026-12-10T22:32:56+00:00",
-   "collected": "2026-12-11T20:59:15.281984+00:00",
-   "keywords_hit": [
-    "tradition"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "The “Text, History, and Tradition” Test’s Terrible, Horrible, No Good, Very Bad Day Cato Institute",
-   "angle": null,
-   "corroborated_by": [
-    "American Enterprise Institute",
-    "Hudson Institute",
-    "Manhattan Institute"
-   ]
-  },
-  {
-   "id": "42375eca30ed30ec",
-   "title": "Victor Davis Hanson: What Reagan’s Comeback Reveals About Trump’s Future",
-   "link": "https://www.dailysignal.com/2026/12/10/hanson-reagans-comeback-trumps-future/",
-   "summary_raw": "Summary Editor’s note: This is a lightly edited transcript of today’s video from Daily Signal senior contributor Victor Davis Hanson.&#160;Subscribe to our YouTube channel to see more of his videos. Hello, this is Victor Davis Hanson for the Daily Signal. &#160; There&#8217;s been a lot of miscalculation, misinformation about what happens to a president after...",
-   "source": "Daily Signal",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-10T22:00:00+00:00",
-   "collected": "2026-12-11T03:34:17.253672+00:00",
-   "keywords_hit": [
-    "trump"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Summary Editor’s note: This is a lightly edited transcript of today’s video from Daily Signal senior contributor Victor Davis Hanson. Subscribe to our YouTube channel to see more of his videos. Hello,",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart",
-    "Foundation for Defense of Democracies"
-   ]
-  },
-  {
-   "id": "4a11acab08d080fd",
-   "title": "U.S. Navy Establishes 9th Fleet to Command Strategic Nuclear Deterrence Forces",
-   "link": "https://www.navalnews.com/naval-news/2026/12/us-navy-establishes-9th-fleet-strategic-deterrence/",
-   "summary_raw": "<p>The U.S. Navy has established U.S. 9th Fleet in Norfolk to command 6,000 sailors, ballistic missile submarines, and E-6B aircraft for nuclear deterrence.</p>\n<p>The post <a href=\"https://www.navalnews.com/naval-news/2026/12/us-navy-establishes-9th-fleet-strategic-deterrence/\">U.S. Navy Establishes 9th Fleet to Command Strategic Nuclear Deterrence Forces</a> appeared first on <a href=\"https://www.navalnews.com\">Naval News</a>.</p>",
-   "source": "Naval News",
-   "side": "defense_intl",
-   "lang": "en",
-   "published": "2026-12-10T21:48:27+00:00",
-   "collected": "2026-12-11T03:33:40.191073+00:00",
-   "keywords_hit": [
-    "nuclear"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "The U.S. Navy has established U.S. 9th Fleet in Norfolk to command 6,000 sailors, ballistic missile submarines, and E-6B aircraft for nuclear deterrence. The post U.S. Navy Establishes 9th Fleet to Co",
-   "angle": null
-  },
-  {
-   "id": "c876e9fff4daf46e",
-   "title": "EXCLUSIVE: State Department Overhauls Its Evaluation Process to Incentivize ‘Merit’",
-   "link": "https://www.dailysignal.com/2026/12/10/exclusive-state-department-overhauls-its-evaluation-process-to-incentivize-merit/",
-   "summary_raw": "Summary FIRST ON THE DAILY SIGNAL—The State Department overhauled the way it evaluates foreign and civil service officers.  Last year, 85% of Civil Service appraisals received top scores. But the State Department ended score inflation and the practice of trading nominations-based awards, replacing them with performance-based awards systems.  This year, the State Department says top...",
-   "source": "Daily Signal",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-10T21:45:11+00:00",
-   "collected": "2026-12-12T11:12:35.797850+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Summary FIRST ON THE DAILY SIGNAL—The State Department overhauled the way it evaluates foreign and civil service officers. Last year, 85% of Civil Service appraisals received top scores. But the State",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart"
-   ]
-  },
-  {
-   "id": "7920ee706cfa700b",
-   "title": "Ιταλία: Προϋπολογισμός της ΕΕ, μεταναστευτικό και διεθνείς εξελίξεις στο επίκεντρο της συνάντησης Μητσοτάκη – Μελόνι",
-   "link": "https://www.ertnews.gr/eidiseis/italia-proypologismos-tis-ee-metanasteytiko-kai-diethneis-ekselikseis-sto-epikentro-tis-synantisis-mitsotaki-meloni/",
-   "summary_raw": "<img alt=\"mitsotakis meloni\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1708\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/12/5491649-scaled.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"2560\" /><p>Δείπνο εργασίας με την Πρωθυπουργό της Ιταλίας Τζόρτζια Μελόνι, είχε το βράδυ της Πέμπτης (10/12)&#160;ο Πρωθυπουργός Κυριάκος Μητσοτάκης, στο κυβερνητικό μέγαρο της Ρώμης, Παλάτσο Κίτζι.&#160; Οι δύο ηγέτες,&#160;στην συνομιλία τους διάρκειας&#160;μίας ώρας και είκοσι λεπτών είχαν την ευκαιρία να ανταλλάξουν απόψεις για το νέο Πολυετές Δημοσιονομικό Πλαίσιο&#160;της Ευρωπαϊκής Ένωσης.&#160; Κατά το δείπνο εργασίας, ο πρωθυπουργός επανέλαβε ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/italia-proypologismos-tis-ee-metanasteytiko-kai-diethneis-ekselikseis-sto-epikentro-tis-synantisis-mitsotaki-meloni/\" title=\"Ιταλία: Προϋπολογισμός της ΕΕ, μεταναστευτικό και διεθνείς εξελίξεις στο επίκεντρο της συνάντησης Μητσοτάκη &#8211; Μελόνι\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-12-10T21:40:00+00:00",
-   "collected": "2026-12-11T03:33:29.176121+00:00",
-   "keywords_hit": [
-    "μεταναστ"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Δείπνο εργασίας με την Πρωθυπουργό της Ιταλίας Τζόρτζια Μελόνι, είχε το βράδυ της Πέμπτης (10/12) ο Πρωθυπουργός Κυριάκος Μητσοτάκης, στο κυβερνητικό μέγαρο της Ρώμης, Παλάτσο Κίτζι. Οι δύο ηγέτες, στ",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "iefimerida",
-    "in.gr",
-    "Καθημερινή",
-    "Πρώτο Θέμα",
-    "Τα Νέα"
-   ]
-  },
-  {
-   "id": "afa6366b4ee28656",
-   "title": "Trilateral Cyprus talks concluded, statements forthcoming",
-   "link": "https://cyprus-mail.com/2026/12/10/christodoulides-arrives-at-un-headquarters-for-final-guterres-meeting",
-   "summary_raw": "Trilateral talks between President Nikos Christodoulides, Turkish Cypriot leader Tufan Erhurman and UN Secretary-General Antonio Guterres are presently underway and running overtime in New York on the 38th floor of the United Nations’ headquarters, after both leaders concluded separate meetings with Guterres. Sources close to the negotiations informed the Cyprus Mail that Christodoulides presented not [&#8230;]",
-   "source": "Cyprus Mail",
-   "side": "cypriot_media",
-   "lang": "en",
-   "published": "2026-12-10T21:37:35+00:00",
-   "collected": "2026-12-11T03:33:37.911979+00:00",
-   "keywords_hit": [
-    "christodoulides"
-   ],
-   "category": "Κυπριακό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Trilateral talks between President Nikos Christodoulides, Turkish Cypriot leader Tufan Erhurman and UN Secretary-General Antonio Guterres are presently underway and running overtime in New York on the",
-   "angle": null,
-   "corroborated_by": [
-    "Anadolu Agency (EN)",
-    "in-cyprus (Philenews)"
-   ],
-   "locations": [
-    {
-     "name": "Κύπρος",
-     "lat": 34.9,
-     "lon": 33.2
-    }
-   ]
-  },
-  {
-   "id": "904025b1d9f5ca1f",
-   "title": "Iran Seeks Economic Lifeline in Moscow",
-   "link": "https://www.breitbart.com/middle-east/2026/12/10/iran-seeks-economic-lifeline-in-moscow/",
-   "summary_raw": "<p>Iran is desperate for an economic lifeline as its economy withers under the pressure of the American blockade, but it is not clear that Moscow can provide what Tehran needs.</p>\n<p>The post <a href=\"https://www.breitbart.com/middle-east/2026/12/10/iran-seeks-economic-lifeline-in-moscow/\" rel=\"nofollow\">Iran Seeks Economic Lifeline in Moscow</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-10T21:31:55+00:00",
-   "collected": "2026-12-11T03:34:17.104594+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Iran is desperate for an economic lifeline as its economy withers under the pressure of the American blockade, but it is not clear that Moscow can provide what Tehran needs. The post Iran Seeks Econom",
-   "angle": null,
-   "corroborated_by": [
-    "Brussels Signal",
-    "Daily Signal",
-    "Foundation for Defense of Democracies",
-    "The American Conservative"
-   ]
-  },
-  {
-   "id": "3f543bd21c5cfdd5",
-   "title": "Μητσοτάκης-Μελόνι συζήτησαν για τον ευρωπαϊκό προϋπολογισμό - Στο τραπέζι μεταναστευτικό και Λιβύη - Newsbomb",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb3liaUNoS1FObVhRQmtLV0FKVkVFM2g4Vy1UQ1NaZlM4eVJEUDNlY3c0VVhrOG03LXh5djhNaE5RdTRsUkkzWXJmNFk5WHdTcHRyY19uZmdZSVBMLVY4VjJDdWQwalVaSmJlMWRQamVBV0dFdFlsemwyQ2Q4N1lSS2RqaHNaSEIwZURhbC1IdkU3RS1makFKQXNKN2ppUVhHTUNxT3lkbHMwSDhxYzYtQ3pUMElLSGpRVjRRQkV5U0pycGRiYk9ISmhvdHpCbVFFdk9raGJQX21hWmNO?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb3liaUNoS1FObVhRQmtLV0FKVkVFM2g4Vy1UQ1NaZlM4eVJEUDNlY3c0VVhrOG03LXh5djhNaE5RdTRsUkkzWXJmNFk5WHdTcHRyY19uZmdZSVBMLVY4VjJDdWQwalVaSmJlMWRQamVBV0dFdFlsemwyQ2Q4N1lSS2RqaHNaSEIwZURhbC1IdkU3RS1makFKQXNKN2ppUVhHTUNxT3lkbHMwSDhxYzYtQ3pUMElLSGpRVjRRQkV5U0pycGRiYk9ISmhvdHpCbVFFdk9raGJQX21hWmNO?oc=5\" target=\"_blank\">Μητσοτάκης-Μελόνι συζήτησαν για τον ευρωπαϊκό προϋπολογισμό - Στο τραπέζι μεταναστευτικό και Λιβύη</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsbomb</font>",
-   "source": "Newsbomb",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-12-10T21:23:44+00:00",
-   "collected": "2026-12-11T03:33:27.737231+00:00",
-   "keywords_hit": [
-    "μεταναστ",
-    "λιβύη"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Μητσοτάκης-Μελόνι συζήτησαν για τον ευρωπαϊκό προϋπολογισμό - Στο τραπέζι μεταναστευτικό και Λιβύη Newsbomb",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert"
-   ]
-  },
-  {
-   "id": "e2183bacfc2e6ef6",
-   "title": "Επίσκεψη του ΓΓ του ΝΑΤΟ Μαρκ Ρούτε σε γαλλική πυρηνική βάση",
-   "link": "https://www.ertnews.gr/eidiseis/diethni/episkepsi-tou-gg-tou-nato-mark-route-se-galliki-pyriniki-vasi/",
-   "summary_raw": "<img alt=\"Belgium NATO Foreign Ministers\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"1707\" src=\"https://www.ertnews.gr/wp-content/uploads/2025/12/ap25337535064076-scaled.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"2560\" /><p>Όπως ανακοίνωσε ρ το γαλλικό υπουργείο Ενόπλων Δυνάμεων, ο ΓΓ του ΝΑΤΟ Μαρκ Ρούτε και συμμαχικοί πρέσβεις επισκέφθηκαν την Πέμπτη (10/12) τη πυρηνική βάση Ιλ Λόνγκ της Γαλλίας, σε μια περίοδο που το Παρίσι επιδιώκει να ενισχύσει την πυρηνική αποτροπή της Ευρώπης, καθώς επικρατεί αβεβαιότητα σχετικά με τις δεσμεύσεις ασφαλείας των ΗΠΑ απέναντι στις ρωσικές ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/diethni/episkepsi-tou-gg-tou-nato-mark-route-se-galliki-pyriniki-vasi/\" title=\"Επίσκεψη του ΓΓ του ΝΑΤΟ Μαρκ Ρούτε σε γαλλική πυρηνική βάση\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-12-10T21:22:00+00:00",
-   "collected": "2026-12-11T03:33:29.176926+00:00",
-   "keywords_hit": [
-    "πυρηνικ"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Όπως ανακοίνωσε ρ το γαλλικό υπουργείο Ενόπλων Δυνάμεων, ο ΓΓ του ΝΑΤΟ Μαρκ Ρούτε και συμμαχικοί πρέσβεις επισκέφθηκαν την Πέμπτη (10/12) τη πυρηνική βάση Ιλ Λόνγκ της Γαλλίας, σε μια περίοδο που το Π",
-   "angle": null
-  },
-  {
-   "id": "bb3b2c5bfc3558c3",
-   "title": "Italian Prime Minister Warns Against Ukraine War Spreading To Libya",
-   "link": "https://libyareview.com/70314/italian-prime-minister-warns-against-ukraine-war-spreading-to-libya/",
-   "summary_raw": "<p>Italian Prime Minister Giorgia Meloni has warned against expanding the Russia-Ukraine war into Libya, declaring that any attempt to turn the North African country into another battleground would cross a red line for Rome. Addressing Italy&#8217;s Chamber of Deputies on Thursday, 10 December, Meloni said she had personally raised the issue with Ukrainian President Volodymyr [&#8230;]</p>\n<p>The post <a href=\"https://libyareview.com/70314/italian-prime-minister-warns-against-ukraine-war-spreading-to-libya/\">Italian Prime Minister Warns Against Ukraine War Spreading To Libya</a> appeared first on <a href=\"https://libyareview.com\">LibyaReview</a>.</p>",
-   "source": "Libya Review",
-   "side": "north_africa",
-   "lang": "en",
-   "published": "2026-12-10T21:17:34+00:00",
-   "collected": "2026-12-11T03:33:45.044080+00:00",
-   "keywords_hit": [
-    "libya"
-   ],
-   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Italian Prime Minister Giorgia Meloni has warned against expanding the Russia-Ukraine war into Libya, declaring that any attempt to turn the North African country into another battleground would cross",
-   "angle": null,
-   "corroborated_by": [
-    "Libya Observer"
    ]
   }
  ]
