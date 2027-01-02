@@ -1,7 +1,517 @@
 {
- "updated": "2027-01-01T23:48:36.985135+00:00",
- "count": 950,
+ "updated": "2027-01-02T06:36:05.752172+00:00",
+ "count": 965,
  "items": [
+  {
+   "id": "99d27b57dabacd22",
+   "title": "Tayfun: Η Τουρκία περνά στη δεύτερη φάση μαζικής παραγωγής των βαλλιστικών πυραύλων της",
+   "link": "https://www.onalert.gr/eksoplismoi/tayfun-i-tourkia-perna-sti-deyteri-fasi-mazikis-paragogis-ton-vallistikon-pyraylon-tis/843365/",
+   "summary_raw": "Η Άγκυρα υπέγραψε νέα σύμβαση για την παραγωγή μεγαλύτερου αριθμού πυραύλων, χωρίς να αποκαλύπτει το κόστος ή τις ποσότητες",
+   "source": "OnAlert",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2027-01-02T06:17:00+00:00",
+   "collected": "2027-01-02T06:33:48.954563+00:00",
+   "keywords_hit": [
+    "tayfun"
+   ],
+   "category": "Άμυνα-Εξοπλισμοί",
+   "severity": 3,
+   "turkish_narrative": true,
+   "summary_el": "Η Άγκυρα υπέγραψε νέα σύμβαση για την παραγωγή μεγαλύτερου αριθμού πυραύλων, χωρίς να αποκαλύπτει το κόστος ή τις ποσότητες",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Άγκυρα",
+     "lat": 39.93,
+     "lon": 32.86
+    }
+   ]
+  },
+  {
+   "id": "3ed8281ed5a39902",
+   "title": "Σε τροχιά υλοποίησης το δεύτερο FSRU στην Αλεξανδρούπολη της Gastrade – Εγκρίθηκε το Market Test",
+   "link": "https://www.evros-news.gr/2027/01/02/se-trochia-ylopoiisis-to-deftero-fsru-stin-alexandroupoli-tis-gastrade-egkrithike-to-market-test/",
+   "summary_raw": "Στην αναζήτηση πελατών που θα στηρίξουν εμπορικά την επένδυση για την ανάπτυξη δεύτερου πλωτού τερματικού σταθμού LNG στην Αλεξανδρούπολη περνά η Gastrade, μετά την έγκριση [&#8230;]",
+   "source": "Evros News",
+   "side": "thrace_greek",
+   "lang": "el",
+   "published": "2027-01-02T06:00:00+00:00",
+   "collected": "2027-01-02T06:33:54.144905+00:00",
+   "keywords_hit": [
+    "lng"
+   ],
+   "category": "Ενέργεια",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Στην αναζήτηση πελατών που θα στηρίξουν εμπορικά την επένδυση για την ανάπτυξη δεύτερου πλωτού τερματικού σταθμού LNG στην Αλεξανδρούπολη περνά η Gastrade, μετά την έγκριση […]",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Αλεξανδρούπολη",
+     "lat": 40.85,
+     "lon": 25.87
+    }
+   ]
+  },
+  {
+   "id": "ac6fe766a27ea35c",
+   "title": "WarMonitor RT @FaytuksNetwork: An emergency alert was sent out in Cyprus due to an \"ongoing security threat.\" https://twitter.com/FaytuksNetwork/status/2139223830140953088/photo/1 …",
+   "link": "https://t.me/OSINTLive/609064",
+   "summary_raw": "WarMonitor RT @FaytuksNetwork: An emergency alert was sent out in Cyprus due to an \"ongoing security threat.\" https://twitter.com/FaytuksNetwork/status/2139223830140953088/photo/1 tweet",
+   "source": "Telegram @OSINTLive",
+   "side": "telegram_x_mirror",
+   "lang": "en",
+   "published": "2027-01-02T05:42:14+00:00",
+   "collected": "2027-01-02T06:35:19.671666+00:00",
+   "keywords_hit": [
+    "cyprus"
+   ],
+   "category": "Κυπριακό",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "WarMonitor RT @FaytuksNetwork: An emergency alert was sent out in Cyprus due to an \"ongoing security threat.\" https://twitter.com/FaytuksNetwork/status/2139223830140953088/photo/1 tweet",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Κύπρος",
+     "lat": 34.9,
+     "lon": 33.2
+    }
+   ]
+  },
+  {
+   "id": "38de4bced3916ffd",
+   "title": "Cyprus Issues Emergency Shelter Warning",
+   "link": "https://www.osint613.com/post/cyprus-issues-emergency-shelter-warning-31902",
+   "summary_raw": "Cyprus issues an emergency warning over an ongoing security threat, instructing people to shelter indoors and remain in place until further notice.",
+   "source": "OSINT613",
+   "side": "osint_middle_east",
+   "lang": "en",
+   "published": "2027-01-02T04:57:22+00:00",
+   "collected": "2027-01-02T06:34:41.934900+00:00",
+   "keywords_hit": [
+    "cyprus"
+   ],
+   "category": "Κυπριακό",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Cyprus issues an emergency warning over an ongoing security threat, instructing people to shelter indoors and remain in place until further notice.",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Κύπρος",
+     "lat": 34.9,
+     "lon": 33.2
+    }
+   ]
+  },
+  {
+   "id": "ca1e32a9faa5afa3",
+   "title": "Declassified Intel Says Iran Widens Terror Plotting Against U.S. Officials",
+   "link": "https://www.breitbart.com/national-security/2027/01/01/declassified-intel-says-iran-widens-terror-plotting-against-u-s-officials/",
+   "summary_raw": "<p>Iran has widened its terrorist plotting over the past two years to target U.S. officials, military sites, and U.S. and allied interests worldwide, according to a newly declassified intelligence assessment the White House released Friday.</p>\n<p>The post <a href=\"https://www.breitbart.com/national-security/2027/01/01/declassified-intel-says-iran-widens-terror-plotting-against-u-s-officials/\" rel=\"nofollow\">Declassified Intel Says Iran Widens Terror Plotting Against U.S. Officials</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T04:44:50+00:00",
+   "collected": "2027-01-02T06:34:41.462997+00:00",
+   "keywords_hit": [],
+   "category": "Διπλωματία",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Iran has widened its terrorist plotting over the past two years to target U.S. officials, military sites, and U.S. and allied interests worldwide, according to a newly declassified intelligence assess",
+   "angle": null
+  },
+  {
+   "id": "c46d70b94625738e",
+   "title": "Trump Says ‘50-50, Maybe 70-30’ Chance US Killed Iran’s Supreme Leader - Hungarian Conservative",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkxYQW9JcGNjcXZ5MEdXd0hER09ZMV84dG10ZTZnRlRCUkpmYmNnQWdjck5FNUVwLWJmRlk1MkI1NUxSZzVJYTQwcVVtX01CSjVIWUxSSmFrazdBYURpemJUVzRDMTJQTTRjSXhobW84SGZ2c3FaU1ZhRHFlT25ONlVoSDVlZjRKa2E1Qm9iWGVPYmlDNEYwLVhYeVU4bHROeWFGSVZWRE95aDFzdEhSVw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkxYQW9JcGNjcXZ5MEdXd0hER09ZMV84dG10ZTZnRlRCUkpmYmNnQWdjck5FNUVwLWJmRlk1MkI1NUxSZzVJYTQwcVVtX01CSjVIWUxSSmFrazdBYURpemJUVzRDMTJQTTRjSXhobW84SGZ2c3FaU1ZhRHFlT25ONlVoSDVlZjRKa2E1Qm9iWGVPYmlDNEYwLVhYeVU4bHROeWFGSVZWRE95aDFzdEhSVw?oc=5\" target=\"_blank\">Trump Says ‘50-50, Maybe 70-30’ Chance US Killed Iran’s Supreme Leader</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Hungarian Conservative</font>",
+   "source": "Hungarian Conservative",
+   "side": "conservative_natcon",
+   "lang": "en",
+   "published": "2027-01-02T04:31:15+00:00",
+   "collected": "2027-01-02T06:35:12.679051+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Trump Says ‘50-50, Maybe 70-30’ Chance US Killed Iran’s Supreme Leader Hungarian Conservative",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
+   ]
+  },
+  {
+   "id": "419be8a826cc529a",
+   "title": "Fetterman on Iran Strikes: 'This Is Not an Illegal War'",
+   "link": "https://www.breitbart.com/clips/2027/01/01/fetterman-on-iran-strikes-this-is-not-an-illegal-war/",
+   "summary_raw": "<p>Friday, during an appearance on FNC's \"Hannity,\" Sen. John Fetterman (D-PA) defended the Trump administration's latest round of attacks against the Iranian regime.</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2027/01/01/fetterman-on-iran-strikes-this-is-not-an-illegal-war/\" rel=\"nofollow\">Fetterman on Iran Strikes: &#8216;This Is Not an Illegal War&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T04:07:06+00:00",
+   "collected": "2027-01-02T06:34:41.466176+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Friday, during an appearance on FNC's \"Hannity,\" Sen. John Fetterman (D-PA) defended the Trump administration's latest round of attacks against the Iranian regime. The post Fetterman on Iran Strikes: ",
+   "angle": null,
+   "corroborated_by": [
+    "Hungarian Conservative"
+   ]
+  },
+  {
+   "id": "185995ac43f848d5",
+   "title": "Turkey Raises Aegean Airspace Violations Fivefold as Erdoğan Warns",
+   "link": "https://greekcitytimes.com/2027/01/02/aegean-airspace-violations/",
+   "summary_raw": "<p>Aegean airspace violations by Turkey rose fivefold in 2026 to 1,174, with drones making up most Turkish air activity at the end of the year.</p>\n<p>The post <a href=\"https://greekcitytimes.com/2027/01/02/aegean-airspace-violations/\">Turkey Raises Aegean Airspace Violations Fivefold as Erdoğan Warns</a> appeared first on <a href=\"https://greekcitytimes.com\">Greek City Times</a>.</p>",
+   "source": "Greek City Times",
+   "side": "greek_diaspora",
+   "lang": "en",
+   "published": "2027-01-02T03:34:14+00:00",
+   "collected": "2027-01-02T06:34:06.729281+00:00",
+   "keywords_hit": [
+    "aegean"
+   ],
+   "category": "Ελληνοτουρκικά",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Aegean airspace violations by Turkey rose fivefold in 2026 to 1,174, with drones making up most Turkish air activity at the end of the year. The post Turkey Raises Aegean Airspace Violations Fivefold ",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Αιγαίο",
+     "lat": 39.0,
+     "lon": 25.5
+    }
+   ]
+  },
+  {
+   "id": "cfb5440329099cfd",
+   "title": "U.S. Drops ‘Mother of All Bombs’ on Iran for First Time — Pickaxe Mountain Nuclear Site Reportedly Struck",
+   "link": "https://www.breitbart.com/politics/2027/01/01/u-s-drops-mother-ofall-bombs-iran-first-time-pickaxe-mountain/",
+   "summary_raw": "<p>The U.S. deployed the so-called “Mother of All Bombs” against Iran for the first time during its renewed military offensive against the Islamic Republic, CENTCOM confirmed.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2027/01/01/u-s-drops-mother-ofall-bombs-iran-first-time-pickaxe-mountain/\" rel=\"nofollow\">U.S. Drops ‘Mother of All Bombs’ on Iran for First Time — Pickaxe Mountain Nuclear Site Reportedly Struck</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T03:22:32+00:00",
+   "collected": "2027-01-02T06:34:41.462657+00:00",
+   "keywords_hit": [
+    "nuclear"
+   ],
+   "category": "Διπλωματία",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "The U.S. deployed the so-called “Mother of All Bombs” against Iran for the first time during its renewed military offensive against the Islamic Republic, CENTCOM confirmed. The post U.S. Drops ‘Mother",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "0a7ee0b3ecaa3939",
+   "title": "Coons: Trump's 'Era of Acting Unilaterally Without Congressional Oversight Is Coming to an End'",
+   "link": "https://www.breitbart.com/clips/2027/01/01/coons-trumps-era-of-acting-unilaterally-without-congressional-oversight-is-coming-to-an-end/",
+   "summary_raw": "<p>Friday on CNN&#8217;s breaking news coverage of the Trump administration&#8217;s airstrikes on Iran, Sen. Chris Coons (D-DE) said President Donald Trump&#8217;s &#8220;era of acting unilaterally without congressional oversight is coming to an end.&#8221; Anchor Jake Tapper said, &#8220;Is it your</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2027/01/01/coons-trumps-era-of-acting-unilaterally-without-congressional-oversight-is-coming-to-an-end/\" rel=\"nofollow\">Coons: Trump&#8217;s &#8216;Era of Acting Unilaterally Without Congressional Oversight Is Coming to an End&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T02:35:44+00:00",
+   "collected": "2027-01-02T06:34:41.470143+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Friday on CNN’s breaking news coverage of the Trump administration’s airstrikes on Iran, Sen. Chris Coons (D-DE) said President Donald Trump’s “era of acting unilaterally without congressional oversig",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal",
+    "Hungarian Conservative"
+   ]
+  },
+  {
+   "id": "cd6768b2a5f06e4f",
+   "title": "Gallego: Ayatollah Ali Khamenei Was One of Many 'Moderates' in Regime We Went After",
+   "link": "https://www.breitbart.com/clips/2027/01/01/gallego-ayatollah-ali-khamenei-was-one-of-many-moderates-in-regime-we-went-after/",
+   "summary_raw": "<p>On Friday&#8217;s broadcast of CNN&#8217;s &#8220;The Lead,&#8221; Sen. Ruben Gallego (D-AZ) said that the former Iranian Supreme Leader Ayatollah Ali Khamenei was one of many &#8220;moderates within the regime&#8221; who have been taken out by the United States. Host Jake</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2027/01/01/gallego-ayatollah-ali-khamenei-was-one-of-many-moderates-in-regime-we-went-after/\" rel=\"nofollow\">Gallego: Ayatollah Ali Khamenei Was One of Many &#8216;Moderates&#8217; in Regime We Went After</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T02:34:11+00:00",
+   "collected": "2027-01-02T06:34:41.470489+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "On Friday’s broadcast of CNN’s “The Lead,” Sen. Ruben Gallego (D-AZ) said that the former Iranian Supreme Leader Ayatollah Ali Khamenei was one of many “moderates within the regime” who have been take",
+   "angle": null,
+   "corroborated_by": [
+    "Hungarian Conservative"
+   ]
+  },
+  {
+   "id": "5bc3a783bf8681de",
+   "title": "GOP Rep. Fallon: IRGC, Mullahs Can't Stay in Power, 'Can't Change the Regime Just from the Air'",
+   "link": "https://www.breitbart.com/clips/2027/01/01/gop-rep-fallon-irgc-mullahs-cant-stay-in-power-cant-change-the-regime-just-from-the-air/",
+   "summary_raw": "<p>On Friday&#8217;s broadcast of Newsmax TV&#8217;s &#8220;Rob Schmitt Tonight,&#8221; Rep. Pat Fallon (R-TX) discussed recent strikes in Iran and stated that &#8220;I just want to see us see this through, because we have to. If the IRGC remains in power,</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2027/01/01/gop-rep-fallon-irgc-mullahs-cant-stay-in-power-cant-change-the-regime-just-from-the-air/\" rel=\"nofollow\">GOP Rep. Fallon: IRGC, Mullahs Can&#8217;t Stay in Power, &#8216;Can&#8217;t Change the Regime Just from the Air&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T02:34:09+00:00",
+   "collected": "2027-01-02T06:34:41.469414+00:00",
+   "keywords_hit": [],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "On Friday’s broadcast of Newsmax TV’s “Rob Schmitt Tonight,” Rep. Pat Fallon (R-TX) discussed recent strikes in Iran and stated that “I just want to see us see this through, because we have to. If the",
+   "angle": null
+  },
+  {
+   "id": "c4049dbbcde98b78",
+   "title": "Israeli PM Says Iran Accelerated Push for Weapons of Mass Destruction",
+   "link": "https://www.breitbart.com/politics/2027/01/01/eisenkot-iran-weapons-mass-destruction-joint-strikes/",
+   "summary_raw": "<p>Israeli Prime Minister Gadi Eisenkot said late Friday that Israel and the United States opened a joint campaign against Iran's nuclear program and war machine, citing an accelerated Iranian push for weapons of mass destruction.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2027/01/01/eisenkot-iran-weapons-mass-destruction-joint-strikes/\" rel=\"nofollow\">Israeli PM Says Iran Accelerated Push for Weapons of Mass Destruction</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T02:22:24+00:00",
+   "collected": "2027-01-02T06:34:41.463673+00:00",
+   "keywords_hit": [
+    "nuclear"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Israeli Prime Minister Gadi Eisenkot said late Friday that Israel and the United States opened a joint campaign against Iran's nuclear program and war machine, citing an accelerated Iranian push for w",
+   "angle": null
+  },
+  {
+   "id": "eae130babc93e208",
+   "title": "Dingell: I 'Question the Timing' of Iranian Airstrikes, Potentially a Political Distraction",
+   "link": "https://www.breitbart.com/clips/2027/01/01/dingell-i-question-the-timing-of-iranian-airstrikes-potentially-a-political-distraction/",
+   "summary_raw": "<p>Friday on CNN&#8217;s breaking news coverage of the Trump administration&#8217;s airstrikes on Iran, Rep. Debbie Dingell (D-MI) said she questions the timing of the U.S. military action. Anchor Jake Tapper said, &#8220;What is your reaction to this news? The strikes,</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2027/01/01/dingell-i-question-the-timing-of-iranian-airstrikes-potentially-a-political-distraction/\" rel=\"nofollow\">Dingell: I &#8216;Question the Timing&#8217; of Iranian Airstrikes, Potentially a Political Distraction</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T02:20:31+00:00",
+   "collected": "2027-01-02T06:34:41.469767+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Friday on CNN’s breaking news coverage of the Trump administration’s airstrikes on Iran, Rep. Debbie Dingell (D-MI) said she questions the timing of the U.S. military action. Anchor Jake Tapper said, ",
+   "angle": null,
+   "corroborated_by": [
+    "Hungarian Conservative"
+   ]
+  },
+  {
+   "id": "27a114cc0e479468",
+   "title": "Renewed Iran Strikes Reportedly Include 'Mother of all Bombs' Weapon",
+   "link": "https://www.breitbart.com/national-security/2027/01/01/renewed-iran-strikes-reportedly-include-mother-of-all-bombs-weapon/",
+   "summary_raw": "<p>The joint military operation launched by the United States and Israel in Iran Friday evening included B1 bombers with \"large payloads\" and also reportedly included a GBU-43/B Massive Ordnance Air Blast (MOAB), nicknamed the \"Mother of all bombs,\" a senior U.S. official told CNN. A C-130 was the aircraft used to drop the MOAB, the report later clarified.</p>\n<p>The post <a href=\"https://www.breitbart.com/national-security/2027/01/01/renewed-iran-strikes-reportedly-include-mother-of-all-bombs-weapon/\" rel=\"nofollow\">Renewed Iran Strikes Reportedly Include &#8216;Mother of all Bombs&#8217; Weapon</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T02:01:14+00:00",
+   "collected": "2027-01-02T06:34:41.463366+00:00",
+   "keywords_hit": [],
+   "category": "Διπλωματία",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "The joint military operation launched by the United States and Israel in Iran Friday evening included B1 bombers with \"large payloads\" and also reportedly included a GBU-43/B Massive Ordnance Air Blas",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "405d5ef3e72bb779",
+   "title": "Operation Epic Fury Resumes: Hundreds of U.S., Israeli Warplanes Pound Iran as Tehran Vows ‘Crushing Response’",
+   "link": "https://www.breitbart.com/politics/2027/01/01/epic-fury-resumes-u-s-israeli-warplanes-pound-iran/",
+   "summary_raw": "<p>Hundreds of American and Israeli warplanes are participating in a “large scale resumption of Operation Epic Fury” expected to last “not hours, but days,” a senior U.S. official revealed Friday.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2027/01/01/epic-fury-resumes-u-s-israeli-warplanes-pound-iran/\" rel=\"nofollow\">Operation Epic Fury Resumes: Hundreds of U.S., Israeli Warplanes Pound Iran as Tehran Vows ‘Crushing Response’</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T01:58:54+00:00",
+   "collected": "2027-01-02T06:34:41.462285+00:00",
+   "keywords_hit": [],
+   "category": "Διπλωματία",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Hundreds of American and Israeli warplanes are participating in a “large scale resumption of Operation Epic Fury” expected to last “not hours, but days,” a senior U.S. official revealed Friday. The po",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
+  {
+   "id": "8aa137c73524f6a5",
+   "title": "Schumer: Trump Thinks He Can 'Bomb His Way Out' of War with Iran amid Strikes on Islamic Republic",
+   "link": "https://www.breitbart.com/politics/2027/01/01/schumer-trump-thinks-bomb-wayout-war-iran-strikes-islamic-republic/",
+   "summary_raw": "<p>Incoming Senate Majority Leader Chuck Schumer (D-NY) said Friday that Democrats will \"rein\" in President Donald Trump after the United States and Israel launched military strikes on Iran, his comments coming less than 48 hours before his party will assume control of Congress.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2027/01/01/schumer-trump-thinks-bomb-wayout-war-iran-strikes-islamic-republic/\" rel=\"nofollow\">Schumer: Trump Thinks He Can &#8216;Bomb His Way Out&#8217; of War with Iran amid Strikes on Islamic Republic</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T01:22:19+00:00",
+   "collected": "2027-01-02T06:34:41.465285+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Incoming Senate Majority Leader Chuck Schumer (D-NY) said Friday that Democrats will \"rein\" in President Donald Trump after the United States and Israel launched military strikes on Iran, his comments",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal",
+    "Hungarian Conservative"
+   ]
+  },
+  {
+   "id": "18edcbe5079a2b14",
+   "title": "Trump Reveals Alleged Iranian Plot to Unleash Chemical Weapons on Americans as US, Israel Launch New Strikes",
+   "link": "https://www.dailysignal.com/2027/01/01/trump-reveals-alleged-iranian-plot-to-unleash-chemical-weapons-on-americans-as-us-israel-launch-new-strikes/",
+   "summary_raw": "Summary The U.S. and Israel launched renewed strikes on Iran Friday, as President Donald Trump accused the Islamic Republic of plotting an escalating series of attacks, including chemical weapons attacks on Western population centers. &#8220;This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of...",
+   "source": "Daily Signal",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T01:16:04+00:00",
+   "collected": "2027-01-02T06:34:41.707329+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Διπλωματία",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Summary The U.S. and Israel launched renewed strikes on Iran Friday, as President Donald Trump accused the Islamic Republic of plotting an escalating series of attacks, including chemical weapons atta",
+   "angle": null,
+   "corroborated_by": [
+    "Breitbart"
+   ]
+  },
+  {
+   "id": "03ee26a35ea070a9",
+   "title": "Jeffries Vows Binding Bill to End Iran War Minutes After Trump Announces It",
+   "link": "https://www.breitbart.com/politics/2027/01/01/jeffries-vows-binding-bill-to-end-iran-war-minutes-after-trump-announces-it/",
+   "summary_raw": "<p>House Democrats will advance binding legislation early next week to end the \"reckless and costly war of choice in Iran,\" incoming House Speaker Hakeem Jeffries (D-NY) vowed Friday, roughly half an hour after President Donald Trump announced renewed strikes on the country.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2027/01/01/jeffries-vows-binding-bill-to-end-iran-war-minutes-after-trump-announces-it/\" rel=\"nofollow\">Jeffries Vows Binding Bill to End Iran War Minutes After Trump Announces It</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T01:01:14+00:00",
+   "collected": "2027-01-02T06:34:41.464667+00:00",
+   "keywords_hit": [
+    "trump",
+    "vance"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "House Democrats will advance binding legislation early next week to end the \"reckless and costly war of choice in Iran,\" incoming House Speaker Hakeem Jeffries (D-NY) vowed Friday, roughly half an hou",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal",
+    "Hungarian Conservative"
+   ]
+  },
+  {
+   "id": "a6df6e267be61a2b",
+   "title": "British PM Burnham Urged Trump to Consider 'Alternatives to Military Action' in Iran, Says Downing Street",
+   "link": "https://www.breitbart.com/europe/2027/01/01/british-pm-burnham-urged-trump-to-consider-alternatives-to-military-action-in-iran-says-downing-street/",
+   "summary_raw": "<p>British Prime Minsiter Andy Burnham spoke with U.S. President Donald Trump on Friday, urging his counterpart to consider \"alternatives to military action\" in Iran, Downing Street said.</p>\n<p>The post <a href=\"https://www.breitbart.com/europe/2027/01/01/british-pm-burnham-urged-trump-to-consider-alternatives-to-military-action-in-iran-says-downing-street/\" rel=\"nofollow\">British PM Burnham Urged Trump to Consider &#8216;Alternatives to Military Action&#8217; in Iran, Says Downing Street</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T00:55:03+00:00",
+   "collected": "2027-01-02T06:34:41.464336+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "British Prime Minsiter Andy Burnham spoke with U.S. President Donald Trump on Friday, urging his counterpart to consider \"alternatives to military action\" in Iran, Downing Street said. The post Britis",
+   "angle": null,
+   "corroborated_by": [
+    "Hungarian Conservative"
+   ]
+  },
+  {
+   "id": "76bcd81f0ebeb42e",
+   "title": "Trump on Iran Strikes: Declassified Intel Shows 'Absolute Duty to Act'",
+   "link": "https://www.breitbart.com/politics/2027/01/01/trump-iran-strikes-declassified-intelligence-absolute-duty-to-act/",
+   "summary_raw": "<p>Newly declassified intelligence on Iran will make clear to Congress and the world that \"I had an absolute duty to act,\" President Donald Trump said Friday in a statement announcing renewed U.S. strikes on the Islamic Republic.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2027/01/01/trump-iran-strikes-declassified-intelligence-absolute-duty-to-act/\" rel=\"nofollow\">Trump on Iran Strikes: Declassified Intel Shows &#8216;Absolute Duty to Act&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-02T00:34:14+00:00",
+   "collected": "2027-01-02T06:34:41.463996+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "Newly declassified intelligence on Iran will make clear to Congress and the world that \"I had an absolute duty to act,\" President Donald Trump said Friday in a statement announcing renewed U.S. strike",
+   "angle": null,
+   "corroborated_by": [
+    "Hungarian Conservative"
+   ]
+  },
+  {
+   "id": "dd7a2282608af107",
+   "title": "Trump Suggests Migration Deal with Democrats in 2027",
+   "link": "https://www.breitbart.com/immigration/2027/01/01/trump-suggests-migration-deal-with-democrats-in-2027/",
+   "summary_raw": "<p>President Donald Trump suggested on New Year's Eve that he could sign an immigration deal with the Democrats in 2027.</p>\n<p>The post <a href=\"https://www.breitbart.com/immigration/2027/01/01/trump-suggests-migration-deal-with-democrats-in-2027/\" rel=\"nofollow\">Trump Suggests Migration Deal with Democrats in 2027</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-01T23:57:21+00:00",
+   "collected": "2027-01-02T06:34:41.467824+00:00",
+   "keywords_hit": [
+    "trump"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "President Donald Trump suggested on New Year's Eve that he could sign an immigration deal with the Democrats in 2027. The post Trump Suggests Migration Deal with Democrats in 2027 appeared first on Br",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal",
+    "Hungarian Conservative"
+   ]
+  },
+  {
+   "id": "401732faf6ed40a9",
+   "title": "U.S., Israel Launch Major Strikes Against Iran — Supreme Leader Reportedly Targeted",
+   "link": "https://www.breitbart.com/politics/2027/01/01/u-s-israel-launch-major-strikes-against-iran-supreme-leader-reportedly-targeted/",
+   "summary_raw": "<p>The United States and Israel launched renewed military strikes against multiple targets in Iran on Friday, according to U.S. and Israeli officials, with Israel reportedly attempting to assassinate Iranian Supreme Leader Mojtaba Khamenei as explosions rocked cities across the Islamic Republic.</p>\n<p>The post <a href=\"https://www.breitbart.com/politics/2027/01/01/u-s-israel-launch-major-strikes-against-iran-supreme-leader-reportedly-targeted/\" rel=\"nofollow\">U.S., Israel Launch Major Strikes Against Iran — Supreme Leader Reportedly Targeted</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
+   "source": "Breitbart",
+   "side": "conservative_us",
+   "lang": "en",
+   "published": "2027-01-01T23:29:19+00:00",
+   "collected": "2027-01-02T06:34:41.461893+00:00",
+   "keywords_hit": [],
+   "category": "Διπλωματία",
+   "severity": 5,
+   "turkish_narrative": false,
+   "summary_el": "The United States and Israel launched renewed military strikes against multiple targets in Iran on Friday, according to U.S. and Israeli officials, with Israel reportedly attempting to assassinate Ira",
+   "angle": null,
+   "corroborated_by": [
+    "Daily Signal"
+   ]
+  },
   {
    "id": "3c227d94e306ab2d",
    "title": "Libya’s Prosecution Detains Four Syrians Over Migrant Smuggling Case in Tripoli",
@@ -286,6 +796,26 @@
    "severity": 4,
    "turkish_narrative": false,
    "summary_el": "Στην ημερήσια διαταγή του, ο υπουργός καταγράφει τα βήματα της «Ατζέντας 2030» στην εκπαίδευση, στους εξοπλισμούς και στη μέριμνα για το προσωπικό. Το άρθρο Ο Δένδιας δίνει προτεραιότητα στην επιχειρη",
+   "angle": null
+  },
+  {
+   "id": "55b95b32dd1c7d64",
+   "title": "Libya’s Attorney General Meets Parliament Speaker to Discuss Judicial Reforms",
+   "link": "https://libyareview.com/70695/libyas-attorney-general-meets-parliament-speaker-to-discuss-judicial-reforms/",
+   "summary_raw": "<p>Libya’s Attorney General met with the Speaker of the House of Representatives on Thursday, 31 December 2026, to discuss the economic impact of growing fuel smuggling activities, efforts to combat organised crime, and measures to strengthen judicial independence. According to a statement by the Attorney General’s Office, the meeting addressed the repercussions of increasing fuel [&#8230;]</p>\n<p>The post <a href=\"https://libyareview.com/70695/libyas-attorney-general-meets-parliament-speaker-to-discuss-judicial-reforms/\">Libya’s Attorney General Meets Parliament Speaker to Discuss Judicial Reforms</a> appeared first on <a href=\"https://libyareview.com\">LibyaReview</a>.</p>",
+   "source": "Libya Review",
+   "side": "north_africa",
+   "lang": "en",
+   "published": "2027-01-01T19:05:33+00:00",
+   "collected": "2027-01-02T06:34:02.405246+00:00",
+   "keywords_hit": [
+    "libya",
+    "smuggl"
+   ],
+   "category": "ΥΠΕΞ-Ανατ.Μεσόγειος",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Libya’s Attorney General met with the Speaker of the House of Representatives on Thursday, 31 December 2026, to discuss the economic impact of growing fuel smuggling activities, efforts to combat orga",
    "angle": null
   },
   {
@@ -1194,6 +1724,23 @@
    "angle": null
   },
   {
+   "id": "38b0dcc7afb1795e",
+   "title": "Iran expects Turkey at regional talks as US weighs new strikes - Turkish Minute",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUUcyMGNibHBDN3pqU0VRdVpwY0RJTjRzTDZNbEI1WFNkNE9kazJDNW1TamlYblVzTnp2dFVFemEtTWI4Zk51MEFyb0xWenhLclFsdG5WLVo4X0VyMjRkeXF5TWtPbTBuRFNTZVdXSXFCRXJKN0RUUTdEYjFFZEFzSnBHRE9FYVBMMEZIVWxXOFFaTlVQRzVVWUdWVDRGY3FFX0FrdmRzSQ?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQUUcyMGNibHBDN3pqU0VRdVpwY0RJTjRzTDZNbEI1WFNkNE9kazJDNW1TamlYblVzTnp2dFVFemEtTWI4Zk51MEFyb0xWenhLclFsdG5WLVo4X0VyMjRkeXF5TWtPbTBuRFNTZVdXSXFCRXJKN0RUUTdEYjFFZEFzSnBHRE9FYVBMMEZIVWxXOFFaTlVQRzVVWUdWVDRGY3FFX0FrdmRzSQ?oc=5\" target=\"_blank\">Iran expects Turkey at regional talks as US weighs new strikes</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Turkish Minute</font>",
+   "source": "Turkish Minute",
+   "side": "turkish_opposition",
+   "lang": "en",
+   "published": "2027-01-01T11:55:49+00:00",
+   "collected": "2027-01-02T06:33:43.503801+00:00",
+   "keywords_hit": [],
+   "category": "Διπλωματία",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Iran expects Turkey at regional talks as US weighs new strikes Turkish Minute",
+   "angle": null
+  },
+  {
    "id": "d238247b1d49341d",
    "title": "Δένδιας: «Το 2027 συνεχίζουμε να δημιουργούμε τις πιο ισχυρές Ένοπλες Δυνάμεις στην ιστορία της πατρίδας μας»",
    "link": "https://www.onalert.gr/enoples-dynameis/yetha/dendias-to-2027-synexizoume-na-dimiourgoume-tis-pio-isxyres-enoples-dynameis-stin-istoria-tis-patridas-mas/843345/",
@@ -1533,6 +2080,26 @@
    ]
   },
   {
+   "id": "bdeb3db76799c892",
+   "title": "Christianity Doesn’t Make Mortality Easy to Face - The Dispatch",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oZm1SaFlEMTV1d09yUTd6d3V2eGtVcWY1eVRMb1NaU01CRGs4MmZpU014WnF0ZEpfTVpMWk1tbzBRMVpvQkJkdDE2eWtUY1FPTDVSa2FHeVZZZWM0SDhDT3J0Y0p5Q0RaQXZzRDNSWnlPQQ?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE9oZm1SaFlEMTV1d09yUTd6d3V2eGtVcWY1eVRMb1NaU01CRGs4MmZpU014WnF0ZEpfTVpMWk1tbzBRMVpvQkJkdDE2eWtUY1FPTDVSa2FHeVZZZWM0SDhDT3J0Y0p5Q0RaQXZzRDNSWnlPQQ?oc=5\" target=\"_blank\">Christianity Doesn’t Make Mortality Easy to Face</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Dispatch</font>",
+   "source": "The Dispatch",
+   "side": "conservative_tt",
+   "lang": "en",
+   "published": "2027-01-01T06:03:22+00:00",
+   "collected": "2027-01-02T06:34:51.491699+00:00",
+   "keywords_hit": [
+    "christianity",
+    "christian"
+   ],
+   "category": "Συντηρητική Ατζέντα",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Christianity Doesn’t Make Mortality Easy to Face The Dispatch",
+   "angle": null
+  },
+  {
    "id": "76af19dc3c06e6ca",
    "title": "Κρήτη: Διάσωση περίπου 40 μεταναστών ΝΑ της Ιεράπετρας τα ξημερώματα της Πρωτοχρονιάς - iefimerida.gr",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUJCblBBZ1dwUXhDQkw1SGJIMGloLUNrdFJGT1hQSDNIVjd2anRidUZRRWtReUVaYTRLMHJfVzFJOXB0OUtocHY0VFZVeXREbllGWlZhSlduMmt2YXEtT3FpNllFdndUOFpzQzBROWVtMldZV0pjcUZ1MkE5aGYzUk1XMDJOblhsQnc?oc=5",
@@ -1768,6 +2335,33 @@
    "turkish_narrative": false,
    "summary_el": "Injustice to men won't save women",
    "angle": null
+  },
+  {
+   "id": "6fb9962cc56eceec",
+   "title": "Libya&039;s NOC hopeful regional countries responsible for oil blockade will lift it soon – Tripoli, Tripoli District - Liveuamap",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRldCZmI4Q3JtY2xYMm1Nc1lnWDVZaERkX2c4R3V4dzFmdEFNWF8yaVdKdWF0NGQ1WlU5Y3d4cXFjRzhjRzhNV09iYlZNdlF5SFlPS1FLWjRvOXM2bmZXM0FRNzJLNm5iZ3ZkdnVNWkFQa2gzT1RXcDdReVBfWHVrenk4TS1uOGxnbHZCUEVMNWp0SDRlQjJCLQ?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQRldCZmI4Q3JtY2xYMm1Nc1lnWDVZaERkX2c4R3V4dzFmdEFNWF8yaVdKdWF0NGQ1WlU5Y3d4cXFjRzhjRzhNV09iYlZNdlF5SFlPS1FLWjRvOXM2bmZXM0FRNzJLNm5iZ3ZkdnVNWkFQa2gzT1RXcDdReVBfWHVrenk4TS1uOGxnbHZCUEVMNWp0SDRlQjJCLQ?oc=5\" target=\"_blank\">Libya&039;s NOC hopeful regional countries responsible for oil blockade will lift it soon – Tripoli, Tripoli District</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Liveuamap</font>",
+   "source": "Liveuamap Middle East",
+   "side": "osint_middle_east",
+   "lang": "en",
+   "published": "2027-01-01T00:10:54+00:00",
+   "collected": "2027-01-02T06:34:42.531813+00:00",
+   "keywords_hit": [
+    "libya",
+    "tripoli"
+   ],
+   "category": "Ενέργεια",
+   "severity": 2,
+   "turkish_narrative": false,
+   "summary_el": "Libya&039;s NOC hopeful regional countries responsible for oil blockade will lift it soon – Tripoli, Tripoli District Liveuamap",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Τρίπολη",
+     "lat": 32.89,
+     "lon": 13.19
+    }
+   ]
   },
   {
    "id": "45ab38f757cc5259",
@@ -2900,6 +3494,42 @@
    "severity": 4,
    "turkish_narrative": true,
    "summary_el": "Τη δεύτερη δοκιμαστική πτήση του πραγματοποίησε στις 31 Δεκεμβρίου 2026 το KAAN-1 (P1), το δεύτερο πρωτότυπο του υπό ανάπτυξη τουρκικού μαχητικού πέμπτης γενιάς, μόλις επτά ημέρες μετά την παρθενική τ",
+   "angle": null
+  },
+  {
+   "id": "7db6d0d28c8f87a4",
+   "title": "Πάνω από 1.000 MW μπαταρίες στην Ελλάδα: Ο οδικός χάρτης για τα 7 GW και η πρόκληση των δικτύων - B2Green",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBQeGZTRl92U3FFM3pXUkd3TzNESENBd25NRE9PNWdfalZYVVpwNGVqWGNWY09MakxwTVVFX0t6X3RaM194MXgwUjZwWURINEpud0g2UjhuVlJpNExYMHpOa2hITDBTMEl0QjdfVzdUQ1ZKd3c4NmwweU9R?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTFBQeGZTRl92U3FFM3pXUkd3TzNESENBd25NRE9PNWdfalZYVVpwNGVqWGNWY09MakxwTVVFX0t6X3RaM194MXgwUjZwWURINEpud0g2UjhuVlJpNExYMHpOa2hITDBTMEl0QjdfVzdUQ1ZKd3c4NmwweU9R?oc=5\" target=\"_blank\">Πάνω από 1.000 MW μπαταρίες στην Ελλάδα: Ο οδικός χάρτης για τα 7 GW και η πρόκληση των δικτύων</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">B2Green</font>",
+   "source": "B2Green",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-31T15:20:37+00:00",
+   "collected": "2027-01-02T06:34:15.483761+00:00",
+   "keywords_hit": [
+    "ελλάδα"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Πάνω από 1.000 MW μπαταρίες στην Ελλάδα: Ο οδικός χάρτης για τα 7 GW και η πρόκληση των δικτύων B2Green",
+   "angle": null
+  },
+  {
+   "id": "9e0424f488074aed",
+   "title": "Φόρος μεταβίβασης ακινήτων 15% από 1η Ιουλίου 2027: Ποιοι πληρώνουν, τι ισχύει για Golden Visa και προσύμφωνα - B2Green",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hbkkyWXYzVkkxUFRJbkJ1TncwT08yNktFQ1BzNUlUUmRuWWF1TzFPSlptdnJPRXV5QUs1ZHM3M0JnQlRncHRfZEg4NmtZck0xU3V2akJucHlBSnVCWTdnTDNJbjZHRFZTcWthTzJmclQ?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE9hbkkyWXYzVkkxUFRJbkJ1TncwT08yNktFQ1BzNUlUUmRuWWF1TzFPSlptdnJPRXV5QUs1ZHM3M0JnQlRncHRfZEg4NmtZck0xU3V2akJucHlBSnVCWTdnTDNJbjZHRFZTcWthTzJmclQ?oc=5\" target=\"_blank\">Φόρος μεταβίβασης ακινήτων 15% από 1η Ιουλίου 2027: Ποιοι πληρώνουν, τι ισχύει για Golden Visa και προσύμφωνα</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">B2Green</font>",
+   "source": "B2Green",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-31T15:05:10+00:00",
+   "collected": "2027-01-02T06:34:15.484700+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Φόρος μεταβίβασης ακινήτων 15% από 1η Ιουλίου 2027: Ποιοι πληρώνουν, τι ισχύει για Golden Visa και προσύμφωνα B2Green",
    "angle": null
   },
   {
@@ -7605,6 +8235,26 @@
    "angle": null
   },
   {
+   "id": "369d1acf616e7e8d",
+   "title": "Μπαταρίες έως 10 MW στον ΔΕΔΔΗΕ: Η εγγυητική των 500.000 ευρώ και το ξεκαθάρισμα του Ιανουαρίου - B2Green",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hTURES1BIRkdoQXZvamNGWVdFZ0JBalJsc3BJYUYtLWRjUVdmX3BuRHd3ZWZjb09WbHctbElpWHI0empLUXhPd1hIdy1mamtpa0ViaVU2SWNFaWlZWFlEQTFoTW1aODRmUVJoRzZ1S2J1SnE1QmZYUDVycw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5hTURES1BIRkdoQXZvamNGWVdFZ0JBalJsc3BJYUYtLWRjUVdmX3BuRHd3ZWZjb09WbHctbElpWHI0empLUXhPd1hIdy1mamtpa0ViaVU2SWNFaWlZWFlEQTFoTW1aODRmUVJoRzZ1S2J1SnE1QmZYUDVycw?oc=5\" target=\"_blank\">Μπαταρίες έως 10 MW στον ΔΕΔΔΗΕ: Η εγγυητική των 500.000 ευρώ και το ξεκαθάρισμα του Ιανουαρίου</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">B2Green</font>",
+   "source": "B2Green",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-30T16:00:17+00:00",
+   "collected": "2027-01-02T06:34:15.487563+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Μπαταρίες έως 10 MW στον ΔΕΔΔΗΕ: Η εγγυητική των 500.000 ευρώ και το ξεκαθάρισμα του Ιανουαρίου B2Green",
+   "angle": null,
+   "corroborated_by": [
+    "Energypress"
+   ]
+  },
+  {
    "id": "b25f89d6f8da28f1",
    "title": "US-Iran war, Hormuz turmoil, OPEC fractures: 2026 in review - Al-Monitor",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYk1sR0YxNzNpbEgzeW9OQnVFYk1WV29nTFF5NVlDR2tONlpENWpRcFFfX0JaeXVxbEk3NmdRWGZBUTJGYmw5LVZnSm51WjBVWFBDRE9XbU81RUJTcFdXMm5SdFRtd3hLZVZrTmVRb0VfSW1Yd0pwdjRicmFaUzZhclV4ZDh6UFNTa1pIYmV2eU82VDhUZ2ZXbnA3Vno2QkE?oc=5",
@@ -8646,6 +9296,28 @@
    "angle": null,
    "corroborated_by": [
     "Anadolu Agency (EN)"
+   ]
+  },
+  {
+   "id": "8ed8f0621e7d0c1a",
+   "title": "Μπαταρίες προστίθενται σε έργο φωτοβολταϊκών ενεργειακής κοινότητας στη Λάρισα - Energypress",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzIyTm5NbGUyZWpGRm9WT0xoN1oyZUFFMXBwcEJXX3pmLTJUYk9OQzdTZWN6N09TejdLMXg0MHVkZzFiNlREaWg2Uk5rSjF1a0FkTUZWWWh5ekExVnAzX2pVRER6RG5pdUsyak5uN1h2QW1NaGdMQlNqcDlMcktPa1l5b2xOWHV0UE9vNEpJblVOTU1tS3BrdHdtelNtYjJHSjA2bnZxcGc2MlU?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzIyTm5NbGUyZWpGRm9WT0xoN1oyZUFFMXBwcEJXX3pmLTJUYk9OQzdTZWN6N09TejdLMXg0MHVkZzFiNlREaWg2Uk5rSjF1a0FkTUZWWWh5ekExVnAzX2pVRER6RG5pdUsyak5uN1h2QW1NaGdMQlNqcDlMcktPa1l5b2xOWHV0UE9vNEpJblVOTU1tS3BrdHdtelNtYjJHSjA2bnZxcGc2MlU?oc=5\" target=\"_blank\">Μπαταρίες προστίθενται σε έργο φωτοβολταϊκών ενεργειακής κοινότητας στη Λάρισα</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Energypress</font>",
+   "source": "Energypress",
+   "side": "greek_energy",
+   "lang": "el",
+   "published": "2026-12-30T11:40:46+00:00",
+   "collected": "2027-01-02T06:34:11.248466+00:00",
+   "keywords_hit": [
+    "φωτοβολταϊκ"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Μπαταρίες προστίθενται σε έργο φωτοβολταϊκών ενεργειακής κοινότητας στη Λάρισα Energypress",
+   "angle": null,
+   "corroborated_by": [
+    "B2Green"
    ]
   },
   {
@@ -11949,6 +12621,23 @@
    "angle": null
   },
   {
+   "id": "1ca2eadc09246d5d",
+   "title": "Άλμα 8,4% στις τιμές ρεύματος Ιανουαρίου- Οι αυξομειώσεις στα τιμολόγια ανά χρώμα - B2Green",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1Wd1QyZHd3amhOTkdXREVEN2E0a0dBbG9fQ0tnaFNJaTI0NDFMMExkWmdIWmRQaUkzc2JOalBUTUphalF2OUhZZWpBbkZDMzZ4WVMzX0RvWWZFb2k4dkNNdWoxaUNSbGwyOGNZMFpITHJGWEt2RUpv?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE1Wd1QyZHd3amhOTkdXREVEN2E0a0dBbG9fQ0tnaFNJaTI0NDFMMExkWmdIWmRQaUkzc2JOalBUTUphalF2OUhZZWpBbkZDMzZ4WVMzX0RvWWZFb2k4dkNNdWoxaUNSbGwyOGNZMFpITHJGWEt2RUpv?oc=5\" target=\"_blank\">Άλμα 8,4% στις τιμές ρεύματος Ιανουαρίου- Οι αυξομειώσεις στα τιμολόγια ανά χρώμα</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">B2Green</font>",
+   "source": "B2Green",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-29T16:15:10+00:00",
+   "collected": "2027-01-02T06:34:15.483569+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Άλμα 8,4% στις τιμές ρεύματος Ιανουαρίου- Οι αυξομειώσεις στα τιμολόγια ανά χρώμα B2Green",
+   "angle": null
+  },
+  {
    "id": "c3478d2409b93290",
    "title": "Ισπανία: Τουλάχιστον 5.700 πρόσφυγες και μετανάστες έχασαν τη ζωή τους το 2026 προσπαθώντας να φθάσουν στη χώρα",
    "link": "https://www.ertnews.gr/eidiseis/diethni/ispania-toulaxiston-5-700-prosfyges-kai-metanastes-exasan-ti-zoi-tous-to-2026-prospathontas-na-fthasoun-sti-xora/",
@@ -12411,6 +13100,25 @@
    ]
   },
   {
+   "id": "8672099449e78ffb",
+   "title": "Στεγαστικά δάνεια: Οι τρεις αυξήσεις επιτοκίων της ΕΚΤ το 2026 και η θέση της Ελλάδας - B2Green",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wQlFIWDhVTG1hU1ZWa0NqQl95anpWVFVqejhINUs2ODEyS2N6blphNkpFX0x2YVE3OUt1STdRZlcxOFpWdElscGdDU2VaVUN4cjR6YlJ2TUFTRkJiN0RWelFJNFVzQmV6cTZyTzRHNWV3dWs?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE1wQlFIWDhVTG1hU1ZWa0NqQl95anpWVFVqejhINUs2ODEyS2N6blphNkpFX0x2YVE3OUt1STdRZlcxOFpWdElscGdDU2VaVUN4cjR6YlJ2TUFTRkJiN0RWelFJNFVzQmV6cTZyTzRHNWV3dWs?oc=5\" target=\"_blank\">Στεγαστικά δάνεια: Οι τρεις αυξήσεις επιτοκίων της ΕΚΤ το 2026 και η θέση της Ελλάδας</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">B2Green</font>",
+   "source": "B2Green",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-29T12:37:55+00:00",
+   "collected": "2027-01-02T06:34:15.486133+00:00",
+   "keywords_hit": [
+    "ελλάδα"
+   ],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Στεγαστικά δάνεια: Οι τρεις αυξήσεις επιτοκίων της ΕΚΤ το 2026 και η θέση της Ελλάδας B2Green",
+   "angle": null
+  },
+  {
    "id": "87e596868cfcd107",
    "title": "Trump’s Way of Doing Things Is Over - American Enterprise Institute - AEI",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54QzktX1VUU1Bpamc2Wm1PeXBFLVl3ZEhyTm83WGlDa1huOXRELUxXLXc3NmNvSGk4ODVzMnlwVUs2MWNNeDdUX2xINFJ4aktWbWkwazZpajBDMWVqV2pMaDZlcTVIZ1FvYTFwOHIteEx5LVpS?oc=5",
@@ -12479,6 +13187,32 @@
     "Cretalive",
     "Nea Kriti",
     "Χρόνος (Κομοτηνή)"
+   ]
+  },
+  {
+   "id": "d367718a240a5d65",
+   "title": "Μπασιάς: Τι σηματοδοτεί η αποχώρηση της ExxonMobil από την Κρήτη; (Aud.) - Defence-point.gr",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbEdheU5ZSC1lbXZNa0wxQ1hxTnpRNkJkMGVERndoUEdCaUtFN3ozSU95d2ZXQnV3QU1Yd1pzcXROSTd6aVZRUnB2RkxDOG4yT2UwbEMwWkhRUWRmbm5GUm5POWp4M2VMTFpDQTBXdE1sR1ZINk9Lb004cjJtQS1ZQjZvY2xUQkhoLVUtR3hxamY1dFYwVWlxOW9FTmtmZw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxPbEdheU5ZSC1lbXZNa0wxQ1hxTnpRNkJkMGVERndoUEdCaUtFN3ozSU95d2ZXQnV3QU1Yd1pzcXROSTd6aVZRUnB2RkxDOG4yT2UwbEMwWkhRUWRmbm5GUm5POWp4M2VMTFpDQTBXdE1sR1ZINk9Lb004cjJtQS1ZQjZvY2xUQkhoLVUtR3hxamY1dFYwVWlxOW9FTmtmZw?oc=5\" target=\"_blank\">Μπασιάς: Τι σηματοδοτεί η αποχώρηση της ExxonMobil από την Κρήτη; (Aud.)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Defence-point.gr</font>",
+   "source": "Defence Point",
+   "side": "greek_defense",
+   "lang": "el",
+   "published": "2026-12-29T11:45:58+00:00",
+   "collected": "2027-01-02T06:33:46.492719+00:00",
+   "keywords_hit": [
+    "exxon"
+   ],
+   "category": "Ενέργεια",
+   "severity": 4,
+   "turkish_narrative": false,
+   "summary_el": "Μπασιάς: Τι σηματοδοτεί η αποχώρηση της ExxonMobil από την Κρήτη; (Aud.) Defence-point.gr",
+   "angle": null,
+   "locations": [
+    {
+     "name": "Κρήτη",
+     "lat": 35.24,
+     "lon": 24.81
+    }
    ]
   },
   {
@@ -15154,6 +15888,23 @@
    ]
   },
   {
+   "id": "eee4abdfbfb275dc",
+   "title": "Γιατί η μείωση των ΥΚΩ κατά 50% κινδυνεύει να εξανεμιστεί από τον πρώτο λογαριασμό ρεύματος του 2027 - B2Green",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XSUJ5eVJKYS1LaEdQYVc0bkR3REtnRlNrWHJlWkpZTUU4YnhYZnQ2cnNnaWMzcktGRlpKT3FVd3FIZU50LUJXcDRoeVNackhNTDktN3lzVUVCbndDOXJBYVhSb09ETXhSbElLajVpMGpUQQ?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMickFVX3lxTE5XSUJ5eVJKYS1LaEdQYVc0bkR3REtnRlNrWHJlWkpZTUU4YnhYZnQ2cnNnaWMzcktGRlpKT3FVd3FIZU50LUJXcDRoeVNackhNTDktN3lzVUVCbndDOXJBYVhSb09ETXhSbElLajVpMGpUQQ?oc=5\" target=\"_blank\">Γιατί η μείωση των ΥΚΩ κατά 50% κινδυνεύει να εξανεμιστεί από τον πρώτο λογαριασμό ρεύματος του 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">B2Green</font>",
+   "source": "B2Green",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-28T16:50:22+00:00",
+   "collected": "2027-01-02T06:34:15.486324+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Γιατί η μείωση των ΥΚΩ κατά 50% κινδυνεύει να εξανεμιστεί από τον πρώτο λογαριασμό ρεύματος του 2027 B2Green",
+   "angle": null
+  },
+  {
    "id": "6cbd40121921d432",
    "title": "Ο Κικίλιας ανακοίνωσε τη διάθεση τριών οχημάτων ακτινοσκόπησης στο Λιμενικό",
    "link": "https://flight.com.gr/limeniko-x-ray-vans/?utm_source=rss&utm_medium=rss&utm_campaign=limeniko-x-ray-vans",
@@ -16666,6 +17417,23 @@
    ]
   },
   {
+   "id": "acbfa0b15e18af02",
+   "title": "Επενδυτικό πλάνο ΔΕΗ 2026–2030: Χάρτης των 11 συμφωνιών και του πλάνου των 24 δισ. ευρώ - B2Green",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xbzFPWWZzRVVfOHZINkpaMHloTFEwZERZSW5FNlBpeUJicFA0dGR5dUdqNGF4MDVtOXc3UmN1N09mUkdYbUNfek5qbEh0VXBnZ3prdFdFaldvYnNkc2FPblQtVl9QOHVlTU1RMXdDUmdzU05hSGYwSXdUZw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE0xbzFPWWZzRVVfOHZINkpaMHloTFEwZERZSW5FNlBpeUJicFA0dGR5dUdqNGF4MDVtOXc3UmN1N09mUkdYbUNfek5qbEh0VXBnZ3prdFdFaldvYnNkc2FPblQtVl9QOHVlTU1RMXdDUmdzU05hSGYwSXdUZw?oc=5\" target=\"_blank\">Επενδυτικό πλάνο ΔΕΗ 2026–2030: Χάρτης των 11 συμφωνιών και του πλάνου των 24 δισ. ευρώ</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">B2Green</font>",
+   "source": "B2Green",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-28T07:23:49+00:00",
+   "collected": "2027-01-02T06:34:15.484504+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Επενδυτικό πλάνο ΔΕΗ 2026–2030: Χάρτης των 11 συμφωνιών και του πλάνου των 24 δισ. ευρώ B2Green",
+   "angle": null
+  },
+  {
    "id": "24918c08c2e10f25",
    "title": "Naval Group: Έξι μήνες ταχύτερος ο εξοπλισμός της φρεγάτας «Φορμίων» – Στις 13 οι παραγγελίες φρεγατών FDI",
    "link": "https://www.protothema.gr/economy/article/1933898/naval-group-exi-mines-tahuteros-o-exoplismos-tis-fregatas-formion-stis-13-oi-paraggelies-fregaton-fdi/?utm_source=rss",
@@ -17814,6 +18582,23 @@
    "severity": 3,
    "turkish_narrative": false,
    "summary_el": "The Pentagon must return several transgender troops to duty under the opposite-sex \"gender markers\" listed on their pre-Trump records, U.S. District Judge Ana Reyes ruled Saturday. The post Biden Judg",
+   "angle": null
+  },
+  {
+   "id": "0a94a8146764fcad",
+   "title": "Τέλος στον «ενεργειακό τουρισμό» των 3 δισ. ευρώ: Πότε κλειδώνει το ΑΦΜ στον πάροχο ρεύματος - B2Green",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92cGxEQ3JVTjQ4RFg1anV6X0IySmlvWmEzcGp4RlhWSFFIQmRrQXF1REMtY0pWUWt4c1hpYW83T1h2Qmc1R2E4X2VKaEFUT3dqUS1XNTlJcFR3Q2ZsMm41WXVKb0xnbVJ5WWlqVjNFaHlSNEo0MmtkMw?oc=5",
+   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE92cGxEQ3JVTjQ4RFg1anV6X0IySmlvWmEzcGp4RlhWSFFIQmRrQXF1REMtY0pWUWt4c1hpYW83T1h2Qmc1R2E4X2VKaEFUT3dqUS1XNTlJcFR3Q2ZsMm41WXVKb0xnbVJ5WWlqVjNFaHlSNEo0MmtkMw?oc=5\" target=\"_blank\">Τέλος στον «ενεργειακό τουρισμό» των 3 δισ. ευρώ: Πότε κλειδώνει το ΑΦΜ στον πάροχο ρεύματος</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">B2Green</font>",
+   "source": "B2Green",
+   "side": "green_greek",
+   "lang": "el",
+   "published": "2026-12-27T15:34:29+00:00",
+   "collected": "2027-01-02T06:34:15.485939+00:00",
+   "keywords_hit": [],
+   "category": "Πράσινη Ενέργεια-Περιβάλλον",
+   "severity": 3,
+   "turkish_narrative": false,
+   "summary_el": "Τέλος στον «ενεργειακό τουρισμό» των 3 δισ. ευρώ: Πότε κλειδώνει το ΑΦΜ στον πάροχο ρεύματος B2Green",
    "angle": null
   },
   {
@@ -21731,535 +22516,6 @@
      "name": "Άγκυρα",
      "lat": 39.93,
      "lon": 32.86
-    }
-   ]
-  },
-  {
-   "id": "8856f98b576f9ee5",
-   "title": "Νότια Κορέα: Ξεκινά τις εργασίες για την κατασκευή πυρηνοκίνητου υποβρυχίου",
-   "link": "https://www.onalert.gr/eksoplismoi/notia-korea-ksekina-tis-ergasies-gia-tin-kataskeyi-pyrinokinitou-ypovryxiou/842388/",
-   "summary_raw": "Η Σεούλ βρίσκεται σε διαβουλεύσεις με την Ουάσινγκτον για την προμήθεια των απαραίτητων πυρηνικών καυσίμων",
-   "source": "OnAlert",
-   "side": "greek_defense",
-   "lang": "el",
-   "published": "2026-12-26T06:10:24+00:00",
-   "collected": "2026-12-26T13:16:07.116308+00:00",
-   "keywords_hit": [
-    "πυρηνικ"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Η Σεούλ βρίσκεται σε διαβουλεύσεις με την Ουάσινγκτον για την προμήθεια των απαραίτητων πυρηνικών καυσίμων",
-   "angle": null,
-   "corroborated_by": [
-    "Philenews",
-    "in.gr",
-    "Καθημερινή"
-   ]
-  },
-  {
-   "id": "1bd9c7e145b6ce3e",
-   "title": "Οφέλη στην τσέπη από την ηλεκτρική διασύνδεση νησιών: Στο 1 δισ. ευρώ ετησίως το όφελος -Μείωση των ΥΚΩ από την 1η Ιανουαρίου - iefimerida.gr",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrWnJ0MmJ4ZWRSMVEtcFQxeFB1SEpLTzdpeXZ2cU5WYlItZW9oTG5ESFlUclUzLUpEVUw4b2hCbC11YjMzX3JpdkJENUgtYzNiTVhJSHgxWXFNOXpjU3JYeGdreFlmQXJ2WDRkdXd1UGY?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBrWnJ0MmJ4ZWRSMVEtcFQxeFB1SEpLTzdpeXZ2cU5WYlItZW9oTG5ESFlUclUzLUpEVUw4b2hCbC11YjMzX3JpdkJENUgtYzNiTVhJSHgxWXFNOXpjU3JYeGdreFlmQXJ2WDRkdXd1UGY?oc=5\" target=\"_blank\">Οφέλη στην τσέπη από την ηλεκτρική διασύνδεση νησιών: Στο 1 δισ. ευρώ ετησίως το όφελος -Μείωση των ΥΚΩ από την 1η Ιανουαρίου</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iefimerida.gr</font>",
-   "source": "iefimerida",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-12-26T06:04:38+00:00",
-   "collected": "2026-12-26T13:16:57.257965+00:00",
-   "keywords_hit": [
-    "διασύνδεση"
-   ],
-   "category": "Πράσινη Ενέργεια-Περιβάλλον",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Οφέλη στην τσέπη από την ηλεκτρική διασύνδεση νησιών: Στο 1 δισ. ευρώ ετησίως το όφελος -Μείωση των ΥΚΩ από την 1η Ιανουαρίου iefimerida.gr",
-   "angle": null
-  },
-  {
-   "id": "04f223578b08b17a",
-   "title": "Ορκωμοσία και εξελίξεις μελών ΔΕΠ στο Δημοκρίτειο Πανεπιστήμιο Θράκης - xronos.gr",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2VscU5paHhyckcySGFfbmdlZldmWVJzUGpPQ3dSbHdFd25JX2F4VDN2Zm02Q2RnY2YyN2lFdFBDMnpWRF9ZTEhCRkJ0dVJXY2NybXR4eHBKc1NzTjM0NExOY3VsX2o0NHMxOFY4eXB1MktmdFhVVkI1QTczbl9adXgxRW9lN3lZZUptcDJNYzg3eS1WQlZmLUM5SQ?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ2VscU5paHhyckcySGFfbmdlZldmWVJzUGpPQ3dSbHdFd25JX2F4VDN2Zm02Q2RnY2YyN2lFdFBDMnpWRF9ZTEhCRkJ0dVJXY2NybXR4eHBKc1NzTjM0NExOY3VsX2o0NHMxOFY4eXB1MktmdFhVVkI1QTczbl9adXgxRW9lN3lZZUptcDJNYzg3eS1WQlZmLUM5SQ?oc=5\" target=\"_blank\">Ορκωμοσία και εξελίξεις μελών ΔΕΠ στο Δημοκρίτειο Πανεπιστήμιο Θράκης</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">xronos.gr</font>",
-   "source": "Χρόνος (Κομοτηνή)",
-   "side": "thrace_greek",
-   "lang": "el",
-   "published": "2026-12-26T06:02:13+00:00",
-   "collected": "2026-12-26T13:16:07.570455+00:00",
-   "keywords_hit": [
-    "θράκη"
-   ],
-   "category": "Θράκη",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Ορκωμοσία και εξελίξεις μελών ΔΕΠ στο Δημοκρίτειο Πανεπιστήμιο Θράκης xronos.gr",
-   "angle": null,
-   "corroborated_by": [
-    "Παρατηρητής της Θράκης"
-   ],
-   "locations": [
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "513d3e2f1680063d",
-   "title": "Δήμος Αλεξανδρούπολης: Νέοι γνώρισαν την παράδοση της Θράκης μέσα από τον χορό - xronos.gr",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzVaMmNWR3QtUlhRSDFmWC1GTkFkT05YVW5td1JRaVF1d2xSRnI2VjNJUWZYRDJFT3BSX1Z2QW1zX2h1YnVvNUVCa013WmxDZjNISE9lN1pybVhMTVpmMEhvMk52S1VPWmtOVFZ2bmpkVklGT1JpVGtGWjVCRGZIS19yMU0wUnc5SUJSLWIxQWg0bll2RkxZNm1DTklaeFhzM01LTUVkaEE?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzVaMmNWR3QtUlhRSDFmWC1GTkFkT05YVW5td1JRaVF1d2xSRnI2VjNJUWZYRDJFT3BSX1Z2QW1zX2h1YnVvNUVCa013WmxDZjNISE9lN1pybVhMTVpmMEhvMk52S1VPWmtOVFZ2bmpkVklGT1JpVGtGWjVCRGZIS19yMU0wUnc5SUJSLWIxQWg0bll2RkxZNm1DTklaeFhzM01LTUVkaEE?oc=5\" target=\"_blank\">Δήμος Αλεξανδρούπολης: Νέοι γνώρισαν την παράδοση της Θράκης μέσα από τον χορό</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">xronos.gr</font>",
-   "source": "Χρόνος (Κομοτηνή)",
-   "side": "thrace_greek",
-   "lang": "el",
-   "published": "2026-12-26T06:02:10+00:00",
-   "collected": "2026-12-26T13:16:07.572637+00:00",
-   "keywords_hit": [
-    "θράκη"
-   ],
-   "category": "Θράκη",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Δήμος Αλεξανδρούπολης: Νέοι γνώρισαν την παράδοση της Θράκης μέσα από τον χορό xronos.gr",
-   "angle": null,
-   "corroborated_by": [
-    "Παρατηρητής της Θράκης"
-   ],
-   "locations": [
-    {
-     "name": "Αλεξανδρούπολη",
-     "lat": 40.85,
-     "lon": 25.87
-    },
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "9a18052f205f12e3",
-   "title": "New military pay package unveiled",
-   "link": "https://www.ekathimerini.com/economy/1325450/new-military-pay-package-unveiled/",
-   "summary_raw": "Defense minister Nikos Dendias announced six measures on Wednesday to increase armed forces personnel’s income and benefits, describing a €116 million package financed almost entirely through savings from military restructuring and spending cuts.",
-   "source": "Kathimerini (EN)",
-   "side": "greek_media",
-   "lang": "en",
-   "published": "2026-12-26T06:00:46+00:00",
-   "collected": "2026-12-26T13:16:01.093000+00:00",
-   "keywords_hit": [
-    "dendias"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Defense minister Nikos Dendias announced six measures on Wednesday to increase armed forces personnel’s income and benefits, describing a €116 million package financed almost entirely through savings ",
-   "angle": null
-  },
-  {
-   "id": "03be4f4e7c4e81ce",
-   "title": "Επιδοτούμενη απ’ την Περιφέρεια ΑΜΘ η αεροπορική σύνδεση Αλεξανδρούπολης- Καρλσρούης, ανακοίνωσε ο Χ.Τοψίδης – Άγνωστο πόσα θα πάρει η Ryanair",
-   "link": "https://www.evros-news.gr/2026/12/26/epidotoumeni-ap-tin-perifereia-amth-i-aeroporiki-syndesi-alexandroupolis-karlsrouis-anakoinose-o-ch-topsidis-agnosto-posa-tha-parei-i-ryanair/",
-   "summary_raw": "Επιδοτούμενη από την Περιφέρεια Ανατολικής Μακεδονίας και Θράκης θα είναι η  αεροπορική σύνδεση του αεροδρομίου &#8220;Δημόκριτος&#8221; Αλεξανδρούπολης με την Καρλσρούη και το αεροδρόμιο Μπάντεν-Μπάντεν. Αυτό [&#8230;]",
-   "source": "Evros News",
-   "side": "thrace_greek",
-   "lang": "el",
-   "published": "2026-12-26T06:00:00+00:00",
-   "collected": "2026-12-26T06:01:09.428930+00:00",
-   "keywords_hit": [
-    "θράκη"
-   ],
-   "category": "Θράκη",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Επιδοτούμενη από την Περιφέρεια Ανατολικής Μακεδονίας και Θράκης θα είναι η αεροπορική σύνδεση του αεροδρομίου “Δημόκριτος” Αλεξανδρούπολης με την Καρλσρούη και το αεροδρόμιο Μπάντεν-Μπάντεν. Αυτό […]",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Αλεξανδρούπολη",
-     "lat": 40.85,
-     "lon": 25.87
-    },
-    {
-     "name": "Θράκη",
-     "lat": 41.1,
-     "lon": 25.5
-    }
-   ]
-  },
-  {
-   "id": "f6040fe20c0987ff",
-   "title": "The Case Against Mandatory Climate Reporting - The Centre for Policy Studies",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwM0toMnY1U21LTy0yTTVTZWE0bHRJT1RJQTZvRk5DYkg4dzh5Zm9xLXhoUld2ZlE2YzU0RkZXbkxhaUszdnYydTJZenFNR3MtZ05HNnNMVEVQc3RJUk1wVUJpSndSdVBmMnlHSjRadWRha2hTdG5nbGU4U2RBdw?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBwM0toMnY1U21LTy0yTTVTZWE0bHRJT1RJQTZvRk5DYkg4dzh5Zm9xLXhoUld2ZlE2YzU0RkZXbkxhaUszdnYydTJZenFNR3MtZ05HNnNMVEVQc3RJUk1wVUJpSndSdVBmMnlHSjRadWRha2hTdG5nbGU4U2RBdw?oc=5\" target=\"_blank\">The Case Against Mandatory Climate Reporting</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The Centre for Policy Studies</font>",
-   "source": "Centre for Policy Studies",
-   "side": "conservative_tt",
-   "lang": "en",
-   "published": "2026-12-26T05:51:30+00:00",
-   "collected": "2026-12-30T22:11:48.013387+00:00",
-   "keywords_hit": [
-    "climate"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "The Case Against Mandatory Climate Reporting The Centre for Policy Studies",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart"
-   ]
-  },
-  {
-   "id": "0253ec811973f997",
-   "title": "The year the left’s lies about Israel finally fell apart",
-   "link": "https://www.spiked-online.com/2026/12/26/the-year-the-lefts-lies-about-israel-finally-fell-apart/",
-   "summary_raw": "<p>The post <a href=\"https://www.spiked-online.com/2026/12/26/the-year-the-lefts-lies-about-israel-finally-fell-apart/\">The year the left’s lies about Israel finally fell apart</a> appeared first on <a href=\"https://www.spiked-online.com\">spiked</a>.</p>",
-   "source": "Spiked",
-   "side": "conservative_uk",
-   "lang": "en",
-   "published": "2026-12-26T05:38:09+00:00",
-   "collected": "2026-12-26T13:17:04.775272+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "The post The year the left’s lies about Israel finally fell apart appeared first on spiked .",
-   "angle": null
-  },
-  {
-   "id": "2ffdf662d550b2a4",
-   "title": "Η Νότια Κορέα θα ξεκινήσει άμεσα τις εργασίες κατασκευής πυρηνοκίνητου υποβρυχίου",
-   "link": "https://www.ertnews.gr/eidiseis/diethni/i-notia-korea-tha-ksekinisei-amesa-tis-ergasies-kataskeyis-pyrinokinitou-ypovryxiou/",
-   "summary_raw": "<img alt=\"\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"434\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/12/naval-group-attack-class-submarine-3-e08e-768x434-1.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"768\" /><p>Η Νότια Κορέα θα ξεκινήσει άμεσα τις εργασίες κατασκευής πυρηνοκίνητου υποβρυχίου ενώ η Σεούλ συνεχίζει τις συνομιλίες με την Ουάσινγκτον για να εξασφαλίσει πυρηνικά καύσιμα για το σκάφος, δήλωσε σήμερα ο πρόεδρος Λι Τζάε Μιουνγκ. «Έχουμε ήδη ξεκινήσει τη διαδικασία κατασκευής», δήλωσε ο Λι σε ανάρτηση στο Χ. «Τώρα εξασφαλίζουμε τον προϋπολογισμό και ξεκινάμε τον ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/diethni/i-notia-korea-tha-ksekinisei-amesa-tis-ergasies-kataskeyis-pyrinokinitou-ypovryxiou/\" title=\"Η Νότια Κορέα θα ξεκινήσει άμεσα τις εργασίες κατασκευής πυρηνοκίνητου υποβρυχίου\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-12-26T05:33:00+00:00",
-   "collected": "2026-12-26T06:01:02.328793+00:00",
-   "keywords_hit": [
-    "πυρηνικ"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Η Νότια Κορέα θα ξεκινήσει άμεσα τις εργασίες κατασκευής πυρηνοκίνητου υποβρυχίου ενώ η Σεούλ συνεχίζει τις συνομιλίες με την Ουάσινγκτον για να εξασφαλίσει πυρηνικά καύσιμα για το σκάφος, δήλωσε σήμε",
-   "angle": null
-  },
-  {
-   "id": "99f8205447b10b61",
-   "title": "Two tankers hit naval mines in western part of Hormuz, IRGC says",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says",
-   "summary_raw": "<article class=\"live-blog-update default clearfix\">\n\n  \n      <h2>\n      <a href=\"https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-naval-mines-western-part-hormuz-irgc-says\" rel=\"bookmark\">\n<span class=\"field field-title\">Two tankers hit naval mines in western part of Hormuz, IRGC says</span>\n</a>\n    </h2>\n    \n\n        \n    <div class=\"content\">\n                <div class=\"field field-field-text\"><p>The Islamic Revolutionary Guard Corps (IRGC) has said that two oil tankers exploded and caught fire in the western part of the strategic Strait of Hormuz after hitting naval mines, according to a statement cited by Iran's Mehr news agency.</p>\n\n<p>The IRGC Navy's Public Relations Office said on Saturday that the two incidents bring the total number of oil tankers that have struck naval mines in the Strait of Hormuz in the past 24 hours to four.</p>\n\n<p>Mehr said the two oil tankers navigating under the protection and escort of the US military fighter jets were attempting to covertly transport smuggled oil through the Strait of Hormuz.</p>\n</div>\n      \n  </div>\n\n</article>",
-   "source": "Middle East Eye",
-   "side": "international",
-   "lang": "en",
-   "published": "2026-12-26T05:19:08+00:00",
-   "collected": "2026-12-26T13:16:19.527087+00:00",
-   "keywords_hit": [
-    "smuggl"
-   ],
-   "category": "Ενέργεια",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Two tankers hit naval mines in western part of Hormuz, IRGC says The Islamic Revolutionary Guard Corps (IRGC) has said that two oil tankers exploded and caught fire in the western part of the strategi",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Ορμούζ",
-     "lat": 26.57,
-     "lon": 56.25
-    }
-   ]
-  },
-  {
-   "id": "a473cce8f5e144b7",
-   "title": "Στέιτ Ντιπάρτμεντ στην «Κ» για τους S-400:  Απαιτούνται συγκεκριμένες νομικές και θεσμικές διαδικασίες",
-   "link": "https://www.kathimerini.gr/world/564678013/steit-ntipartment-stin-k-gia-toys-s-400-apaitoyntai-sygkekrimenes-nomikes-kai-thesmikes-diadikasies/",
-   "summary_raw": "Η αμερικανική πλευρά δεν έχει ακόμη πλήρη εικόνα ως προς τον τρόπο με τον οποίο η Αγκυρα προτίθεται να υλοποιήσει ή υλοποιεί την απόφασή της ενώ δεν επιβεβαιώνει ότι η Τουρκία έχει ήδη απαλλαγεί από τους S-400.",
-   "source": "Καθημερινή",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-12-26T05:15:48+00:00",
-   "collected": "2026-12-26T13:16:53.029979+00:00",
-   "keywords_hit": [
-    "s-400"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 5,
-   "turkish_narrative": false,
-   "summary_el": "Η αμερικανική πλευρά δεν έχει ακόμη πλήρη εικόνα ως προς τον τρόπο με τον οποίο η Αγκυρα προτίθεται να υλοποιήσει ή υλοποιεί την απόφασή της ενώ δεν επιβεβαιώνει ότι η Τουρκία έχει ήδη απαλλαγεί από τ",
-   "angle": null,
-   "corroborated_by": [
-    "OnAlert",
-    "Philenews",
-    "iefimerida",
-    "in.gr",
-    "Εφημερίδα των Συντακτών",
-    "Τα Νέα"
-   ]
-  },
-  {
-   "id": "87d1c8e6f81afb12",
-   "title": "The UAE Faces Pushback in Africa - The American Conservative",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrVnNiWmlrd1ZhelAtU2RtdnZGTWx3SC1MTWxSMllpT1NUcUN6STFKUlIydDBSWW9tbWJTUnBuTldfa3VqWEQxZlVyY2E5MGxkXzFWeEFnM2hhQXBmd3Q5T2h2NXBxVmRsUnFXQ0VSY1VQWGphNDVENGdudEJEUQ?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFBrVnNiWmlrd1ZhelAtU2RtdnZGTWx3SC1MTWxSMllpT1NUcUN6STFKUlIydDBSWW9tbWJTUnBuTldfa3VqWEQxZlVyY2E5MGxkXzFWeEFnM2hhQXBmd3Q5T2h2NXBxVmRsUnFXQ0VSY1VQWGphNDVENGdudEJEUQ?oc=5\" target=\"_blank\">The UAE Faces Pushback in Africa</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">The American Conservative</font>",
-   "source": "The American Conservative",
-   "side": "conservative_class",
-   "lang": "en",
-   "published": "2026-12-26T05:01:00+00:00",
-   "collected": "2026-12-26T18:10:21.618417+00:00",
-   "keywords_hit": [
-    "pushback"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "The UAE Faces Pushback in Africa The American Conservative",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart",
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "a897f26fe2f076a7",
-   "title": "Freighter Rescues 65 Migrants Southeast of Ierapetra and Recovers Unresponsive Man",
-   "link": "https://greekcitytimes.com/2026/12/26/freighter-rescues-65-migrants-unresponsive-man-ierapetra/",
-   "summary_raw": "<p>A Hong Kong-flagged freighter rescued about 65 foreign nationals from a dinghy 41 nautical miles southeast of Ierapetra, Crete, and recovered a man showing no signs of consciousness.</p>\n<p>The post <a href=\"https://greekcitytimes.com/2026/12/26/freighter-rescues-65-migrants-unresponsive-man-ierapetra/\">Freighter Rescues 65 Migrants Southeast of Ierapetra and Recovers Unresponsive Man</a> appeared first on <a href=\"https://greekcitytimes.com\">Greek City Times</a>.</p>",
-   "source": "Greek City Times",
-   "side": "greek_diaspora",
-   "lang": "en",
-   "published": "2026-12-26T04:54:51+00:00",
-   "collected": "2026-12-26T06:01:22.839451+00:00",
-   "keywords_hit": [
-    "migrant",
-    "dinghy"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "A Hong Kong-flagged freighter rescued about 65 foreign nationals from a dinghy 41 nautical miles southeast of Ierapetra, Crete, and recovered a man showing no signs of consciousness. The post Freighte",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    }
-   ]
-  },
-  {
-   "id": "3bb9b900ef9e0112",
-   "title": "Greece Weighs Stronger Naval Presence South of Crete as Migrant Arrivals Rise",
-   "link": "https://greekcitytimes.com/2026/12/26/greece-naval-presence-south-of-crete-migrant-arrivals-libya/",
-   "summary_raw": "<p>Greece is considering a bigger coast guard and naval role south of Crete to curb departures from Libya, after 975 migrants arrived on 17 boats in 24 hours, Newsbomb reports.</p>\n<p>The post <a href=\"https://greekcitytimes.com/2026/12/26/greece-naval-presence-south-of-crete-migrant-arrivals-libya/\">Greece Weighs Stronger Naval Presence South of Crete as Migrant Arrivals Rise</a> appeared first on <a href=\"https://greekcitytimes.com\">Greek City Times</a>.</p>",
-   "source": "Greek City Times",
-   "side": "greek_diaspora",
-   "lang": "en",
-   "published": "2026-12-26T04:53:39+00:00",
-   "collected": "2026-12-26T06:01:22.839584+00:00",
-   "keywords_hit": [
-    "migrant",
-    "libya",
-    "coast guard"
-   ],
-   "category": "Μεταναστευτικό",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Greece is considering a bigger coast guard and naval role south of Crete to curb departures from Libya, after 975 migrants arrived on 17 boats in 24 hours, Newsbomb reports. The post Greece Weighs Str",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κρήτη",
-     "lat": 35.24,
-     "lon": 24.81
-    },
-    {
-     "name": "Ελλάδα",
-     "lat": 39.0,
-     "lon": 22.0
-    }
-   ]
-  },
-  {
-   "id": "8dbd18ce3628fbba",
-   "title": "S-400: Τουρκικά μέσα επιμένουν ότι ξεκίνησε η μεταφορά τους – Διαψεύδει κατηγορηματικά η Ινδονησία - Newsbomb",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmltbDMxR25iYXZVYV9NbGpEY2ZqdXc4MDRKcmlBUks4UG5WeXpQeFo1MklwdUM4QUZMSDNfRXpCV2ZsYVZSbkF0dnF2VFhhVmpvQXBLSWM2Q1hNOW9vMVRSaWlmRm9LcDNERDN1dno0V25GTGQwcGhEMnlGdEFEanAtaVl3bHlHTFBrRnJHVktsZ05NWGlGMkZEODE0aEtlRWxkOVo0OVhmRjJodGc5SzN3ZVM2OWRHUXo4REJ3RFNZQ2JGS1A5MVRpYXh0bmw0dlliQU41RjlKYTA?oc=5",
-   "summary_raw": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmltbDMxR25iYXZVYV9NbGpEY2ZqdXc4MDRKcmlBUks4UG5WeXpQeFo1MklwdUM4QUZMSDNfRXpCV2ZsYVZSbkF0dnF2VFhhVmpvQXBLSWM2Q1hNOW9vMVRSaWlmRm9LcDNERDN1dno0V25GTGQwcGhEMnlGdEFEanAtaVl3bHlHTFBrRnJHVktsZ05NWGlGMkZEODE0aEtlRWxkOVo0OVhmRjJodGc5SzN3ZVM2OWRHUXo4REJ3RFNZQ2JGS1A5MVRpYXh0bmw0dlliQU41RjlKYTA?oc=5\" target=\"_blank\">S-400: Τουρκικά μέσα επιμένουν ότι ξεκίνησε η μεταφορά τους – Διαψεύδει κατηγορηματικά η Ινδονησία</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newsbomb</font>",
-   "source": "Newsbomb",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-12-26T04:44:06+00:00",
-   "collected": "2026-12-26T06:01:01.134041+00:00",
-   "keywords_hit": [
-    "s-400"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": true,
-   "summary_el": "S-400: Τουρκικά μέσα επιμένουν ότι ξεκίνησε η μεταφορά τους – Διαψεύδει κατηγορηματικά η Ινδονησία Newsbomb",
-   "angle": null,
-   "corroborated_by": [
-    "ΕΡΤ News"
-   ]
-  },
-  {
-   "id": "34c571fcaaedf216",
-   "title": "McFarland: Economic Strangulation Isn't Overnight, But Iran Will Have Change, Whether Next Week, Month, 'or Next Year'",
-   "link": "https://www.breitbart.com/clips/2026/12/25/mcfarland-economic-strangulation-isnt-overnight-but-iran-will-have-change-whether-next-week-month-or-next-year/",
-   "summary_raw": "<p>On Monday&#8217;s broadcast of the Fox Business Network&#8217;s &#8220;Varney &#38; Co.,&#8221; former Trump Deputy National Security Adviser KT McFarland stated that there will be a change within Iran, &#8220;whether it&#8217;s next week or next month or next year,&#8221; and &#8220;it&#8217;s</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2026/12/25/mcfarland-economic-strangulation-isnt-overnight-but-iran-will-have-change-whether-next-week-month-or-next-year/\" rel=\"nofollow\">McFarland: Economic Strangulation Isn&#8217;t Overnight, But Iran Will Have Change, Whether Next Week, Month, &#8216;or Next Year&#8217;</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-26T01:32:49+00:00",
-   "collected": "2026-12-26T18:09:51.635635+00:00",
-   "keywords_hit": [
-    "trump"
-   ],
-   "category": "Διπλωματία",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "On Monday’s broadcast of the Fox Business Network’s “Varney & Co.,” former Trump Deputy National Security Adviser KT McFarland stated that there will be a change within Iran, “whether it’s next week o",
-   "angle": null
-  },
-  {
-   "id": "3a65f715019f51be",
-   "title": "Fmr. Trump State Dept. Official: Goal With Cuba Should Be Force Leaders to Relocate, Pressure Is Working",
-   "link": "https://www.breitbart.com/clips/2026/12/25/fmr-trump-state-dept-official-goal-with-cuba-should-be-force-leaders-to-relocate-pressure-is-working/",
-   "summary_raw": "<p>On Tuesday&#8217;s broadcast of the Fox Business Network&#8217;s &#8220;Evening Edit,&#8221; Amb. Nathan Sales, who served in the State Department during the first Trump administration, said that the pressure campaign on Cuba is working and the goal should be &#8220;force the</p>\n<p>The post <a href=\"https://www.breitbart.com/clips/2026/12/25/fmr-trump-state-dept-official-goal-with-cuba-should-be-force-leaders-to-relocate-pressure-is-working/\" rel=\"nofollow\">Fmr. Trump State Dept. Official: Goal With Cuba Should Be Force Leaders to Relocate, Pressure Is Working</a> appeared first on <a href=\"https://www.breitbart.com\" rel=\"nofollow\">Breitbart</a>.</p>",
-   "source": "Breitbart",
-   "side": "conservative_us",
-   "lang": "en",
-   "published": "2026-12-26T01:32:45+00:00",
-   "collected": "2026-12-26T06:01:53.622036+00:00",
-   "keywords_hit": [
-    "trump"
-   ],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "On Tuesday’s broadcast of the Fox Business Network’s “Evening Edit,” Amb. Nathan Sales, who served in the State Department during the first Trump administration, said that the pressure campaign on Cub",
-   "angle": null,
-   "corroborated_by": [
-    "Daily Signal"
-   ]
-  },
-  {
-   "id": "2e2bcb467a56f946",
-   "title": "Κύπρος: Μετεωρολογικό μπαλόνι εκτιμάται ότι προκάλεσε τον συναγερμό στις Βρετανικές Βάσεις",
-   "link": "https://www.in.gr/2026/12/26/world/kypros-meteorologiko-mpaloni-ektimatai-oti-prokalese-ton-synagermo-stis-vretanikes-vaseis/",
-   "summary_raw": "<div><img alt=\"Μετεωρολογικό μπαλόνι\" class=\"attachment-medium_large size-medium_large wp-post-image\" height=\"481\" src=\"https://www.in.gr/wp-content/uploads/2026/12/akrotiri-base-768x481.jpg\" style=\"margin-bottom: 15px;\" width=\"768\" /></div>\n<p>Το αντικείμενο που κατέγραψαν τα ραντάρ και έγινε αιτία να σημάνει συναγερμός στις Βρετανικές Βάσεις της Κύπρου, εκτιμάται ότι πιθανόν ήταν μετεωρολογικό μπαλόνι.</p>\n<p>The post <a href=\"https://www.in.gr/2026/12/26/world/kypros-meteorologiko-mpaloni-ektimatai-oti-prokalese-ton-synagermo-stis-vretanikes-vaseis/\">Κύπρος: Μετεωρολογικό μπαλόνι εκτιμάται ότι προκάλεσε τον συναγερμό στις Βρετανικές Βάσεις</a> appeared first on <a href=\"https://www.in.gr\">in.gr</a>.</p>",
-   "source": "in.gr",
-   "side": "greek_mainstream",
-   "lang": "el",
-   "published": "2026-12-26T01:30:46+00:00",
-   "collected": "2026-12-26T06:01:45.658922+00:00",
-   "keywords_hit": [
-    "meteor"
-   ],
-   "category": "Κυπριακό",
-   "severity": 2,
-   "turkish_narrative": false,
-   "summary_el": "Το αντικείμενο που κατέγραψαν τα ραντάρ και έγινε αιτία να σημάνει συναγερμός στις Βρετανικές Βάσεις της Κύπρου, εκτιμάται ότι πιθανόν ήταν μετεωρολογικό μπαλόνι. The post Κύπρος: Μετεωρολογικό μπαλόν",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κύπρος",
-     "lat": 34.9,
-     "lon": 33.2
-    }
-   ]
-  },
-  {
-   "id": "0aed8c4403ffc776",
-   "title": "Η Ινδονησία διαψεύδει τη μεταφορά των S-400 από την Τουρκία – «Δεν ανταποκρίνεται στην πραγματικότητα»",
-   "link": "https://www.ertnews.gr/eidiseis/diethni/i-indonisia-diapseydei-ti-metafora-ton-s-400-apo-tin-tourkia-den-antapokrinetai-stin-pragmatikotita/",
-   "summary_raw": "<img alt=\"2e6368ba-e93e-4c1c-b7c2-e6a05de52a43\" class=\"webfeedsFeaturedVisual wp-post-image\" height=\"337\" src=\"https://www.ertnews.gr/wp-content/uploads/2026/12/2e6368ba-e93e-4c1c-b7c2-e6a05de52a43.jpg\" style=\"display: block; margin: auto; margin-bottom: 5px;\" width=\"768\" /><p>Το υπουργείο Άμυνας της Ινδονησίαςδιέψευσε δημοσιεύματα διεθνών μέσων ενημέρωσης, σύμφωνα με τα οποία η Τουρκία πρόκειται σύντομα να αποστείλει στη χώρα το ρωσικής κατασκευής πυραυλικό σύστημα S-400. Όπως διευκρίνισε, οι συγκεκριμένες πληροφορίες δεν ανταποκρίνονται στην πραγματικότητα. «Η είδηση αυτή δεν είναι αληθής», δήλωσε την Παρασκευή (25 Δεκεμβρίου 2026) ο επικεφαλής του Γραφείου Δημοσίων Σχέσεων του ... <a class=\"read-more\" href=\"https://www.ertnews.gr/eidiseis/diethni/i-indonisia-diapseydei-ti-metafora-ton-s-400-apo-tin-tourkia-den-antapokrinetai-stin-pragmatikotita/\" title=\"Η Ινδονησία διαψεύδει τη μεταφορά των S-400 από την Τουρκία &#8211; «Δεν ανταποκρίνεται στην πραγματικότητα»\">Περισσότερα</a></p>\n<p>www.ertnews.gr</p>",
-   "source": "ΕΡΤ News",
-   "side": "greek_media",
-   "lang": "el",
-   "published": "2026-12-26T00:42:00+00:00",
-   "collected": "2026-12-26T06:01:02.333885+00:00",
-   "keywords_hit": [
-    "s-400"
-   ],
-   "category": "Άμυνα-Εξοπλισμοί",
-   "severity": 4,
-   "turkish_narrative": false,
-   "summary_el": "Το υπουργείο Άμυνας της Ινδονησίαςδιέψευσε δημοσιεύματα διεθνών μέσων ενημέρωσης, σύμφωνα με τα οποία η Τουρκία πρόκειται σύντομα να αποστείλει στη χώρα το ρωσικής κατασκευής πυραυλικό σύστημα S-400. ",
-   "angle": null,
-   "corroborated_by": [
-    "Newsbomb"
-   ]
-  },
-  {
-   "id": "c8bb3773fff8c111",
-   "title": "The old war films that expose Britain’s soul",
-   "link": "https://unherd.com/2026/12/fifties-war-films-expose-britains-soul/?edition=us",
-   "summary_raw": "Their stoicism is a facade",
-   "source": "UnHerd",
-   "side": "conservative_uk",
-   "lang": "en",
-   "published": "2026-12-26T00:04:10+00:00",
-   "collected": "2027-01-01T23:47:18.664293+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Their stoicism is a facade",
-   "angle": null,
-   "corroborated_by": [
-    "Breitbart"
-   ]
-  },
-  {
-   "id": "16cfc4541e355ec2",
-   "title": "The euthanasia of the West",
-   "link": "https://unherd.com/2026/12/the-euthanasia-of-the-west/?edition=us",
-   "summary_raw": "Assisted dying is indefensible",
-   "source": "UnHerd",
-   "side": "conservative_uk",
-   "lang": "en",
-   "published": "2026-12-26T00:01:34+00:00",
-   "collected": "2026-12-26T13:17:04.214051+00:00",
-   "keywords_hit": [],
-   "category": "Συντηρητική Ατζέντα",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "Assisted dying is indefensible",
-   "angle": null
-  },
-  {
-   "id": "9391bfe7edb198a7",
-   "title": "Pro-unification parties agree to form Northern Cyprus government",
-   "link": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
-   "summary_raw": "This is the first time since 2019 that the Turkish enclave&#039;s president and prime minister are aligned on reunification.",
-   "source": "Al Jazeera English",
-   "side": "international",
-   "lang": "en",
-   "published": "2026-12-25T23:50:58+00:00",
-   "collected": "2026-12-26T00:07:15.469761+00:00",
-   "keywords_hit": [
-    "cyprus"
-   ],
-   "category": "Κυπριακό",
-   "severity": 3,
-   "turkish_narrative": false,
-   "summary_el": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
-   "angle": null,
-   "locations": [
-    {
-     "name": "Κύπρος",
-     "lat": 34.9,
-     "lon": 33.2
-    },
-    {
-     "name": "Ψευδοκράτος",
-     "lat": 35.3,
-     "lon": 33.3
     }
    ]
   }
